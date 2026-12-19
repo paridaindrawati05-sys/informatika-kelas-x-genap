@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LD8-TM28 Profesi dan Sertifikasi di Bidang Informatika serta Peluang Karier untuk Indonesia</title>
+<meta name="description" content="Materi interaktif LD8-TM28 Informatika Kelas X (Fase E): ragam profesi di bidang Informatika, jenis sertifikasi (kompetensi nasional BNSP dan sertifikasi industri), serta refleksi peluang karier untuk masa depan Indonesia. Lengkap dengan diagnostik, simulator, latihan, dan refleksi.">
+<meta name="theme-color" content="#1F4E79">
+<meta name="author" content="Parida Indrawati, S.Pd., SMA Negeri 2 Tanjung Raja">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F4E79'/%3E%3Crect x='6' y='7' width='10' height='13' rx='1.5' fill='%2378B0F0'/%3E%3Crect x='12' y='11' width='10' height='13' rx='1.5' fill='%2362C885'/%3E%3Crect x='17' y='15' width='10' height='11' rx='1.5' fill='%23F28F52'/%3E%3C/svg%3E">
+<style>
+:root{
+  --fs:11pt;
+  --bg:#F1F5FA;--surface:#FFFFFF;--fg:#17222E;--muted:#4F5E6E;--line:#D1DBE6;--line2:#B0BFCF;
+  --navy:#1F4E79;--accent:#C9561A;--blue:#1F6FD0;--good:#1D7A3C;--bad:#B8321F;--gold:#9A5F08;--purple:#6B3FA0;
+  --doc:#1F5FA8;--sheet:#1D7A3C;--slide:#C9561A;
+  --t-navy:#E6EFF8;--t-orange:#FDEBDD;--t-blue:#DCEBFA;--t-green:#DDF2E3;--t-purple:#EDE3F7;--t-bad:#FBE3DF;--t-gold:#FFF3D6;
+  --t-doc:#DCE9F8;--t-sheet:#DDF2E3;--t-slide:#FDEBDD;
+  --head:#E5EBF1;--btn:#1F4E79;--btn-fg:#FFFFFF;--hero:#1F4E79;--hero2:#16395B;--hero-fg:#FFFFFF;--hero-sub:#CFE0F1;
+  --code-bg:#E9EEF4;--focus:#E8702A;--shadow:0 2px 12px rgba(20,40,70,.09);
+  --font:Calibri,Carlito,"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,"Liberation Sans",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F141B;--surface:#171F29;--fg:#E7ECF3;--muted:#9BA8BA;--line:#2D3846;--line2:#44536A;
+    --navy:#8EBBE8;--accent:#F28F52;--blue:#74AEF2;--good:#62C885;--bad:#F27D6C;--gold:#E8B54C;--purple:#B79BE6;
+    --doc:#78B0F0;--sheet:#62C885;--slide:#F28F52;
+    --t-navy:#1C2938;--t-orange:#3A2A1F;--t-blue:#1B3250;--t-green:#1B3426;--t-purple:#2E2641;--t-bad:#3D2321;--t-gold:#3A3017;
+    --t-doc:#1B3250;--t-sheet:#1B3426;--t-slide:#3A2A1F;
+    --head:#212B37;--btn:#2F6AA3;--hero:#173352;--hero2:#0F2338;--hero-sub:#B7CCE3;--code-bg:#212B37;--focus:#F28F52;--shadow:none;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F141B;--surface:#171F29;--fg:#E7ECF3;--muted:#9BA8BA;--line:#2D3846;--line2:#44536A;
+  --navy:#8EBBE8;--accent:#F28F52;--blue:#74AEF2;--good:#62C885;--bad:#F27D6C;--gold:#E8B54C;--purple:#B79BE6;
+  --doc:#78B0F0;--sheet:#62C885;--slide:#F28F52;
+  --t-navy:#1C2938;--t-orange:#3A2A1F;--t-blue:#1B3250;--t-green:#1B3426;--t-purple:#2E2641;--t-bad:#3D2321;--t-gold:#3A3017;
+  --t-doc:#1B3250;--t-sheet:#1B3426;--t-slide:#3A2A1F;
+  --head:#212B37;--btn:#2F6AA3;--hero:#173352;--hero2:#0F2338;--hero-sub:#B7CCE3;--code-bg:#212B37;--focus:#F28F52;--shadow:none;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:62px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.62 var(--font);
+  padding:0 max(14px,env(safe-area-inset-right,0px)) 60px max(14px,env(safe-area-inset-left,0px));overflow-wrap:break-word}
+.wrap{max-width:940px;margin:0 auto}
+h1,h2,h3,h4{margin:0;font-family:var(--font);text-wrap:balance;line-height:1.25}
+h1{font-size:1.85rem;color:var(--hero-fg)}
+h2{font-size:1.3rem;color:var(--navy);margin-bottom:.5rem}
+h3{font-size:1.1rem;color:var(--navy);margin:1rem 0 .4rem}
+h4{font-size:1.02rem;color:var(--navy)}
+p{margin:0 0 .6rem}
+b,strong{font-weight:700}
+small,.small{font-size:.88rem;color:var(--muted)}
+a{color:var(--blue)}
+code,.k{font-family:Consolas,"Liberation Mono",monospace;font-size:.92em;background:var(--code-bg);color:var(--navy);padding:0 .3rem;border-radius:4px;white-space:nowrap}
+kbd{font-family:inherit;font-size:.86rem;font-weight:700;background:var(--surface);border:1.5px solid var(--line2);border-bottom-width:3px;border-radius:6px;padding:0 6px;color:var(--navy);white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.ic{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.25em;flex:none}
+ul,ol{margin:.3rem 0 .6rem;padding-left:1.3rem}
+li{margin:.2rem 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== hero ===== */
+.hero{background:linear-gradient(135deg,var(--hero) 0%,var(--hero2) 100%);color:var(--hero-fg);margin:0 calc(-1 * max(14px,env(safe-area-inset-left,0px)));padding:24px max(14px,env(safe-area-inset-left,0px)) 20px;border-bottom:4px solid var(--accent);position:relative;overflow:hidden}
+.hero .in{max-width:940px;margin:0 auto;position:relative;z-index:1}
+.hero .txt{max-width:560px;position:relative;z-index:2}
+.hart{position:absolute;right:-10px;top:6px;width:min(340px,38%);pointer-events:none;z-index:0}
+@media (max-width:700px){.hart{opacity:.28;width:70%;right:-30px;top:60px}}
+.eyebrow{font-size:.84rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--hero-sub);margin:0 0 .4rem;padding-right:50px}
+.hero .tp{margin:.7rem 0 0;color:var(--hero-fg);font-size:1.04rem}
+.hero .sub{color:var(--hero-sub);margin-top:.5rem;font-size:.94rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chips span{font-size:.82rem;font-weight:700;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);border-radius:999px;padding:1px 11px}
+.tools{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.tools button{min-height:42px;padding:0 14px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;border-radius:8px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.tools button:hover{background:rgba(255,255,255,.24)}
+.heroprog{margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:10px 12px;max-width:520px}
+.heroprog .row{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:.94rem}
+.heroprog .bar{background:rgba(255,255,255,.25);margin-top:6px}
+.heroprog .bar i{background:#FFC857}
+.thm{position:absolute;right:0;top:0;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);color:var(--hero-fg);cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:3}
+.thm .ic{width:20px;height:20px}
+.fl1{animation:fl 6s ease-in-out infinite}.fl2{animation:fl 7s ease-in-out -2s infinite}.fl3{animation:fl 8s ease-in-out -4s infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.blink{animation:bl 1.1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+
+/* ===== tabs ===== */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 calc(-1 * max(14px,env(safe-area-inset-left,0px)));padding:0 max(14px,env(safe-area-inset-left,0px))}
+nav.tabs .in{max-width:940px;margin:0 auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.tabs .in::-webkit-scrollbar{display:none}
+nav.tabs button{display:inline-flex;align-items:center;gap:6px;padding:0 13px;min-height:50px;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font-weight:700;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--navy);border-bottom-color:var(--accent)}
+nav.tabs button:hover{color:var(--navy)}
+#rbar{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:50}
+main{padding-top:16px}
+section.pane[hidden]{display:none}
+section.pane{animation:pin .35s ease}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ===== kartu & komponen dasar ===== */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 17px;margin-bottom:15px;box-shadow:var(--shadow)}
+.card.itp{border-left:6px solid var(--navy)}
+.card.lab{border-left:6px solid var(--accent)}
+.card.doc{border-left:6px solid var(--doc)}.card.sheet{border-left:6px solid var(--sheet)}.card.slide{border-left:6px solid var(--slide)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.ttl{display:flex;gap:10px;align-items:center}
+.ibub{width:40px;height:40px;border-radius:12px;background:var(--t-navy);color:var(--navy);display:grid;place-items:center;flex:none}
+.ibub .ic{width:23px;height:23px}
+.ibub.o{background:var(--t-orange);color:var(--accent)}.ibub.g{background:var(--t-green);color:var(--good)}.ibub.p{background:var(--t-purple);color:var(--purple)}.ibub.d{background:var(--t-doc);color:var(--doc)}
+.pill{display:inline-block;font-size:.8rem;font-weight:700;padding:1px 9px;border-radius:12px;background:var(--t-navy);color:var(--navy)}
+.pill.ok{background:var(--t-green);color:var(--good)}.pill.o{background:var(--t-orange);color:var(--accent)}.pill.d{background:var(--t-doc);color:var(--doc)}
+.btn{min-height:42px;background:var(--btn);color:var(--btn-fg);border:0;border-radius:9px;padding:0 15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .12s,filter .12s}
+.btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line2)}
+.btn.small{min-height:38px;padding:0 11px;font-size:.9rem}
+.btn.warn{background:var(--accent);color:#fff}
+.btn[aria-pressed="true"]{background:var(--good);color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.tablebox{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
+table.t{border-collapse:collapse;width:100%;min-width:300px}
+table.t th,table.t td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+table.t th{background:var(--head)}
+table.t td.n{text-align:right}table.t td.c{text-align:center}
+.callout{border-left:5px solid var(--accent);background:var(--t-orange);padding:9px 13px;border-radius:0 9px 9px 0;margin:10px 0}
+.callout.blue{border-left-color:var(--blue);background:var(--t-blue)}
+.callout.green{border-left-color:var(--good);background:var(--t-green)}
+.callout.gold{border-left-color:var(--gold);background:var(--t-gold)}
+.callout.purple{border-left-color:var(--purple);background:var(--t-purple)}
+.callout b.h{display:block;margin-bottom:2px}
+.callout>*:last-child{margin-bottom:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:8px 0}
+.kc{border:1px solid var(--line);border-top:4px solid var(--c,var(--navy));border-radius:11px;padding:10px 12px;background:var(--surface)}
+.kc>b{display:block;color:var(--c,var(--navy));margin-bottom:2px}
+.kc p{margin:0;font-size:.96rem}
+.kc .ex{display:block;font-size:.88rem;color:var(--muted);margin-top:4px}
+.c-blue{--c:var(--doc)}.c-green{--c:var(--sheet)}.c-gold{--c:var(--gold)}.c-red{--c:var(--bad)}.c-orange{--c:var(--slide)}.c-navy{--c:var(--navy)}.c-purple{--c:var(--purple)}
+
+/* accordion */
+details.acc{background:var(--surface);border:1px solid var(--line);border-radius:11px;margin:10px 0;overflow:hidden}
+details.acc>summary{list-style:none;display:flex;align-items:center;gap:8px;padding:0 14px;min-height:48px;font-weight:700;cursor:pointer}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:3px solid var(--muted);border-bottom:3px solid var(--muted);transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:3px}
+details.acc[open]>summary::after{transform:rotate(-135deg)}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>.body{padding:10px 14px 12px}
+details.acc>.body>*:first-child{margin-top:0}details.acc>.body>*:last-child{margin-bottom:0}
+details.ans{border-left:5px solid var(--good);background:var(--t-green)}
+details.ans .ic{color:var(--good)}
+details.ref{border-left:5px solid var(--blue);background:var(--t-blue)}
+details.ref .ic{color:var(--blue)}
+.accbar{display:flex;gap:8px;justify-content:flex-end;margin:4px 0}
+
+/* peta konsep (HTML) */
+.cmap{display:flex;flex-direction:column;gap:10px;margin:8px 0}
+.cm-root{text-align:center;background:var(--navy);color:var(--surface);border-radius:12px;padding:10px;font-weight:700}
+.cm-br{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.cm-b{border:2px solid var(--c);border-radius:12px;padding:10px 12px;background:var(--surface)}
+.cm-b h4{color:var(--c)}
+.cm-b ul{margin:.3rem 0 .4rem;padding-left:1.1rem}
+.cm-b a{font-size:.88rem;font-weight:700;cursor:pointer}
+
+/* peta pikiran SVG */
+.svgbox{margin:8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.svgbox svg{display:block;margin:0 auto;max-width:100%;height:auto}
+.svgbox.min svg{min-width:600px}
+.svgbox text{font:600 13px var(--font);fill:var(--fg);text-anchor:middle}
+.svgbox text.s{font-size:11.5px;font-weight:500;fill:var(--muted)}
+.svgbox text.h{font-weight:800}
+.mm .ln{fill:none;stroke-width:2.5;opacity:.55;transition:opacity .2s,stroke-width .2s}
+.mm .nd{cursor:pointer;outline:none}
+.mm .nd rect{stroke-width:2;fill:var(--surface);transition:fill .2s,transform .2s}
+.mm .nd text{font-size:12.5px;pointer-events:none}
+.mm .nd:hover rect,.mm .nd:focus-visible rect{fill:var(--t-gold)}
+.mm .nd.on rect{fill:var(--t-orange);stroke-width:3}
+.mm .dim{opacity:.28}
+.mm .nd.main rect{fill:var(--c);stroke:var(--c)}
+.mm .nd.main text{fill:#fff;font-weight:800;font-size:13.5px}
+.mm .root circle{fill:var(--navy);stroke:var(--accent);stroke-width:4}
+.mm .root text{fill:#fff;font-weight:800;font-size:13.5px}
+.mminfo{border:1.5px solid var(--navy);background:var(--t-navy);border-radius:11px;padding:9px 13px;min-height:4.6em}
+.mminfo b.t{color:var(--navy)}
+
+/* anatomi jendela */
+.win .wbg{fill:var(--surface);stroke:var(--line2);stroke-width:2}
+.win .wbar{fill:var(--c0,var(--doc))}
+.win .wtab{fill:var(--head)}
+.win .wrib{fill:var(--t-navy);stroke:var(--line)}
+.win .wpg{fill:#fff;stroke:var(--line2)}
+.win .wgray{fill:var(--head)}
+.win .wln{stroke:var(--line2);stroke-width:3;stroke-linecap:round}
+.win .wtx{font:600 10.5px var(--font);fill:var(--fg);text-anchor:start}
+.win .wtx.c{text-anchor:middle}
+.win .wtx.r{text-anchor:end}
+.win .wtx.w{fill:#fff}
+.win .wtx.g{fill:var(--muted);font-weight:500}
+.win .cell{fill:var(--surface);stroke:var(--line2)}
+.win .hdr{fill:var(--head);stroke:var(--line2)}
+.win .hs{cursor:pointer;outline:none}
+.win .hs rect.hit{fill:transparent;stroke:transparent;stroke-width:3;rx:5;transition:.2s}
+.win .hs:hover rect.hit,.win .hs:focus-visible rect.hit{fill:rgba(232,112,42,.15);stroke:var(--accent)}
+.win .hs.on rect.hit{fill:rgba(232,112,42,.22);stroke:var(--accent);stroke-dasharray:6 3;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-18}}
+.win .bdg{fill:var(--accent)}
+.win .bdgt{font:800 11px var(--font);fill:#fff;text-anchor:middle}
+
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.seg button{min-height:40px;padding:0 13px;border:1.5px solid var(--line2);border-radius:20px;background:var(--surface);font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px}
+.seg button[aria-pressed="true"]{background:var(--navy);color:var(--surface);border-color:var(--navy)}
+.seg button.d[aria-pressed="true"]{background:var(--doc);border-color:var(--doc);color:#fff}
+.seg button.s[aria-pressed="true"]{background:var(--sheet);border-color:var(--sheet);color:#fff}
+.seg button.p[aria-pressed="true"]{background:var(--slide);border-color:var(--slide);color:#fff}
+[data-theme="dark"] .seg button[aria-pressed="true"].d,[data-theme="dark"] .seg button[aria-pressed="true"].s,[data-theme="dark"] .seg button[aria-pressed="true"].p{color:#0F141B}
+.dayinfo{border:1.5px solid var(--navy);background:var(--t-navy);border-radius:11px;padding:8px 13px;min-height:5em}
+.dayinfo b.t{color:var(--navy)}
+.tag{display:inline-block;font-size:.76rem;font-weight:800;border-radius:999px;padding:1px 9px;margin-right:4px}
+.tag.d{background:var(--t-doc);color:var(--doc)}.tag.s{background:var(--t-sheet);color:var(--sheet)}.tag.p{background:var(--t-slide);color:var(--slide)}
+
+/* tiga pilar */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:10px 0}
+.pil{border:1px solid var(--line);border-top:6px solid var(--c);border-radius:13px;padding:12px 14px;background:var(--surface);transition:transform .2s,box-shadow .2s}
+.pil:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.pil .big{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.pil .big svg{width:46px;height:46px;flex:none}
+.pil h4{color:var(--c)}
+.pil ul{padding-left:1.1rem;margin:.3rem 0}
+
+/* alur kerja */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:8px 0}
+.step{border:1.5px solid var(--navy);border-radius:11px;padding:8px;background:var(--t-navy);text-align:center;font-size:.94rem}
+.step .n{width:27px;height:27px;border-radius:50%;background:var(--navy);color:var(--surface);font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 4px}
+.step b{display:block;color:var(--navy)}
+.step.o{border-color:var(--accent);background:var(--t-orange)}.step.o .n{background:var(--accent)}.step.o b{color:var(--accent)}
+.step.g{border-color:var(--good);background:var(--t-green)}.step.g .n{background:var(--good)}.step.g b{color:var(--good)}
+.flowsvg .arr{fill:none;stroke:var(--accent);stroke-width:4;stroke-dasharray:10 8;animation:dash 1.2s linear infinite;stroke-linecap:round}
+.flowsvg .box{stroke-width:3;fill:var(--surface)}
+.flowsvg text{font:700 13px var(--font);fill:var(--fg);text-anchor:middle}
+.flowsvg text.s{font:500 11.5px var(--font);fill:var(--muted)}
+
+/* timeline TM */
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:8px 0}
+.tl .tm{border:1.5px solid var(--line2);border-radius:12px;padding:10px 12px;background:var(--surface);position:relative}
+.tl .tm.now{border-color:var(--accent);background:var(--t-orange)}
+.tl .tm b.n{display:inline-block;background:var(--navy);color:var(--surface);border-radius:8px;padding:0 9px;margin-bottom:4px}
+.tl .tm.now b.n{background:var(--accent);color:#fff}
+
+/* perbandingan */
+.cmpgrid th.hd{white-space:nowrap}
+table.t td.yes{color:var(--good);font-weight:700}
+table.t td.no{color:var(--bad);font-weight:700}
+
+/* tipe data / chips */
+.dataraw{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.dataraw span{background:var(--t-navy);border:1.5px solid var(--navy);border-radius:8px;padding:2px 12px;font-weight:700}
+.info{display:none;background:var(--t-green);border:2px solid var(--good);border-radius:10px;padding:8px 12px;margin-top:6px}
+.info.show{display:block}
+.status{margin:8px 0;padding:8px 12px;border-radius:9px;background:var(--t-navy);display:grid;gap:2px;min-height:3.2em}
+.msg{margin-top:6px;padding:7px 11px;border-radius:9px;background:var(--t-bad);display:none}
+.msg.show{display:block}.msg.okk{background:var(--t-green)}
+.note{background:var(--t-orange);border:2px dashed var(--accent);border-radius:10px;padding:10px 12px;font-style:italic}
+
+/* kartu hafalan */
+.fc{perspective:1000px;margin:10px 0}
+.fcard{position:relative;display:block;width:100%;min-height:210px;transform-style:preserve-3d;transition:transform .55s;cursor:pointer;text-align:center;background:none;border:0;padding:0}
+.fcard.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:15px;padding:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:2px solid var(--navy);overflow:auto}
+.face.front{background:var(--surface)}
+.face.front .term{font-size:1.6rem;font-weight:800;color:var(--navy)}
+.face.back{background:var(--navy);color:var(--surface);transform:rotateY(180deg)}
+.face .hint{font-size:.86rem;color:var(--muted)}
+.face.back .ex{font-size:.92rem;opacity:.92}
+.fcnav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fcnav .btn{flex:1 1 90px}
+
+/* ===== praktik umum ===== */
+.fld{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;margin:8px 0}
+.fld label{display:flex;flex-direction:column;gap:3px;font-weight:700;font-size:.9rem;color:var(--muted)}
+.fld input,.fld select,.in-t{min-height:42px;border:1.5px solid var(--line2);border-radius:8px;padding:0 10px;background:var(--surface);color:var(--fg)}
+textarea.in-t{min-height:80px;width:100%;padding:8px 10px;line-height:1.5;resize:vertical}
+.tin{width:100%;min-width:0;min-height:40px;border:1.5px solid var(--line2);border-radius:6px;padding:0 8px;background:var(--surface);text-align:left}
+.tin.ok{border-color:var(--good);background:var(--t-green)}.tin.no{border-color:var(--bad);background:var(--t-bad)}
+.bar{height:10px;background:var(--head);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--good);width:0;transition:width .35s}
+.chal{list-style:none;padding:0;margin:8px 0}
+.chal li{display:flex;gap:8px;align-items:flex-start;padding:6px 10px;border:1px solid var(--line);border-radius:9px;margin:4px 0;background:var(--surface);transition:background .25s,border-color .25s}
+.chal .ck{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line2);display:flex;align-items:center;justify-content:center;color:transparent;margin-top:1px;transition:.25s}
+.chal .ck .ic{width:14px;height:14px;stroke-width:3.5}
+.chal li.done{background:var(--t-green);border-color:var(--good)}
+.chal li.done .ck{background:var(--good);border-color:var(--good);color:#fff;transform:scale(1.1)}
+.chal li.bonus .tx::before{content:"\2605  ";color:var(--gold)}
+.labgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,1fr);gap:14px;align-items:start}
+@media (max-width:760px){.labgrid{grid-template-columns:1fr}}
+.donebadge{display:none}.card.isdone .donebadge{display:inline-block}
+
+/* editor dokumen */
+.dtool{display:flex;gap:4px;flex-wrap:wrap;background:var(--t-doc);border:1px solid var(--line2);border-radius:10px 10px 0 0;padding:6px;border-bottom:0}
+.dtool button{min-width:40px;min-height:38px;border:1.5px solid var(--line2);border-radius:7px;background:var(--surface);color:var(--fg);font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:0 8px}
+.dtool button:hover{border-color:var(--doc)}
+.dtool button.act{background:var(--doc);color:#fff;border-color:var(--doc)}
+.dtool .sp{width:1px;background:var(--line2);margin:2px 3px}
+.dpage{background:var(--head);border:1px solid var(--line2);border-radius:0 0 10px 10px;padding:12px;max-height:520px;overflow:auto}
+.dpaper{background:#fff;color:#111;min-height:340px;max-width:620px;margin:0 auto;padding:22px 26px;border-radius:3px;box-shadow:0 2px 10px rgba(0,0,0,.2);font-family:Calibri,Carlito,"Segoe UI",sans-serif;font-size:11pt;line-height:1.5;outline:none}
+.dpaper:focus{box-shadow:0 0 0 3px var(--focus),0 2px 10px rgba(0,0,0,.2)}
+.dpaper h1{font-size:1.6rem;color:#1F3864;margin:0 0 .5rem}
+.dpaper h2{font-size:1.25rem;color:#2F5496;margin:.8rem 0 .3rem}
+.dpaper table{border-collapse:collapse;width:100%;margin:.5rem 0}
+.dpaper td,.dpaper th{border:1px solid #888;padding:4px 8px}
+.dpaper p{color:#111}
+.dstat{display:flex;gap:12px;flex-wrap:wrap;font-size:.86rem;color:var(--muted);padding:5px 4px}
+
+/* spreadsheet */
+.fbar{display:flex;gap:6px;align-items:center;margin:6px 0}
+.fbar .nb{width:76px;text-align:center;font-weight:700;color:var(--sheet);min-height:38px;border:1.5px solid var(--line2);border-radius:6px;background:var(--surface);padding:0 4px}
+.fbar .fx{font-weight:800;font-style:italic;color:var(--sheet);padding:0 4px}
+.fbar input.fi{flex:1;min-width:0;min-height:38px;border:1.5px solid var(--line2);border-radius:6px;padding:0 9px;background:var(--surface);font-family:Consolas,"Liberation Mono",monospace;font-size:.95rem}
+.sheetbox{overflow:auto;border:1px solid var(--line2);border-radius:8px;background:var(--surface);max-height:420px;-webkit-overflow-scrolling:touch}
+table.sh{border-collapse:collapse;font-size:.94rem;width:100%}
+table.sh th{background:var(--head);border:1px solid var(--line2);font-weight:700;color:var(--muted);padding:2px 6px;position:sticky;top:0;z-index:1;min-width:76px}
+table.sh th.rh{position:sticky;left:0;z-index:2;min-width:34px;width:34px;text-align:center}
+table.sh th.on{background:var(--t-sheet);color:var(--sheet)}
+table.sh td{border:1px solid var(--line);padding:0;height:34px}
+table.sh td input{width:100%;height:100%;min-height:32px;border:0;background:transparent;padding:0 7px;color:var(--fg);outline:none}
+table.sh td.sel{outline:3px solid var(--sheet);outline-offset:-2px;background:var(--t-sheet)}
+table.sh td.num input{text-align:right}
+table.sh td.err input{color:var(--bad);font-weight:700}
+table.sh td.hdrc input{font-weight:700}
+table.sh td.fm input{color:var(--navy)}
+.chartbox{border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--surface);margin-top:8px}
+.chartbox svg{display:block;width:100%;max-width:620px;margin:0 auto;height:auto}
+.chartbox .b{transition:height .4s,y .4s}
+.chartbox text{font:600 11px var(--font);fill:var(--fg)}
+
+/* slide editor */
+.sgrid>*,.labgrid>*{min-width:0}
+.sgrid{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px}
+@media (max-width:640px){.sgrid{grid-template-columns:1fr}}
+.film{display:flex;flex-direction:column;gap:8px;max-height:360px;overflow:auto;padding:2px}
+@media (max-width:640px){.film{flex-direction:row;max-height:none;overflow-x:auto}}
+.thumb{flex:none;width:120px;aspect-ratio:16/9;border:2px solid var(--line2);border-radius:6px;overflow:hidden;position:relative;cursor:pointer;background:#fff;padding:0}
+.thumb.on{border-color:var(--slide);box-shadow:0 0 0 2px var(--t-slide)}
+.thumb .no{position:absolute;left:3px;top:2px;font-size:.7rem;font-weight:800;background:var(--slide);color:#fff;border-radius:4px;padding:0 4px;z-index:2}
+.thumb{container-type:inline-size}.thumb .sl{position:absolute;inset:0}
+.stage{aspect-ratio:16/9;width:100%;border:1px solid var(--line2);border-radius:8px;overflow:hidden;position:relative;container-type:inline-size}
+.sl{--bg1:#fff;--fg1:#1b2430;--ac1:#C9561A;background:var(--bg1);color:var(--fg1);width:100%;height:100%;padding:6cqw 7cqw;display:flex;flex-direction:column;justify-content:center;font-family:Calibri,Carlito,"Segoe UI",sans-serif;position:relative}
+.sl.th-biru{--bg1:#EAF1FB;--fg1:#10294a;--ac1:#1F5FA8}
+.sl.th-hijau{--bg1:#E8F5EC;--fg1:#10361e;--ac1:#1D7A3C}
+.sl.th-gelap{--bg1:#16212e;--fg1:#f1f5f9;--ac1:#FFC857}
+.sl .stt{font-size:6.4cqw;font-weight:800;color:var(--ac1);line-height:1.15;margin:0 0 2.5cqw}
+.sl.lay-judul{text-align:center;align-items:center}
+.sl.lay-judul .stt{font-size:8.5cqw}
+.sl .ssub{font-size:3.6cqw;opacity:.9}
+.sl ul{margin:0;padding-left:5cqw;font-size:3.9cqw;line-height:1.4}
+.sl li{margin:.6cqw 0}
+.sl.lay-dua .cols{display:grid;grid-template-columns:1fr 1fr;gap:4cqw}
+.sl .bar2{position:absolute;left:0;top:0;bottom:0;width:1.6cqw;background:var(--ac1)}
+.sl.lay-judul .bar2{width:100%;height:1.8cqw;top:auto;bottom:0}
+.sl .pic{width:100%;aspect-ratio:4/3;border-radius:1.5cqw;background:var(--ac1);opacity:.85;display:grid;place-items:center;color:#fff;font-size:3.2cqw;font-weight:700}
+.sshow{position:fixed;inset:0;background:#000;z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column}
+.sshow.on{display:flex}
+.sshow .stage{width:min(96vw,calc(96vh * 16 / 9));border:0;border-radius:0}
+.sshow .ctl{color:#fff;margin-top:10px;display:flex;gap:10px;align-items:center;font-weight:700;flex-wrap:wrap;justify-content:center}
+.sshow .ctl button{min-height:42px;min-width:44px;border-radius:8px;border:1.5px solid #fff;background:rgba(255,255,255,.12);color:#fff;font-weight:700;padding:0 12px}
+.tr-pudar{animation:trp .6s ease}.tr-geser{animation:trg .5s ease}.tr-zoom{animation:trz .5s ease}
+@keyframes trp{from{opacity:0}to{opacity:1}}
+@keyframes trg{from{transform:translateX(100%)}to{transform:none}}
+@keyframes trz{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+.anim-muncul li{opacity:0;animation:trp .5s forwards}
+.anim-muncul li:nth-child(1){animation-delay:.3s}.anim-muncul li:nth-child(2){animation-delay:.8s}.anim-muncul li:nth-child(3){animation-delay:1.3s}.anim-muncul li:nth-child(4){animation-delay:1.8s}.anim-muncul li:nth-child(5){animation-delay:2.3s}.anim-muncul li:nth-child(6){animation-delay:2.8s}.anim-muncul li:nth-child(n+7){animation-delay:3.2s}
+
+/* skenario */
+.sc{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--surface)}
+.sc .tx{font-weight:700;margin-bottom:6px}
+.sc .bt{display:flex;gap:6px;flex-wrap:wrap}
+.sc .bt button{flex:1 1 150px;min-height:44px;border:1.5px solid var(--line2);border-radius:9px;background:var(--surface);font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.sc .bt button.d:hover{border-color:var(--doc)}.sc .bt button.s:hover{border-color:var(--sheet)}.sc .bt button.p:hover{border-color:var(--slide)}
+.sc .why{display:none;margin-top:6px;font-size:.94rem}
+.sc.ok{border-color:var(--good);background:var(--t-green)}.sc.no{border-color:var(--bad);background:var(--t-bad)}
+.sc.ok .why,.sc.no .why{display:block}
+.sc .bt button.right{border-color:var(--good);background:var(--t-green)}.sc .bt button.wrong{border-color:var(--bad);background:var(--t-bad)}
+
+/* pintasan */
+.keyq{text-align:center;padding:16px 10px;border:2px dashed var(--line2);border-radius:14px;background:var(--surface)}
+.keyq .act{font-size:1.25rem;font-weight:800;color:var(--navy)}
+.keyq .combo{margin-top:8px;display:flex;gap:6px;justify-content:center;min-height:42px}
+.keyq .combo kbd{font-size:1.1rem;padding:3px 12px}
+.keyq.ok{border-color:var(--good);background:var(--t-green)}.keyq.no{border-color:var(--bad);background:var(--t-bad);animation:shk .3s}
+@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* kuis */
+.q{border:1px solid var(--line);border-radius:12px;padding:10px 13px;margin-bottom:10px;background:var(--surface)}
+.q.ok{border-color:var(--good);background:var(--t-green)}.q.no{border-color:var(--bad);background:var(--t-bad)}
+.q .qt{font-weight:700;margin-bottom:6px}
+.q .lv{font-size:.74rem;font-weight:800;border-radius:999px;padding:0 8px;margin-left:4px;background:var(--t-navy);color:var(--navy);vertical-align:1px}
+.q .op{display:flex;gap:10px;align-items:center;width:100%;min-height:44px;text-align:left;border:1.5px solid var(--line2);border-radius:9px;background:var(--surface);padding:4px 10px;margin:4px 0}
+.q .op .l{width:27px;height:27px;border-radius:50%;background:var(--head);display:grid;place-items:center;font-weight:700;flex:none}
+.q .op:hover:not(:disabled){border-color:var(--blue)}
+.q .op.right{border-color:var(--good);background:var(--t-green)}.q .op.wrong{border-color:var(--bad);background:var(--t-bad)}
+.q .op:disabled{cursor:default;opacity:1;color:inherit}
+.q .op[aria-pressed="true"]{border-color:var(--blue);background:var(--t-blue)}
+.q .op.right[aria-pressed="true"]{border-color:var(--good);background:var(--t-green)}
+.q .op.wrong[aria-pressed="true"]{border-color:var(--bad);background:var(--t-bad)}
+.q .fb{display:none;margin-top:6px;font-size:.95rem}.q .fb.show{display:block}
+.q .fld{margin:4px 0}
+.score{font-size:1.5rem;font-weight:800;color:var(--navy)}
+.mrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0;padding:6px 8px;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+.mrow>span{flex:1 1 220px}.mrow select{flex:1 1 200px}
+select.msel{min-height:42px;border:1.5px solid var(--line2);border-radius:8px;background:var(--surface);color:var(--fg);padding:0 8px;font:inherit;max-width:100%}
+select.msel.okf{border-color:var(--good);background:var(--t-green)}select.msel.nof{border-color:var(--bad);background:var(--t-bad)}
+.ar{display:flex;align-items:center;gap:6px;border:1.5px solid var(--navy);background:var(--t-navy);border-radius:9px;padding:3px 6px;margin:4px 0}
+.ar .no{width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--surface);display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:none}
+.ar .nm{flex:1;font-weight:600}
+.ar button{min-width:42px;min-height:38px;border:1.5px solid var(--line2);border-radius:6px;background:var(--surface);font-weight:700;color:var(--navy)}
+.ar.ok{border-color:var(--good);background:var(--t-green)}.ar.bad{border-color:var(--bad);background:var(--t-bad)}
+.rub .chal li{cursor:pointer}
+.timer{font-size:1.6rem;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.sub[hidden]{display:none}
+.jump{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.jump a{min-height:38px;display:inline-flex;align-items:center;padding:0 13px;border:1.5px solid var(--line2);border-radius:19px;background:var(--surface);color:var(--navy);font-weight:700;font-size:.9rem;text-decoration:none;cursor:pointer}
+.jump a:hover{border-color:var(--navy)}
+
+/* refleksi */
+.prog{display:grid;gap:10px}
+.prog .r{display:grid;grid-template-columns:170px 1fr 56px;gap:8px;align-items:center}
+@media (max-width:520px){.prog .r{grid-template-columns:1fr 1fr 48px}}
+.rate{display:grid;gap:8px;margin:8px 0}
+.rate .rw{border:1px solid var(--line);border-radius:11px;padding:8px 11px;background:var(--surface)}
+.rate .ch{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.rate .ch label{flex:1 1 90px;display:flex;justify-content:center;align-items:center;min-height:40px;border:1.5px solid var(--line2);border-radius:9px;cursor:pointer;font-weight:700;text-align:center;font-size:.9rem;padding:0 6px}
+.rate .ch input{position:absolute;opacity:0;pointer-events:none}
+.rate .ch label:has(input:checked){background:var(--navy);color:var(--surface);border-color:var(--navy)}
+.rate .ch label:has(input:focus-visible){outline:3px solid var(--focus)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
+.stat{background:var(--t-blue);border-radius:11px;padding:8px 11px}
+.stat small{display:block}.stat b{font-size:1.2rem;color:var(--navy)}
+.src{display:grid;gap:8px}
+.src .it{border:1px solid var(--line);border-radius:11px;padding:8px 13px;background:var(--surface)}
+.src .it a{font-weight:700;overflow-wrap:anywhere}
+.src .it small{display:block;margin-top:2px}
+.search{display:flex;gap:6px;align-items:center;margin:6px 0}
+.search input{flex:1;min-height:42px;border:1.5px solid var(--line2);border-radius:9px;padding:0 10px;background:var(--surface)}
+
+.toast{width:max-content;position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom,0px));transform:translate(-50%,40px);background:var(--navy);color:var(--surface);padding:9px 16px;border-radius:24px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:92vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(70px,env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--navy);color:var(--surface);display:none;place-items:center;z-index:30;box-shadow:0 3px 10px rgba(0,0,0,.25);padding:0}
+#top.on{display:grid}
+footer{margin-top:20px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:14px}
+footer b{color:var(--navy)}
+.noscript{background:var(--t-bad);padding:12px;margin:12px 0;border-radius:8px}
+
+/* animasi muncul */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+@media print{
+  nav.tabs,.tools,#top,#rbar,.btnrow,.toast,.heroprog,.accbar,.fld,.hart,.thm,.dtool,.fbar{display:none!important}
+  body{background:#fff;color:#000;padding:0;font-size:11pt}
+  .hero{background:#fff;color:#000;border-bottom:2px solid #000}
+  h1,.hero .tp,.hero .sub,.eyebrow{color:#000}
+  .card,details.acc{break-inside:avoid;box-shadow:none}
+  section.pane[hidden]{display:block!important}
+  .sub[hidden]{display:block!important}
+  .js .rv{opacity:1!important;transform:none!important}
+  .svgbox{overflow:visible}
+  details.acc:not([open])>.body{display:block}
+}
+
+/* ===== TM2: OLE ===== */
+.lnkflow{animation:dash 1.4s linear infinite}
+.mini{border:1.5px solid var(--line2);border-radius:12px;background:var(--surface);padding:8px 10px;min-width:0}
+.mini.sheet{border-top:5px solid var(--sheet)}.mini.doc{border-top:5px solid var(--doc)}.mini.slide{border-top:5px solid var(--slide)}.mini.dlg{border-top:5px solid var(--gold)}
+.mh{font-weight:800;color:var(--navy);margin-bottom:6px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mh.gold{color:var(--gold);justify-content:center}
+.mini small{display:block;color:var(--muted);margin-top:4px}
+.st{font-size:.78rem;font-weight:800;border-radius:999px;padding:1px 9px;background:var(--t-green);color:var(--good)}
+.st:empty{display:none}.st.bad{background:var(--t-bad);color:var(--bad)}.st.warn{background:var(--t-gold);color:var(--gold)}
+.cpgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(120px,.6fr) minmax(0,1.1fr);gap:10px;align-items:stretch;outline:none}
+.cpgrid:focus-visible{box-shadow:0 0 0 3px var(--focus);border-radius:12px}
+.olegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0}
+.olegrid3{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,.7fr) minmax(0,1.3fr);gap:10px;margin:8px 0;align-items:start}
+@media (max-width:760px){.cpgrid,.olegrid,.olegrid3{grid-template-columns:1fr}}
+table.mt{border-collapse:collapse;width:100%;font-size:.94rem}
+table.mt th{background:var(--head);border:1px solid var(--line2);padding:3px 7px;text-align:left}
+table.mt td{border:1px solid var(--line);padding:3px 7px}
+table.mt td.n{text-align:right;font-variant-numeric:tabular-nums}
+table.mt tr.pick td{background:var(--t-sheet);outline:2px solid var(--sheet);outline-offset:-2px}
+table.mt tr.rowb{cursor:pointer}
+table.mt tr.rowb:focus-visible{outline:3px solid var(--focus)}
+table.mt tr.tot td{font-weight:800;background:var(--head)}
+table.mt.ed input{width:76px;min-height:32px;border:1.5px solid var(--line2);border-radius:6px;background:var(--surface);color:var(--fg);text-align:right;padding:0 6px}
+table.mt.ed input.flash,.flash{animation:flash 1s ease 2}
+@keyframes flash{50%{box-shadow:0 0 0 4px var(--focus)}}
+.clipcol{border:2px dashed var(--gold);border-radius:12px;padding:8px;background:var(--t-gold);display:flex;flex-direction:column}
+.clipbox{flex:1;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;text-align:center;min-height:90px;font-size:.92rem;color:var(--muted)}
+.clipbox .ci{width:100%;background:var(--surface);border:1.5px solid var(--gold);border-radius:8px;padding:2px 6px;color:var(--fg);font-weight:600}
+.clipbox .k{font-weight:800;color:var(--gold)}
+.cpdoc{min-height:120px;background:#fff;color:#111;border-radius:6px;padding:8px 10px;font-size:.94rem;box-shadow:inset 0 0 0 1px var(--line2)}
+.cpdoc .ln{padding:1px 0;border-bottom:1px dotted #bbb;animation:pop .35s ease}
+.cpdoc .ph{color:#777;font-style:italic}
+@keyframes pop{from{background:#FFF3D6;transform:translateX(-6px)}to{background:transparent;transform:none}}
+.oledoc{background:#fff;color:#111;border-radius:6px;padding:10px 12px;min-height:150px;box-shadow:inset 0 0 0 1px var(--line2);font-size:.94rem}
+.oledoc .hd{font-weight:800;color:#1F3864;margin-bottom:4px}
+.oledoc .none{color:#777;font-style:italic}
+.oleobj{border:2px solid #999;border-radius:8px;padding:6px 8px;margin:8px 0;position:relative;cursor:pointer;background:#fff}
+.oleobj.e{border-color:var(--bad)}.oleobj.l{border-color:#1D7A3C}.oleobj.x{border-color:#999;border-style:dashed}
+.oleobj:focus-visible{outline:3px solid var(--focus)}
+.oleobj .tg{display:inline-flex;gap:6px;align-items:center;font-size:.76rem;font-weight:800;border-radius:999px;padding:0 9px;margin-bottom:4px}
+.oleobj.e .tg{background:#FBE3DF;color:#9C2A1A}.oleobj.l .tg{background:#DDF2E3;color:#1D7A3C}.oleobj.x .tg{background:#eee;color:#555}
+.oleobj .tg.stale{background:#FFF3D6;color:#7A4B00;margin-left:4px}
+.oleobj .eb{position:absolute;right:6px;top:6px;min-height:30px;border:1.5px solid #999;border-radius:6px;background:#fff;color:#222;font-size:.8rem;font-weight:700;padding:0 8px}
+.oleobj table{border-collapse:collapse;width:100%;font-size:.9rem;margin-top:2px}
+.oleobj td,.oleobj th{border:1px solid #999;padding:1px 6px;color:#111}
+.oleobj td.n{text-align:right}
+.oleobj th{background:#e9eef4;text-align:left}
+.oleobj tr.tot td{font-weight:800;background:#f1f1f1}
+.oleobj input{width:64px;min-height:28px;text-align:right;border:1.5px solid #1F4E79;border-radius:5px;color:#111;background:#fff}
+.oleobj .err{color:#B8321F;font-weight:800;padding:8px 4px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:54px;margin-top:4px}
+.bars i{flex:1;background:var(--sheet);border-radius:3px 3px 0 0;position:relative;min-width:12px;transition:height .4s}
+.oleobj.e .bars i{background:#C9561A}
+.bars i::after{content:attr(data-l);position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);font-size:.62rem;color:#555;white-space:nowrap}
+.bars{margin-bottom:16px}
+.icobox{display:flex;gap:8px;align-items:center;font-weight:700;color:#1D7A3C}
+.icobox svg{width:34px;height:34px;stroke:#1D7A3C;fill:none;stroke-width:1.8}
+.sizebar{display:grid;gap:6px;margin:8px 0}
+.sizebar .sr{display:grid;grid-template-columns:130px 1fr 70px;gap:8px;align-items:center;font-size:.9rem}
+.sizebar .tr{background:var(--head);border-radius:6px;height:14px;overflow:hidden}
+.sizebar .tr i{display:block;height:100%;background:var(--doc);transition:width .5s}
+.oleslide{background:#fff;color:#111;border-radius:6px;min-height:190px;padding:8px 12px;box-shadow:inset 0 0 0 1px var(--line2);overflow:visible;font-size:.9rem}
+.oleslide .st1{font-weight:800;color:var(--slide);font-size:1.05rem;margin-bottom:4px}
+.oleslide .objs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px}
+.oleslide .oleobj{margin:0;font-size:.82rem}
+.mini.dlg label{display:flex;flex-direction:column;gap:2px;font-weight:700;margin:4px 0}
+.mini.dlg label.rd{flex-direction:row;align-items:center;gap:6px;font-weight:600;min-height:34px}
+.mini.dlg input[type=checkbox],.mini.dlg input[type=radio]{width:18px;height:18px}
+.mini.dlg select,.fld select{min-height:38px;border:1.5px solid var(--line2);border-radius:6px;background:var(--surface);color:var(--fg);padding:0 6px;max-width:100%}
+.fs{display:grid;gap:6px;font-size:.92rem}
+.fs .fo{border:1.5px solid var(--line2);border-radius:8px;padding:4px 8px;background:var(--surface)}
+.fs .fo b{display:block}
+.fs .fi2{display:flex;gap:6px;align-items:center;padding-left:6px;font-family:Consolas,"Liberation Mono",monospace;font-size:.88rem}
+.fs .fi2.hl{color:var(--good);font-weight:800}
+.lnkbox{font-family:Consolas,"Liberation Mono",monospace;font-size:.9rem;background:var(--code-bg);border-radius:8px;padding:6px 9px;margin-bottom:6px;overflow-wrap:anywhere}
+
+/* ===== TM3: mail merge dan daftar isi ===== */
+.mmex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0}
+@media (max-width:760px){.mmex{grid-template-columns:1fr}}
+.mmbox{border:1.5px solid var(--line2);border-radius:12px;background:#fff;color:#111;padding:8px 12px;font-size:.94rem}
+.mmbox p{margin:6px 0;color:#111}
+.mmh{font-weight:800;color:var(--navy);font-size:.88rem;margin-bottom:2px}
+.mf{background:#FFF3D6;border:1.5px solid #E0A81B;border-radius:5px;padding:0 4px;color:#7A4B00;font-weight:700;white-space:nowrap}
+.mv{background:#DDF2E3;border-radius:5px;padding:0 4px;color:#14532D;font-weight:700}
+.mmletter{line-height:1.7}
+.mmletter select{min-height:32px;border:1.5px solid #E0A81B;border-radius:5px;background:#FFF3D6;color:#7A4B00;font-weight:700;max-width:100%;padding:0 4px}
+.mmletter select.ok{border-color:#1D7A3C;background:#DDF2E3;color:#14532D}
+.mmletter select.no{border-color:#B8321F;background:#FBE3DF;color:#9C2A1A}
+.mmletter p{margin:6px 0;color:#111}
+.mmout{border:2px solid var(--good);border-radius:12px;background:var(--t-green);padding:8px 12px;margin:8px 0;font-size:.92rem}
+.mmout ol{margin:4px 0 0 18px;padding:0}
+.mmout li.bad{color:#9C2A1A;font-weight:700}
+.m2 td,.m2 th{white-space:nowrap}
+.m2 td.cl{cursor:pointer}
+.m2 td.cl:hover{background:var(--t-gold)}
+.m2 td.cl:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.m2 td.flag,.m2 th.flag{outline:3px solid var(--accent);outline-offset:-3px;background:var(--t-gold)}
+.m2 td.hit{background:var(--t-green);outline:3px solid var(--good);outline-offset:-3px}
+.m2 td.fa{background:var(--t-bad);outline:3px solid var(--bad);outline-offset:-3px}
+.m2 tr.titr td{font-weight:800;background:var(--t-navy);text-align:center}
+.m2 tr.blk td{height:28px}
+.m2 th.cl{cursor:pointer}
+.m2out{border:1.5px solid var(--line2);border-radius:12px;background:var(--surface);padding:8px 12px;margin:8px 0;font-size:.92rem}
+.m2out ol{margin:4px 0 0 18px;padding:0}
+.m2out li.bad{color:var(--bad);font-weight:700}
+.m2out li.ok{color:var(--good)}
+.ribbon{display:flex;flex-wrap:wrap;gap:6px;border:1.5px solid var(--line2);border-radius:12px;background:var(--head);padding:8px;margin:8px 0}
+.ribbon button{min-height:54px;flex:1 1 112px;border:1.5px solid var(--line2);border-radius:9px;background:var(--surface);color:var(--fg);font-weight:700;font-size:.88rem;padding:4px 6px;line-height:1.2}
+.ribbon button.dis{opacity:.55}
+.ribbon button.done{border-color:var(--good);background:var(--t-green)}
+.ribbon button.decoy{border-style:dashed}
+.ribbon button:focus-visible{outline:3px solid var(--focus)}
+.m3steps{margin:4px 0 0 20px;padding:0;font-size:.94rem}
+.m3steps li{margin:2px 0;color:var(--muted)}
+.m3steps li.on{color:var(--good);font-weight:800}
+.toc-doc .pr{display:grid;grid-template-columns:132px 1fr 46px;gap:6px;align-items:start;border-bottom:1px dotted #bbb;padding:3px 0}
+.toc-doc select{min-height:32px;border:1.5px solid #1F4E79;border-radius:5px;background:#fff;color:#111;font-size:.82rem;max-width:100%}
+.toc-doc .pt{color:#111;font-size:.9rem}
+.toc-doc .pt.h1{font:800 1.12rem Calibri,Carlito,sans-serif;color:#1F4E79}
+.toc-doc .pt.h2{font:800 1rem Calibri,Carlito,sans-serif;color:#2E75B6;padding-left:10px}
+.toc-doc .pt.h3{font:700 .94rem Calibri,Carlito,sans-serif;color:#2E75B6;padding-left:20px}
+.toc-doc .pg{font-size:.78rem;color:#666;text-align:right}
+.toc-box{min-height:150px}
+.toc-box .te{display:flex;gap:4px;align-items:baseline;color:#111;font-size:.92rem;padding:1px 0}
+.toc-box .te .tt{flex:none;max-width:78%}
+.toc-box .te i{flex:1;border-bottom:1.5px dotted #777;min-width:12px;transform:translateY(-3px)}
+.toc-box .te.l1{font-weight:800}.toc-box .te.l2{padding-left:14px}.toc-box .te.l3{padding-left:28px}
+.toc-box .none{color:#777;font-style:italic}
+.toc-box .err{color:#B8321F;font-weight:800}
+.mini.dlg .m3steps li{list-style:decimal}
+.lbl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.lbl{border:1.5px dashed #888;border-radius:6px;padding:4px 8px;font-size:.86rem;color:#111;background:#fff}
+@media (max-width:520px){#m1Tbl th,#m1Tbl td{padding:3px 4px;font-size:.84rem;white-space:nowrap}}
+
+/* ===== TM19: mesin, lapisan ===== */
+.win .hs ellipse.hit{fill:transparent;stroke:transparent;stroke-width:3;transition:.2s}
+.win .hs:hover ellipse.hit,.win .hs:focus-visible ellipse.hit{fill:rgba(232,112,42,.13);stroke:var(--accent)}
+.win .hs.on ellipse.hit{fill:rgba(232,112,42,.18);stroke:var(--accent);stroke-dasharray:6 3;animation:dash 1s linear infinite}
+.mprog{display:flex;flex-direction:column;gap:6px}
+.prow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:4px 6px;border-radius:8px;border:1px solid transparent}
+.prow.cur{background:var(--t-gold);border-color:var(--gold)}
+.prow .pn{width:22px;text-align:right;font-weight:800;color:var(--muted)}
+.prow select,.prow input{min-height:36px;border:1.5px solid var(--line2);border-radius:7px;background:var(--surface);color:var(--fg);padding:0 6px;font:inherit}
+.prow .pd{width:84px}
+.prow select.po{min-width:132px}
+.mmem{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
+.mmem .mc{border:1.5px solid var(--purple);background:var(--t-purple);border-radius:8px;padding:4px 2px;text-align:center}
+.mmem .mc small{display:block;font-weight:800;color:var(--purple)}
+.mmem .mc b{display:block;font-size:1.05rem}
+.mmem .mc.emp b{font-weight:500;color:var(--muted);font-size:.82rem}
+.mmem .mc.flash{animation:flash 1s ease 2}
+.mregs{display:flex;gap:8px;flex-wrap:wrap}
+.mregs .reg{flex:1 1 110px;border:1.5px solid var(--good);background:var(--t-green);border-radius:8px;padding:6px 8px;text-align:center}
+.mregs .reg.out{border-color:var(--slide);background:var(--t-slide)}
+.mregs .reg small{display:block;font-weight:700;color:var(--muted)}
+.mregs .reg b{font-size:1.3rem}
+.m3steps li.on{color:var(--good);font-weight:800}
+.m3steps li.cur{color:var(--fg);font-weight:800}
+.sc select{min-height:40px;border:1.5px solid var(--line2);border-radius:8px;background:var(--surface);color:var(--fg);padding:0 8px;font:inherit;max-width:100%}
+
+/* ===== TM20: penjadwal, status proses, multitasking ===== */
+.gantt{display:flex;min-height:56px;margin:10px 0 30px;position:relative;border:1.5px solid var(--line2);border-radius:9px;background:var(--surface)}
+.gempty{padding:16px;color:var(--muted);align-self:center}
+.gseg{position:relative;min-width:2px;display:flex;align-items:center;justify-content:center;border-right:1.5px solid rgba(0,0,0,.28);color:#1a1a1a;font-weight:800;font-size:12px}
+.gseg:first-child{border-radius:7px 0 0 7px}
+.gseg.idle{background:repeating-linear-gradient(45deg,var(--line) 0 5px,var(--surface) 5px 10px)}
+.gseg b{overflow:hidden;white-space:nowrap;padding:0 2px}
+.gseg i{position:absolute;left:-1px;bottom:-21px;font:600 10.5px var(--font);color:var(--muted);font-style:normal}
+.gend{position:absolute;right:0;bottom:-21px;font:600 10.5px var(--font);color:var(--muted)}
+.stn{cursor:pointer;outline:none}.stn .box{transition:.2s}
+.stn:hover .box,.stn:focus-visible .box,.stn.on .box{fill:var(--t-gold);stroke-width:4}
+.tkrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(24px,1fr));gap:3px;margin:8px 0}
+.tk{height:30px;border-radius:5px;border:1px solid rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#1a1a1a}
+.tk.idle{background:repeating-linear-gradient(45deg,var(--line) 0 4px,var(--surface) 4px 8px);border-style:dashed}
+.rng{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
+.rng input[type=range]{flex:1;min-width:140px}
+.rng b{min-width:56px}
+.prow .pnm{width:104px}.prow .pda,.prow .pdb{width:84px}
+.mprog .pn{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;text-align:center;font-size:12px}
+.phead{display:flex;gap:6px;padding:0 6px;font-size:12px;font-weight:700;color:var(--muted)}
+.phead span:nth-child(1){width:30px}.phead span:nth-child(2){width:104px}.phead span:nth-child(3),.phead span:nth-child(4){width:84px}
+
+/* ===== TM21: manajer sumber daya ===== */
+.rmapps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:8px 0}
+.rmapp{display:flex;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:2px solid var(--line2);border-radius:12px;background:var(--surface);color:var(--text);font:inherit;cursor:pointer}
+.rmapp[aria-pressed="true"]{border-color:var(--good);background:var(--t-green)}
+.rmapp .sw{width:16px;height:34px;border-radius:5px;border:1px solid rgba(0,0,0,.3);flex:none}
+.rmapp .in{display:flex;flex-direction:column;flex:1;min-width:0}.rmapp small{color:var(--muted);font-size:11.5px}
+.rmapp .go{font-weight:800;color:var(--accent)}
+.tk.os{background:var(--ink,#1F4E79);color:#fff;border-style:solid}
+.rmbar{display:flex;align-items:center;gap:8px;margin:4px 0}.rmbar .nm{width:110px;font-weight:700;font-size:13px}
+.rmbar .bar{flex:1;height:14px;border-radius:7px;background:var(--line);overflow:hidden}.rmbar .bar i{display:block;height:100%}
+/* TM27: pilihan panjang pada praktik 5 tidak boleh melebarkan halaman */
+#lab5 .fld label{flex:1 1 240px;min-width:0}
+#lab5 .fld select{width:100%;max-width:100%;min-width:0;padding:6px 10px;min-height:42px;height:auto;white-space:normal;text-overflow:ellipsis}
+
+</style>
+<script>document.documentElement.className+=" js";try{var t=localStorage.getItem("ld8tm28.theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></symbol>
+<symbol id="i-slide" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M10.5 7.5l4 2.5-4 2.5z"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.5L4 20a1 1 0 0 0 .9 1.5h14.2A1 1 0 0 0 20 20l-6-10.5V2M8.5 2h7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/><path d="M3 12A9 9 0 0 1 18.5 5.8L21 8"/><path d="M21 3v5h-5"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-cards" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 16M15.5 7.5 13.5 16M9 6h6"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-kbd" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 6-9 16-9 0 10-3 16-9 16z"/><path d="M4 21c3-5 6-8 11-10"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-15-6.7L3 13"/></symbol>
+<symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></symbol>
+</svg>
+
+<div id="rbar"></div>
+<div class="wrap">
+<header class="hero" id="mulai"><div class="in">
+<svg class="hart" viewBox="0 0 400 300" aria-hidden="true">
+  <g stroke="#FDEBDD" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round" fill="none"><path d="M200 150L90 70M200 150L310 70M200 150L90 230M200 150L310 230"/></g>
+  <circle cx="200" cy="150" r="52" fill="#1F4E79" stroke="#78B0F0" stroke-width="4"/><text x="200" y="146" fill="#fff" style="font:800 18px Calibri,Carlito,sans-serif;text-anchor:middle">Karier</text><text x="200" y="168" fill="#fff" style="font:800 18px Calibri,Carlito,sans-serif;text-anchor:middle">Informatika</text>
+  <g style="font:800 13px Calibri,Carlito,sans-serif;text-anchor:middle"><rect x="40" y="46" width="100" height="48" rx="12" fill="#9CC8F2"/><text x="90" y="76" fill="#10243a">Profesi</text><rect x="260" y="46" width="100" height="48" rx="12" fill="#9EDDB4"/><text x="310" y="76" fill="#0d3b22">Sertifikasi</text><rect x="40" y="206" width="100" height="48" rx="12" fill="#F8B98A"/><text x="90" y="236" fill="#3a1d08">Portofolio</text><rect x="260" y="206" width="100" height="48" rx="12" fill="#D2B5EE"/><text x="310" y="236" fill="#2e0f4d">Kontribusi</text></g>
+  <text x="200" y="282" style="font:800 12px Calibri,Carlito,sans-serif;fill:#FFC857;text-anchor:middle">Belajar sepanjang hayat</text>
+  <g fill="#FFC857"><circle cx="372" cy="22" r="5" class="blink"/><circle cx="20" cy="20" r="4"/><circle cx="378" cy="282" r="4"/></g>
+</svg>
+<button class="thm" id="thm" type="button" aria-label="Ganti mode terang atau gelap"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg></button>
+<div class="txt">
+<div class="eyebrow">Informatika · Fase E · Kelas X · Literasi Digital (LD8)</div>
+<h1>LD8-TM28 · Profesi dan Sertifikasi Informatika</h1>
+<p class="tp"><b>Tujuan pembelajaran:</b> mengenal ragam profesi dan sertifikasi di bidang Informatika serta merefleksikan peluang karier Informatika untuk masa depan Indonesia.</p>
+<div class="sub">Mulai dari <b>Diagnostik</b>, lanjut ke <b>Materi</b>, coba <b>Ruang praktik</b> (Studio Karier Informatika, cocokkan profesi, jenis sertifikat, pilih sertifikasi, peta jalan karier), kerjakan <b>Latihan</b>, lalu isi <b>Refleksi</b>. <b>Halaman ini bekerja tanpa internet</b>; hanya tautan di tab Sumber yang butuh internet.</div>
+<div class="heroprog" aria-live="polite"><div class="row"><span>Kemajuan belajarmu</span><span id="hpTxt">0 / 19</span></div><div class="bar"><i id="hpBar"></i></div></div>
+</div>
+</div></header>
+
+<nav class="tabs" aria-label="Bagian halaman"><div class="in" id="tabs" role="tablist">
+<button role="tab" data-t="diagnostik" aria-selected="true"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg>Diagnostik</button>
+<button role="tab" data-t="materi" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Materi</button>
+<button role="tab" data-t="praktik" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg>Ruang praktik</button>
+<button role="tab" data-t="latihan" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Latihan</button>
+<button role="tab" data-t="refleksi" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg>Refleksi</button>
+<button role="tab" data-t="sumber" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Sumber</button>
+</div></nav>
+<noscript><div class="noscript">Halaman ini memakai JavaScript untuk bagian interaktif. Aktifkan JavaScript di browser.</div></noscript>
+
+<main>
+<!-- ===================== DIAGNOSTIK ===================== -->
+<section class="pane" id="p-diagnostik">
+<div class="card rv"><div class="ttl"><span class="ibub g"><svg class="ic" aria-hidden="true"><use href="#i-slide"/></svg></span><h2 style="margin:0">Skenario: Rina ingin berkarier di bidang Informatika</h2></div>
+<div class="svgbox"><svg viewBox="0 0 560 210" role="img" aria-label="Alur menuju karier Informatika dari minat dan kekuatan, bekal belajar dan proyek, bukti kemampuan, pekerjaan atau usaha, hingga kontribusi bagi Indonesia, dengan pertanyaan langkah apa yang bisa dimulai sejak kelas X" style="max-width:640px">
+<defs><linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE0F5"/><stop offset="1" stop-color="#EAF6FC"/></linearGradient><marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1F4E79"/></marker></defs>
+<rect width="560" height="210" rx="14" fill="url(#gsky)"/>
+<g style="font:800 12px Calibri,Carlito,sans-serif;text-anchor:middle">
+<rect x="16" y="50" width="92" height="52" rx="12" fill="#F2DA8C"/><text x="62" y="73" fill="#3d3000">Minat</text><text x="62" y="90" fill="#3d3000" style="font-weight:600;font-size:11px">dan kekuatan</text>
+<rect x="122" y="50" width="92" height="52" rx="12" fill="#9EDDB4"/><text x="168" y="73" fill="#0d3b22">Bekal</text><text x="168" y="90" fill="#0d3b22" style="font-weight:600;font-size:11px">belajar, proyek</text>
+<rect x="228" y="50" width="92" height="52" rx="12" fill="#9CC8F2"/><text x="274" y="73" fill="#10243a">Bukti</text><text x="274" y="90" fill="#10243a" style="font-weight:600;font-size:11px">kemampuan</text>
+<rect x="334" y="50" width="104" height="52" rx="12" fill="#F8B98A"/><text x="386" y="73" fill="#3a1d08">Pekerjaan</text><text x="386" y="90" fill="#3a1d08" style="font-weight:600;font-size:11px">atau usaha</text>
+<rect x="452" y="50" width="92" height="52" rx="12" fill="#D2B5EE"/><text x="498" y="73" fill="#2e0f4d">Kontribusi</text><text x="498" y="90" fill="#2e0f4d" style="font-weight:600;font-size:11px">bagi Indonesia</text></g>
+<g stroke="#1F4E79" stroke-width="3" fill="none"><path d="M110 76h10" marker-end="url(#ahd)"/><path d="M216 76h10" marker-end="url(#ahd)"/><path d="M322 76h10" marker-end="url(#ahd)"/><path d="M440 76h10" marker-end="url(#ahd)"/><path d="M498 108v34H62v-30" stroke-dasharray="6 5" marker-end="url(#ahd)"/></g>
+<text x="280" y="166" style="font:700 12px Calibri,Carlito,sans-serif;fill:#1F4E79;text-anchor:middle">belajar sepanjang hayat</text>
+<text x="280" y="192" style="font:700 12px Calibri,Carlito,sans-serif;fill:#b3261e;text-anchor:middle">langkah apa yang bisa kamu mulai sejak kelas X?</text>
+</svg></div>
+<p>Rina, murid kelas X di <b>SMA Negeri 2 Tanjung Raja</b> (program Adiwiyata), senang membantu temannya memperbaiki laptop dan membuat grafik dari data sampah sekolah. Ia ingin berkarier di bidang Informatika, tetapi bingung: <i>apa saja pekerjaannya? apakah harus punya sertifikat? dan bagaimana kariernya nanti bermanfaat bagi daerahnya?</i> Seorang temannya menyarankan membeli “sertifikat cepat” lewat internet supaya langsung terlihat hebat.</p>
+<ol><li>Pekerjaan apa saja yang ada di bidang Informatika, dan mana yang paling cocok dengan minat Rina?</li><li>Apa itu sertifikasi, dan mengapa “sertifikat cepat” belum tentu berguna?</li></ol>
+<div class="callout gold"><b class="h">Catatan</b><p>Nama dan kejadiannya fiktif dan hanya untuk latihan. Pertanyaan pemandu: <b>bagaimana mengenal profesi dan sertifikasi Informatika, lalu menyusun langkah karier yang bermanfaat bagi diri sendiri dan Indonesia?</b></p></div>
+</div>
+
+<div class="card rv"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg></span><h2 style="margin:0">Ingat kembali bekalmu</h2></div>
+<p class="small">Catatan singkat dari pengalaman dan materi sebelumnya. Baca dulu, lalu jawab pertanyaan diagnostik di bawah.</p>
+<div class="callout blue"><b class="h">Dari LD7 (HaKI)</b><p>Kamu sudah belajar menghargai hak cipta dan lisensi. Sikap itu juga menjadi bagian dari <b>etika profesi</b>: seorang profesional jujur terhadap karyanya dan karya orang lain.</p></div>
+<div class="callout blue"><b class="h">Dari pelajaran Informatika</b><p>Berpikir komputasional, pemrograman, jaringan, data, dan keamanan yang kamu pelajari adalah <b>bekal dasar</b> banyak profesi di bidang ini.</p></div>
+<div class="callout gold"><b class="h">Catatan</b><p>Diagnostik ini <b>tidak dinilai</b>. Tujuannya agar kamu dan guru tahu bagian mana yang perlu diperkuat.</p></div>
+</div>
+
+<div class="card rv"><div class="ttl"><span class="ibub"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></span><h2 style="margin:0">Pertanyaan diagnostik</h2></div>
+<p class="small">Lima pertanyaan pengetahuan awal, lalu tiga pertanyaan <b>survei</b> (tidak ada jawaban benar atau salah).</p>
+<div id="diagBox"></div><div class="msg" id="diagRes"></div>
+<div class="btnrow"><button class="btn ghost small" type="button" id="diagRst">Ulangi diagnostik</button><button class="btn small" type="button" data-tab="materi">Lanjut ke Materi</button></div>
+</div>
+</section>
+
+<!-- ===================== MATERI ===================== -->
+<section class="pane" id="p-materi" hidden>
+<div class="card rv" id="tujuan"><div class="ttl"><span class="ibub"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg></span><h2 style="margin:0">Mulai dari pertanyaan</h2></div>
+<ul><li>Apakah bekerja di bidang Informatika hanya berarti menjadi pemrogram?</li><li>Apa bedanya <b>ijazah</b>, <b>sertifikat pelatihan</b>, dan <b>sertifikat kompetensi</b>?</li><li>Masalah apa di daerahmu yang bisa dibantu oleh orang yang menguasai Informatika?</li></ul>
+<nav class="jump" aria-label="Navigasi cepat materi"><a data-go="itp1">ITP-1 Ragam profesi</a><a data-go="itp2">ITP-2 Sertifikasi</a><a data-go="itp3">ITP-3 Peluang karier</a><a data-go="peta">Peta pikiran</a><a data-go="kartu">Kartu istilah</a><a data-go="rangkuman">Rangkuman</a></nav></div>
+
+<div class="card rv"><div class="ttl"><span class="ibub g"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><h2 style="margin:0">Tujuan dan indikator</h2></div>
+<div class="tablebox"><table class="t">
+<tr><th>Capaian (CP)</th><td>Murid mampu mengenal profesi bidang Informatika.</td></tr>
+<tr><th>TP · TM28</th><td><b>Mengenal ragam profesi dan sertifikasi di bidang Informatika serta merefleksikan peluang karier Informatika untuk masa depan Indonesia.</b></td></tr>
+</table></div>
+<div class="tablebox"><table class="t"><tr><th>ITP</th><th>Murid mampu…</th><th>Ada di</th></tr>
+<tr><td><b>1</b></td><td>mengidentifikasi ragam profesi di bidang Informatika.</td><td>Materi A · Praktik 1, 2 · Latihan</td></tr>
+<tr><td><b>2</b></td><td>menjelaskan jenis-jenis sertifikasi yang relevan di bidang Informatika.</td><td>Materi B · Praktik 3, 4 · Latihan</td></tr>
+<tr><td><b>3</b></td><td>merefleksikan peluang karier Informatika untuk masa depan Indonesia.</td><td>Materi C · Praktik 1, 5 · Refleksi</td></tr></table></div>
+<h3>Posisi modul ini dalam rangkaian literasi digital</h3>
+<div class="tl"><div class="tm"><b class="n">LD9 · Budaya digital</b><p style="margin:0">Digitalisasi budaya Indonesia dan kolaborasi di ruang digital.</p></div>
+<div class="tm"><b class="n">LD7 · HaKI</b><p style="margin:0">Hak cipta, lisensi, dan sikap menghargai karya.</p></div>
+<div class="tm now"><b class="n">LD8 · sekarang</b><p style="margin:0">Profesi, sertifikasi, dan peluang karier Informatika.</p></div>
+<div class="tm"><b class="n">Berikutnya</b><p style="margin:0">Keamanan jaringan dan akun, mengikuti urutan pada ATP.</p></div></div>
+</div>
+
+<details class="acc rv"><summary>Catatan untuk guru: alur Pembelajaran Mendalam, TPACK-STEM, dan asesmen</summary><div class="body">
+<p class="small">Bagian ini boleh dibuka atau ditutup. Isinya usulan; silakan sesuaikan dengan kondisi kelas.</p>
+<div class="tablebox"><table class="t"><tr><th>Pengalaman belajar</th><th>Kegiatan murid</th><th>Fitur halaman</th><th>Waktu</th></tr>
+<tr><td><b>Memahami</b> (berkesadaran)</td><td>Menggali ragam profesi Informatika, perbedaan ijazah, sertifikat pelatihan, dan sertifikat kompetensi, serta peran BNSP dan LSP (Buku Siswa Bab 3.E).</td><td>Diagnostik, Materi A dan B, peta pikiran, kartu istilah</td><td>± 25 menit</td></tr>
+<tr><td><b>Mengaplikasi</b> (bermakna)</td><td>Menjalankan Studio Karier Informatika, mencocokkan tugas dengan profesi, membedakan jenis sertifikat, memilih sertifikasi, dan menyusun peta jalan karier.</td><td>Materi C, Praktik 1–5</td><td>± 45 menit</td></tr>
+<tr><td><b>Merefleksi</b> (menggembirakan)</td><td>Mengerjakan latihan, menulis jurnal refleksi tentang cita-cita dan kontribusi bagi daerah, serta menyusun komitmen.</td><td>Latihan, Refleksi</td><td>± 20 menit</td></tr></table></div>
+<p class="small">Alokasi ATP: 2 JP. Bila waktu terbatas, murid mengerjakan Praktik 1 dan 5 di kelas, sedangkan Praktik 2–4 dan latihan sebagai tugas mandiri. Sangat dianjurkan mengundang narasumber (alumni, praktisi TIK, atau guru) untuk bercerita singkat tentang pekerjaannya.</p>
+<h3>TPACK-STEM</h3>
+<ul><li><b>Content:</b> profesi Informatika, kompetensi, ijazah dan sertifikat, BNSP, LSP, SKKNI, sertifikasi industri, portofolio, dan peluang karier.</li><li><b>Pedagogy:</b> simulasi keputusan, klasifikasi kasus, wawancara praktisi, penyusunan peta jalan karier, dan refleksi.</li><li><b>Technology:</b> halaman simulator ini, pencarian informasi lowongan dan standar kompetensi, serta platform kursus dan GitHub atau situs portofolio pada praktik nyata.</li><li><b>Sains, Teknik, Matematika:</b> membaca data proyeksi kebutuhan talenta (selisih pasokan dan kebutuhan), keamanan data, dan penalaran tentang sistem.</li></ul>
+<h3>Hubungan dengan berpikir komputasional</h3>
+<ul><li><b>Dekomposisi:</b> memecah siklus pembuatan produk digital menjadi peran.</li><li><b>Pengenalan pola:</b> mengenali pola keterampilan yang dibutuhkan tiap profesi.</li><li><b>Abstraksi:</b> merangkum profesi dan sertifikasi dalam tabel perbandingan.</li><li><b>Algoritma:</b> urutan langkah menyusun peta jalan karier.</li></ul>
+<h3>Dimensi Profil Lulusan yang relevan</h3>
+<p>Kemandirian (merencanakan belajar), penalaran kritis (menilai informasi dan sertifikat), kreativitas, komunikasi, kolaborasi, kewargaan (kontribusi bagi Indonesia), serta kepedulian lingkungan (Adiwiyata).</p>
+<h3>Miskonsepsi yang sering muncul</h3>
+<ul><li>“Bekerja di bidang Informatika sama dengan menjadi pemrogram.”</li><li>“Makin banyak sertifikat berarti makin pasti diterima kerja.”</li><li>“Sertifikat kehadiran pelatihan sama dengan sertifikat kompetensi.”</li><li>“Profesi Informatika hanya ada di kota besar atau perusahaan teknologi.”</li></ul>
+<h3>Diferensiasi dan asesmen</h3>
+<ul><li><b>Remedial:</b> ulangi Praktik 2 dan 3, kartu istilah, serta pilihan ganda dan benar-salah.</li><li><b>Pengayaan:</b> uraian HOTS, Tantangan 90 detik, dan mewawancarai satu praktisi atau alumni.</li><li><b>Asesmen:</b> awal (Diagnostik), formatif (Praktik dan Latihan otomatis), sumatif (uraian dengan rubrik, peta jalan karier, dan jurnal refleksi).</li></ul>
+<h3>Catatan teknis</h3>
+<p>Rujukan Buku Siswa Bab 3 subbab E “Budaya Karier dan Beragam Sertifikasi di Bidang Informatika”. Definisi sertifikasi kompetensi kerja, SKKNI, dan BNSP dirujuk dari PP No. 23 Tahun 2004; daftar profesi dari materi LMS SPADA Indonesia; contoh sertifikasi industri dari halaman CompTIA dan Coursera. Angka kebutuhan talenta digital berasal dari pemberitaan resmi pemerintah dan <b>berubah menurut sumber dan tahun</b>; gunakan sebagai gambaran, bukan ramalan pasti. Syarat, biaya, dan masa berlaku sertifikasi berbeda-beda; periksa situs penyelenggara.</p>
+</div></details>
+
+<!-- PETA PIKIRAN -->
+<div class="card rv" id="peta"><div class="ttl"><span class="ibub p"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg></span><h2 style="margin:0">Peta pikiran</h2></div>
+<p class="small">Ketuk atau tekan Enter pada simpul untuk membaca penjelasannya. Geser ke samping bila layar sempit.</p>
+<div class="svgbox min mm"><svg id="mmSvg" viewBox="0 55 800 450" role="group" aria-label="Peta pikiran profesi, sertifikasi, dan peluang karier di bidang Informatika"></svg></div>
+<div class="mminfo" id="mmInfo" aria-live="polite"><b class="t">Pilih salah satu simpul.</b></div>
+<details class="acc" style="margin-top:10px"><summary>Versi teks peta konsep</summary><div class="body">
+<div class="cmap"><div class="cm-root">Karier di bidang Informatika</div>
+<div class="cm-br">
+<div class="cm-b c-blue"><h4>Profesi</h4><ul><li>Pengembang (perangkat lunak, web, aplikasi)</li><li>Data dan kecerdasan artifisial</li><li>Jaringan dan keamanan siber</li><li>Uji dan dukungan teknis</li></ul><a data-go="itp1">ITP-1</a></div>
+<div class="cm-b c-green"><h4>Sertifikasi</h4><ul><li>Ijazah, pelatihan, kompetensi</li><li>BNSP, LSP, SKKNI</li><li>Sertifikasi industri</li><li>Memilih dengan cermat</li></ul><a data-go="itp2">ITP-2</a></div>
+<div class="cm-b c-orange"><h4>Peluang</h4><ul><li>Kebutuhan talenta digital</li><li>Bidang pemakai TIK</li><li>Jalur belajar</li><li>Peta jalan karier</li></ul><a data-go="itp3">ITP-3</a></div>
+<div class="cm-b c-purple"><h4>Bekal</h4><ul><li>Portofolio</li><li>Etika profesi</li><li>Keterampilan lunak</li><li>Belajar sepanjang hayat</li></ul><a data-go="itp3">ITP-3</a></div>
+</div></div></details>
+</div>
+
+<div class="accbar"><button class="btn ghost small" type="button" id="accOpen">Buka semua pengayaan</button><button class="btn ghost small" type="button" id="accClose">Tutup semua</button></div>
+<!-- ITP 1 -->
+<div class="card itp rv" id="itp1"><div class="row"><div class="ttl"><span class="ibub"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg></span><h2 style="margin:0">A. Ragam profesi di bidang Informatika</h2></div><button class="btn small" data-paham="1" aria-pressed="false" type="button">Saya paham</button></div>
+<div class="callout blue"><b class="h">KONSEP KUNCI · Informatika lebih luas daripada “jadi pemrogram”</b><p><b>Profesi</b> adalah pekerjaan yang menuntut keahlian tertentu dan tanggung jawab etis. <b>Kompetensi</b> adalah kemampuan menerapkan pengetahuan, keterampilan, dan sikap kerja. Bidang Informatika memiliki banyak peran yang saling melengkapi: ada yang membangun produk digital, ada yang mengolah data, ada yang menjaga jaringan, dan ada yang melindungi sistem.</p></div>
+
+<h3>Sepuluh profesi yang sering ditemui</h3>
+<div class="tablebox"><table class="t"><tr><th>Profesi</th><th>Tugas utama</th><th>Bekal yang dilatih</th></tr>
+<tr><td><b>Pengembang perangkat lunak</b> (software developer)</td><td>Merancang, membangun, dan memelihara perangkat lunak dengan berbagai bahasa pemrograman</td><td>Algoritma, pemrograman, pemecahan masalah</td></tr>
+<tr><td><b>Pengembang web</b></td><td>Membangun dan memelihara situs agar berfungsi baik dan menarik pengguna</td><td>HTML, CSS, JavaScript, desain antarmuka</td></tr>
+<tr><td><b>Pengembang aplikasi seluler</b></td><td>Membuat aplikasi untuk ponsel dan tablet</td><td>Pemrograman, memahami berbagai platform</td></tr>
+<tr><td><b>Analis dan ilmuwan data</b></td><td>Mengumpulkan dan menganalisis data besar, termasuk dengan pembelajaran mesin, untuk menjadi wawasan keputusan</td><td>Statistika, spreadsheet, pemrograman, visualisasi</td></tr>
+<tr><td><b>Spesialis kecerdasan artifisial (AI)</b></td><td>Mengembangkan algoritma dan model yang belajar dari data</td><td>Matematika, pemrograman, data</td></tr>
+<tr><td><b>Spesialis keamanan siber</b></td><td>Melindungi sistem dan jaringan dari ancaman: merancang strategi, memantau, dan menanggapi insiden</td><td>Jaringan, kriptografi dasar, kewaspadaan dan etika</td></tr>
+<tr><td><b>Spesialis jaringan</b></td><td>Merencanakan, memasang, dan memelihara jaringan komputer organisasi</td><td>Jaringan, perangkat keras, pemecahan masalah</td></tr>
+<tr><td><b>Penguji perangkat lunak</b> (QA engineer)</td><td>Menguji perangkat lunak agar memenuhi standar mutu sebelum dirilis dan menemukan galat</td><td>Ketelitian, skenario uji, komunikasi</td></tr>
+<tr><td><b>Dukungan teknis TI</b> (IT support)</td><td>Membantu pengguna, mengatasi masalah perangkat keras dan lunak, dan menjaga sistem berjalan</td><td>Komunikasi, perangkat dan sistem operasi</td></tr>
+<tr><td><b>Konsultan TI</b></td><td>Menjembatani tim teknis dan klien serta menasihati teknologi yang meningkatkan efisiensi</td><td>Komunikasi, analisis kebutuhan, pemahaman teknologi</td></tr></table></div>
+<p class="small">Daftar ini contoh, bukan seluruhnya. Banyak profesi saling berkaitan, dan nama jabatan di perusahaan dapat berbeda-beda.</p>
+
+<h3>Jelajahi: siapa mengerjakan apa dalam sebuah produk digital</h3>
+<p>Ketuk salah satu tahap untuk melihat profesi yang berperan di dalamnya.</p>
+<div class="svgbox min"><svg class="flowsvg" viewBox="0 0 720 190" role="group" aria-label="Lima tahap produk digital: merencanakan, membangun, menguji, menjalankan, dan melindungi" style="max-width:720px">
+<defs><marker id="ah1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--accent)"/></marker></defs>
+<path d="M2 36H420" stroke="var(--good)" stroke-width="4" stroke-linecap="round"/><text x="211" y="26" class="h" style="fill:var(--good)">MEMBUAT</text>
+<path d="M449 36H718" stroke="var(--blue)" stroke-width="4" stroke-linecap="round"/><text x="583" y="26" class="h" style="fill:var(--blue)">MENJAGA</text>
+<path class="arr" d="M126 98H147" marker-end="url(#ah1)"/><path class="arr" d="M275 98H296" marker-end="url(#ah1)"/><path class="arr" d="M424 98H445" marker-end="url(#ah1)"/><path class="arr" d="M573 98H594" marker-end="url(#ah1)"/>
+<path class="arr" d="M658 130V166H62V130" stroke-dasharray="6 5" marker-end="url(#ah1)"/><text x="360" y="184" class="s">dikembangkan terus berdasarkan umpan balik</text>
+<g class="stn" data-s="0" tabindex="0" role="button" aria-label="Merencanakan"><rect class="box" x="0" y="70" width="124" height="58" rx="12" stroke="var(--gold)"/><text x="62" y="96" class="h">1 Rencana</text><text x="62" y="114" class="s">kebutuhan dan data</text></g>
+<g class="stn" data-s="1" tabindex="0" role="button" aria-label="Membangun"><rect class="box" x="149" y="70" width="124" height="58" rx="12" stroke="var(--sheet)"/><text x="211" y="96" class="h">2 Bangun</text><text x="211" y="114" class="s">kode dan tampilan</text></g>
+<g class="stn" data-s="2" tabindex="0" role="button" aria-label="Menguji"><rect class="box" x="298" y="70" width="124" height="58" rx="12" stroke="var(--doc)"/><text x="360" y="96" class="h">3 Uji</text><text x="360" y="114" class="s">mutu dan galat</text></g>
+<g class="stn" data-s="3" tabindex="0" role="button" aria-label="Menjalankan"><rect class="box" x="447" y="70" width="124" height="58" rx="12" stroke="var(--slide)"/><text x="509" y="96" class="h">4 Jalankan</text><text x="509" y="114" class="s">jaringan, dukungan</text></g>
+<g class="stn" data-s="4" tabindex="0" role="button" aria-label="Melindungi"><rect class="box" x="596" y="70" width="124" height="58" rx="12" stroke="var(--purple)"/><text x="658" y="96" class="h">5 Lindungi</text><text x="658" y="114" class="s">keamanan siber</text></g>
+</svg></div>
+<div class="dayinfo" id="rsInfo" aria-live="polite"><b class="t">Pilih salah satu tahap.</b></div>
+
+<h3>Bukan hanya di perusahaan teknologi</h3>
+<p>Keterampilan Informatika dibutuhkan di hampir semua bidang: pertanian, kesehatan, pendidikan, keuangan, pariwisata, budaya, hingga pengelolaan lingkungan. Seorang analis data bisa bekerja di dinas lingkungan, dan seorang spesialis jaringan bisa bekerja di sekolah atau puskesmas.</p>
+<h3>Keterampilan yang dibutuhkan di semua profesi</h3>
+<div class="tablebox"><table class="t"><tr><th>Keterampilan</th><th>Contoh pada dunia kerja</th></tr>
+<tr><td><b>Berpikir komputasional dan pemecahan masalah</b></td><td>Memecah masalah besar menjadi bagian kecil dan menyusun langkah solusi</td></tr>
+<tr><td><b>Komunikasi dan kolaborasi</b></td><td>Menjelaskan masalah teknis kepada pengguna dan bekerja dalam tim</td></tr>
+<tr><td><b>Etika dan tanggung jawab</b></td><td>Menjaga data pribadi, menghargai hak cipta dan lisensi, dan jujur pada hasil kerja</td></tr>
+<tr><td><b>Belajar sepanjang hayat</b></td><td>Teknologi berubah cepat sehingga pengetahuan harus terus diperbarui</td></tr></table></div>
+<div class="callout purple"><b class="h">Miskonsepsi</b><p>“Kalau tidak suka menulis kode, berarti tidak cocok di Informatika.” Banyak peran, seperti analisis data, pengujian, jaringan, dukungan teknis, dan konsultasi, lebih menekankan ketelitian, komunikasi, dan penalaran daripada menulis kode sepanjang hari.</p></div>
+</div>
+
+<!-- ITP 2 -->
+<div class="card itp rv" id="itp2"><div class="row"><div class="ttl"><span class="ibub g"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><h2 style="margin:0">B. Jenis-jenis sertifikasi di bidang Informatika</h2></div><button class="btn small" data-paham="2" aria-pressed="false" type="button">Saya paham</button></div>
+<div class="callout blue"><b class="h">KONSEP KUNCI · Sertifikasi = pengakuan atas kemampuan yang diuji</b><p>Menurut PP No. 23 Tahun 2004 (Pasal 1 angka 1), <b>sertifikasi kompetensi kerja</b> adalah proses pemberian sertifikat kompetensi yang dilakukan secara sistematis dan objektif melalui <b>uji kompetensi</b>. Pengujiannya mengacu pada standar kompetensi, yaitu <b>SKKNI</b> (Standar Kompetensi Kerja Nasional Indonesia) dan/atau standar internasional.</p></div>
+
+<h3>Ijazah, sertifikat pelatihan, dan sertifikat kompetensi</h3>
+<div class="tablebox"><table class="t"><tr><th>Jenis</th><th>Diberikan karena</th><th>Contoh</th></tr>
+<tr><td><b>Ijazah</b></td><td>Dinyatakan lulus suatu jenjang pendidikan</td><td>Ijazah SMA, ijazah sarjana</td></tr>
+<tr><td><b>Sertifikat pelatihan</b></td><td>Mengikuti atau menyelesaikan pelatihan (belum tentu ada uji kemampuan)</td><td>Sertifikat kehadiran workshop atau webinar</td></tr>
+<tr><td><b>Sertifikat kompetensi</b></td><td>Lolos <b>uji kompetensi</b> yang menilai kemampuan kerja berdasarkan standar</td><td>Sertifikat kompetensi dari LSP berlisensi BNSP; sertifikasi industri yang diperoleh lewat ujian</td></tr></table></div>
+
+<h3>Sertifikasi kompetensi nasional: SKKNI, BNSP, dan LSP</h3>
+<div class="tablebox"><table class="t"><tr><th>Istilah</th><th>Artinya</th></tr>
+<tr><td><b>SKKNI</b></td><td>Rumusan kemampuan kerja yang mencakup pengetahuan, keterampilan, dan sikap kerja (PP No. 23 Tahun 2004, Pasal 1 angka 2)</td></tr>
+<tr><td><b>BNSP</b></td><td>Badan Nasional Sertifikasi Profesi; lembaga yang independen dan bertanggung jawab kepada Presiden (Pasal 2)</td></tr>
+<tr><td><b>LSP</b></td><td>Lembaga Sertifikasi Profesi yang berlisensi BNSP dan melaksanakan sertifikasi; “kepanjangan tangan” BNSP. Menyiapkan bahan uji, menyediakan asesor terlatih, dan menilai peserta</td></tr></table></div>
+<p class="small">Skema sertifikasi, syarat peserta, biaya, dan masa berlaku sertifikat berbeda-beda untuk tiap skema dan LSP. Tanyakan kepada LSP yang bersangkutan atau lihat informasi di situs BNSP.</p>
+
+<h3>Sertifikasi industri (vendor)</h3>
+<p>Selain sertifikasi nasional, banyak perusahaan dan lembaga teknologi menerbitkan sertifikasi yang diakui industri. Ada yang <b>vendor-netral</b> (membahas konsep umum yang berlaku di berbagai produk) dan ada yang <b>terkait produk atau platform tertentu</b>.</p>
+<p>Pilih kelompok untuk melihat contoh sertifikasi, penerbit, dan fokusnya.</p>
+<div class="seg" id="chSeg" role="group" aria-label="Pilih kelompok sertifikasi"></div>
+<div class="tablebox"><table class="t" id="chTab"></table></div>
+<div class="dayinfo" id="chInfo" aria-live="polite"></div>
+
+<h3>Cara memilih sertifikasi dengan cermat</h3>
+<div class="tablebox"><table class="t"><tr><th>Pertanyaan</th><th>Mengapa penting</th></tr>
+<tr><td>Apa tujuan kariermu, dan apa yang diminta pekerjaan atau pendidikan yang kamu incar?</td><td>Sertifikasi yang tepat bergantung pada tujuan, bukan sekadar yang paling terkenal</td></tr>
+<tr><td>Siapa penyelenggaranya, dan apakah resmi?</td><td>Sertifikat dari penyelenggara tidak jelas belum tentu diakui</td></tr>
+<tr><td>Apakah ada ujian atau penilaian kemampuan nyata?</td><td>Sertifikat tanpa uji tidak membuktikan kompetensi</td></tr>
+<tr><td>Berapa biaya, syarat, dan masa berlakunya?</td><td>Setiap sertifikasi punya ketentuan sendiri dan dapat berubah</td></tr>
+<tr><td>Sudahkah kamu menguasai dasarnya dan memiliki bukti karya?</td><td>Sertifikat melengkapi, bukan menggantikan, kemampuan dan portofolio</td></tr></table></div>
+<div class="callout gold"><b class="h">Waspada sertifikat instan</b><p>Menjual sertifikat tanpa ujian, memakai “joki” ujian, atau memalsukan sertifikat adalah tindakan tidak jujur yang dapat merugikan kariermu dan melanggar etika profesi. Kejujuran terhadap kemampuan sendiri adalah bekal profesional yang paling penting.</p></div>
+</div>
+<!-- ITP 3 -->
+<div class="card itp rv" id="itp3"><div class="row"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></span><h2 style="margin:0">C. Peluang karier Informatika untuk masa depan Indonesia</h2></div><button class="btn small" data-paham="3" aria-pressed="false" type="button">Saya paham</button></div>
+<div class="callout blue"><b class="h">KONSEP KUNCI · Karier yang bermanfaat bagi diri dan bangsa</b><p>Merefleksikan peluang karier berarti menimbang <b>minat dan kekuatanmu</b>, <b>kebutuhan nyata</b> di sekitarmu dan di Indonesia, serta <b>langkah yang bisa kamu mulai sekarang</b>. Karier bukan hanya soal penghasilan, tetapi juga kontribusi.</p></div>
+
+<h3>Mengapa kebutuhan talenta digital meningkat?</h3>
+<p>Ekonomi dan layanan publik semakin bergantung pada teknologi digital. Menurut pernyataan Wakil Menteri Komunikasi dan Digital (10 Agustus 2026), Indonesia memerlukan sekitar <b>9 juta talenta digital</b> hingga 2030, sedangkan pasokan yang dapat dihasilkan sekitar <b>3 juta</b>, sehingga ada <b>selisih sekitar 6 juta</b>. Ia juga menyatakan celah itu tidak dapat ditutup pemerintah sendiri; perlu kolaborasi pemerintah, industri, dan lembaga pendidikan.</p>
+<div class="callout gold"><b class="h">Membaca angka dengan kritis</b><p>Pemberitaan lain (Juni 2025) menyebut perkiraan kebutuhan <b>12 juta</b> hingga 2030, dan periode serta cara hitungnya tidak selalu sama. Jadi angka-angka ini <b>proyeksi</b> yang berubah menurut sumber dan tahun. Gunakan sebagai gambaran arah, bukan jaminan lowongan. Selalu tanyakan: siapa yang menyatakan, kapan, dan bagaimana menghitungnya?</p></div>
+
+<h3>Dari masalah di sekitarmu ke peluang karier</h3>
+<div class="tablebox"><table class="t"><tr><th>Masalah atau kebutuhan</th><th>Contoh solusi digital</th><th>Profesi yang berperan</th></tr>
+<tr><td>Sampah sekolah dan lingkungan (Adiwiyata)</td><td>Aplikasi pencatat bank sampah dan grafik pengurangan sampah</td><td>Pengembang aplikasi, analis data</td></tr>
+<tr><td>Layanan kesehatan di daerah</td><td>Pencatatan data pasien yang aman dan layanan konsultasi daring</td><td>Pengembang, spesialis keamanan siber</td></tr>
+<tr><td>Pendidikan dan akses belajar</td><td>Platform belajar dan sumber belajar daring</td><td>Pengembang web, dukungan teknis, konsultan TI</td></tr>
+<tr><td>UMKM dan perajin</td><td>Toko daring dan katalog produk (lihat modul budaya digital)</td><td>Pengembang web, analis data pemasaran</td></tr>
+<tr><td>Ancaman siber</td><td>Pemantauan jaringan, perlindungan data pribadi, dan edukasi pengguna</td><td>Spesialis keamanan siber, spesialis jaringan</td></tr>
+<tr><td>Pengambilan keputusan berbasis data</td><td>Dasbor data, model prediksi, dan sistem rekomendasi</td><td>Analis data, spesialis AI</td></tr></table></div>
+
+<h3>Jalur belajar menuju karier</h3>
+<div class="tablebox"><table class="t"><tr><th>Jalur</th><th>Catatan</th></tr>
+<tr><td><b>Pendidikan formal</b></td><td>Kuliah di bidang informatika atau terkait, atau pendidikan vokasi</td></tr>
+<tr><td><b>Pelatihan dan kursus</b></td><td>Banyak program pelatihan digital; contohnya Digital Talent Scholarship dari Komdigi. Menurut Katadata (2 Desember 2026), program terbaru dibuka bagi lulusan SMK dan pencari kerja, jadi periksa syarat resmi sebelum mendaftar</td></tr>
+<tr><td><b>Proyek dan komunitas</b></td><td>Mengerjakan proyek nyata, mengikuti lomba, atau bergabung dengan komunitas belajar</td></tr>
+<tr><td><b>Sertifikasi</b></td><td>Menguatkan bukti kompetensi bila sesuai tujuan (lihat Materi B)</td></tr>
+<tr><td><b>Magang dan wirausaha</b></td><td>Belajar langsung di dunia kerja atau merintis usaha digital</td></tr></table></div>
+
+<h3>Lembar peta jalan karierku</h3>
+<div class="tablebox"><table class="t"><tr><th>Bagian</th><th>Pertanyaan pemandu</th><th>Contoh</th></tr>
+<tr><td><b>1 Minat dan kekuatan</b></td><td>Kegiatan Informatika apa yang paling kamu sukai?</td><td>Menganalisis data sampah sekolah</td></tr>
+<tr><td><b>2 Profesi sasaran</b></td><td>Profesi apa yang paling dekat dengan minatmu?</td><td>Analis data</td></tr>
+<tr><td><b>3 Masalah yang ingin dibantu</b></td><td>Masalah apa di daerahmu yang ingin kamu bantu?</td><td>Pengelolaan sampah di Tanjung Raja</td></tr>
+<tr><td><b>4 Bekal belajar</b></td><td>Pelajaran, kursus, atau proyek apa yang akan kamu tempuh?</td><td>Spreadsheet, dasar statistik, dan proyek mini</td></tr>
+<tr><td><b>5 Bukti kemampuan</b></td><td>Portofolio dan sertifikasi apa yang akan kamu bangun?</td><td>Portofolio analisis data; sertifikasi bila sesuai</td></tr>
+<tr><td><b>6 Etika dan evaluasi</b></td><td>Bagaimana kamu menjaga kejujuran dan memperbarui rencana?</td><td>Mencantumkan sumber data; meninjau rencana setiap tahun</td></tr></table></div>
+<div class="callout gold"><b class="h">Tugas proyek mini</b><p>Isi lembar peta jalan karier di atas untuk dirimu sendiri. Wawancarai satu praktisi, alumni, atau guru tentang pekerjaannya, lalu bandingkan dengan rencanamu. Rencana ini boleh berubah; yang penting kamu mulai berpikir dan bertindak.</p></div>
+
+<h3>Pertanyaan refleksi terpandu</h3>
+<ol><li>Profesi apa yang paling menarik bagimu dan mengapa?</li><li>Masalah apa di daerahmu yang bisa dibantu dengan Informatika?</li><li>Apa satu langkah kecil yang bisa kamu mulai bulan ini?</li><li>Bagaimana kamu menjaga kejujuran saat membangun portofolio dan sertifikasi?</li></ol>
+<div class="callout green"><b class="h">Kaitan dengan Adiwiyata</b><p>Peluang karier juga ada pada isu lingkungan: pemantauan sampah, energi, dan air dengan sensor dan data, serta aplikasi untuk mengelola bank sampah. Proyek Adiwiyata di sekolah dapat menjadi portofolio pertamamu.</p></div>
+</div>
+
+<div class="card rv" id="kartu"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-cards"/></svg></span><h2 style="margin:0">Kartu istilah</h2></div>
+<p class="small">Ketuk kartu untuk membaliknya. Gunakan tombol untuk berpindah. Tombol <b>Acak</b> mengacak urutan kartu.</p>
+<div class="fc"><button class="fcard" id="fcard" type="button" aria-live="polite"><div class="face front"><div class="hint" id="fcNo"></div><div class="term" id="fcTerm"></div><div class="hint">ketuk untuk melihat artinya</div></div><div class="face back"><div id="fcDef"></div><div class="ex" id="fcEx"></div></div></button></div>
+<div class="fcnav"><button class="btn ghost small" type="button" id="fcPrev">Sebelumnya</button><button class="btn ghost small" type="button" id="fcShuf">Acak</button><button class="btn small" type="button" id="fcNext">Berikutnya</button></div>
+</div>
+
+<!-- RANGKUMAN -->
+<div class="card rv" id="rangkuman"><div class="ttl"><span class="ibub g"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></span><h2 style="margin:0">Rangkuman inti</h2></div>
+<div class="tablebox"><table class="t"><tr><th></th><th>Ragam profesi</th><th>Sertifikasi</th><th>Peluang karier</th></tr>
+<tr><th>Gagasan</th><td>Banyak peran: pengembang, data dan AI, jaringan, keamanan siber, pengujian, dukungan teknis, konsultasi</td><td>Pengakuan kompetensi lewat uji, nasional (BNSP, LSP, SKKNI) maupun industri</td><td>Kebutuhan talenta digital besar; peluang ada di banyak bidang dan daerah</td></tr>
+<tr><th>Istilah</th><td>Profesi, kompetensi</td><td>Ijazah, sertifikat pelatihan, sertifikat kompetensi, vendor-netral</td><td>Portofolio, peta jalan, belajar sepanjang hayat</td></tr>
+<tr><th>Konsep BK</th><td>Dekomposisi</td><td>Abstraksi, pengenalan pola</td><td>Algoritma</td></tr></table></div>
+<ul><li><b>Profesi</b> di bidang Informatika beragam; tidak semua berarti menulis kode setiap hari.</li><li><b>Ijazah</b>, <b>sertifikat pelatihan</b>, dan <b>sertifikat kompetensi</b> berbeda: yang terakhir diberikan setelah lolos uji kompetensi.</li><li><b>Sertifikasi nasional</b> mengacu pada SKKNI dan dilaksanakan oleh LSP berlisensi BNSP; <b>sertifikasi industri</b> diterbitkan lembaga atau perusahaan teknologi.</li><li>Pilih sertifikasi sesuai <b>tujuan karier</b>, dari penyelenggara resmi, dengan ujian nyata; hindari sertifikat instan.</li><li>Kebutuhan talenta digital Indonesia besar, tetapi angkanya adalah <b>proyeksi</b>. Bangun <b>portofolio</b>, jaga etika, dan terus belajar.</li></ul>
+<div class="callout blue"><b class="h">Jembatan ke modul berikutnya</b><p>Setelah mengenal profesi dan peluang karier, kamu siap melindungi diri dan data di dunia digital: <b>keamanan jaringan, autentikasi, dan konfigurasi akun</b>. Lanjutkan sesuai urutan pada ATP.</p></div>
+<div class="btnrow"><button class="btn" type="button" data-tab="praktik">Lanjut ke Ruang praktik</button></div>
+</div>
+</section>
+<!-- ===================== PRAKTIK ===================== -->
+<section class="pane" id="p-praktik" hidden>
+<div class="card rv"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg></span><h2 style="margin:0">Ruang praktik</h2></div>
+<p>Lima kegiatan untuk mengenal <b>profesi</b>, membedakan <b>sertifikat</b>, memilih <b>sertifikasi</b>, dan menyusun <b>peta jalan karier</b>. Skenarionya Rina, murid kelas X yang ingin berkarier di bidang Informatika. Selesaikan <b>misi</b> atau jawab semua situasi; tanda centang muncul otomatis.</p>
+<nav class="jump" aria-label="Navigasi cepat praktik"><a data-go="lab1">1 Studio Karier Informatika</a><a data-go="lab2">2 Cocokkan profesi</a><a data-go="lab3">3 Jenis sertifikat</a><a data-go="lab4">4 Pilih sertifikasi</a><a data-go="lab5">5 Peta jalan karier</a></nav></div>
+
+<!-- LAB 1 -->
+<div class="card lab doc rv" id="lab1"><div class="row"><div class="ttl"><span class="ibub d"><svg class="ic" aria-hidden="true"><use href="#i-slide"/></svg></span><h2 style="margin:0">Praktik 1 · Studio Karier Informatika</h2></div><span class="pill ok donebadge">Selesai</span></div>
+<p>Kamu membantu Rina merencanakan kariernya. Pada <b>lima tahap</b>, pilih tindakan yang kamu sarankan. Empat meter menunjukkan <b>pemahaman diri</b>, <b>kompetensi nyata</b>, <b>bukti dan sertifikasi yang sah</b>, serta <b>cepat dan praktis</b>. Pilihan boleh diganti kapan saja.</p>
+<div id="stBox"></div>
+<div class="olegrid">
+<div class="mini sheet"><div class="mh">Kesiapan karier <span class="st">0–100%</span></div><div id="stMeter" aria-live="polite"></div></div>
+<div class="mini doc"><div class="mh">Catatan konselor</div><div id="stVerdict" aria-live="polite"><p class="small">Pilih tindakan pada setiap tahap untuk melihat hasilnya.</p></div></div></div>
+<div class="btnrow"><button class="btn ghost small" type="button" id="stRst">Mulai ulang</button></div>
+<div class="labgrid"><div><b>Misi</b><ul class="chal" id="l1Chal"></ul></div><div><div class="callout gold"><b class="h">Petunjuk</b><p>Jalur “pintas” terasa <b>cepat dan praktis</b>, tetapi menurunkan <b>pemahaman diri</b>, <b>kompetensi nyata</b>, dan <b>bukti yang sah</b>. Karier yang kuat dibangun bertahap dan jujur.</p></div></div></div>
+</div>
+
+<!-- LAB 2 -->
+<div class="card lab sheet rv" id="lab2"><div class="row"><div class="ttl"><span class="ibub g"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg></span><h2 style="margin:0">Praktik 2 · Cocokkan tugas dengan profesi</h2></div><span class="pill ok donebadge">Selesai</span></div>
+<p>Tentukan profesi yang paling sesuai dengan setiap tugas di sekolah. Selesai bila semua situasi terjawab benar.</p>
+<div id="q2Box"></div><div class="row"><b id="q2Score">Benar: 0 / 8</b><button class="btn ghost small" type="button" id="q2Rst">Ulangi</button></div>
+</div>
+
+<!-- LAB 3 -->
+<div class="card lab doc rv" id="lab3"><div class="row"><div class="ttl"><span class="ibub d"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><h2 style="margin:0">Praktik 3 · Jenis sertifikat apa ini?</h2></div><span class="pill ok donebadge">Selesai</span></div>
+<p>Golongkan setiap keterangan ke jenis dokumen yang tepat: ijazah, sertifikat pelatihan, atau sertifikat kompetensi.</p>
+<div id="q3Box"></div><div class="row"><b id="q3Score">Benar: 0 / 8</b><button class="btn ghost small" type="button" id="q3Rst">Ulangi</button></div>
+</div>
+
+<!-- LAB 4 -->
+<div class="card lab slide rv" id="lab4"><div class="row"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><h2 style="margin:0">Praktik 4 · Pilih sertifikasi yang tepat</h2></div><span class="pill ok donebadge">Selesai</span></div>
+<p>Setiap situasi menyebut tujuan seseorang. Pilih sertifikasi yang paling sesuai. Ingat: pilih berdasarkan tujuan, bukan yang paling terkenal.</p>
+<div id="q4Box"></div><div class="row"><b id="q4Score">Benar: 0 / 8</b><button class="btn ghost small" type="button" id="q4Rst">Ulangi</button></div>
+</div>
+
+<!-- LAB 5 -->
+<div class="card lab rv" id="lab5"><div class="row"><div class="ttl"><span class="ibub o"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg></span><h2 style="margin:0">Praktik 5 · Peta jalan karierku</h2></div><span class="pill ok donebadge">Selesai</span></div>
+<p>Bagian A: untuk setiap profil murid, pilih <b>profesi sasaran</b> dan <b>langkah pertama</b> yang paling tepat. Bagian B: tinjau rencana karier Rina dan tandai bagian yang perlu diperbaiki.</p>
+<h3>A. Pilih profesi dan langkah pertama</h3>
+<div class="seg" id="adSeg" role="group" aria-label="Pilih profil murid"></div>
+<p id="adProfile" class="small" style="margin:8px 0 0"></p>
+<div class="fld" style="margin-top:8px"><label>Profesi sasaran<select id="adFmt"></select></label><label>Langkah pertama<select id="adCh"></select></label></div>
+<div class="dayinfo" id="adInfo" aria-live="polite"><b class="t">Pilih profil, profesi sasaran, dan langkah pertama.</b></div>
+<div class="labgrid"><div><b>Misi bagian A</b><ul class="chal" id="l5Chal"></ul></div><div><div class="callout gold"><b class="h">Petunjuk</b><p>Tanyakan: profesi mana yang paling dekat dengan <b>minat dan kekuatan</b> murid itu, dan <b>langkah apa</b> yang membangun kemampuan nyata, bukan sekadar sertifikat?</p></div></div></div>
+<h3>B. Tinjau rencana karier “Rina”</h3>
+<p class="small">Rencana berisi enam butir. Tandai tiap butir: <b>aman dipakai</b> atau <b>perlu diperbaiki</b>.</p>
+<div id="q5Box"></div><div class="row"><b id="q5Score">Benar: 0 / 6</b><button class="btn ghost small" type="button" id="q5Rst">Ulangi</button></div>
+</div>
+</section>
+<!-- ===================== LATIHAN ===================== -->
+<section class="pane" id="p-latihan" hidden>
+<div class="card rv"><div class="ttl"><span class="ibub"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><h2 style="margin:0">Latihan</h2></div>
+<p>Pilih bentuk soal. Label <b>L1</b> memahami, <b>L2</b> mengaplikasi, <b>L3</b> merefleksi. Jawaban diperiksa setelah seluruh soal pada satu bagian selesai dijawab (tekan <b>Periksa</b>), kecuali soal uraian.</p>
+<div class="seg" id="subSeg" role="group" aria-label="Bentuk soal"></div></div>
+<div class="card sub" id="sub-mcq"><h3 style="margin-top:0">Pilihan ganda</h3><p class="small">Pilih satu jawaban untuk setiap soal, lalu tekan Periksa untuk melihat hasil dan penjelasannya.</p><div id="qb-mcq"></div><div class="btnrow"><button class="btn small" type="button" data-chk="mcq">Periksa</button><button class="btn ghost small" type="button" data-rst="mcq">Ulangi</button><b id="sc-mcq" class="score"></b></div></div>
+<div class="card sub" id="sub-multi" hidden><h3 style="margin-top:0">Pilihan ganda kompleks</h3><p class="small">Pilih <b>semua</b> jawaban yang benar, lalu tekan Periksa.</p><div id="qb-multi"></div><div class="btnrow"><button class="btn small" type="button" data-chk="multi">Periksa</button><button class="btn ghost small" type="button" data-rst="multi">Ulangi</button><b id="sc-multi" class="score"></b></div></div>
+<div class="card sub" id="sub-tf" hidden><h3 style="margin-top:0">Benar atau salah</h3><p class="small">Tentukan apakah setiap pernyataan benar atau salah, lalu tekan Periksa.</p><div id="qb-tf"></div><div class="btnrow"><button class="btn small" type="button" data-chk="tf">Periksa</button><button class="btn ghost small" type="button" data-rst="tf">Ulangi</button><b id="sc-tf" class="score"></b></div></div>
+<div class="card sub" id="sub-match" hidden><h3 style="margin-top:0">Menjodohkan</h3><p class="small">Pasangkan setiap butir dengan pilihan yang sesuai, lalu tekan Periksa.</p><div id="qb-match"></div><div class="btnrow"><button class="btn small" type="button" data-chk="match">Periksa</button><button class="btn ghost small" type="button" data-rst="match">Ulangi</button><b id="sc-match" class="score"></b></div></div>
+<div class="card sub" id="sub-short" hidden><h3 style="margin-top:0">Isian singkat</h3><p class="small">Ketik satu kata atau frasa singkat, lalu tekan Periksa atau Enter.</p><div id="qb-short"></div><div class="btnrow"><button class="btn small" type="button" data-chk="short">Periksa</button><button class="btn ghost small" type="button" data-rst="short">Ulangi</button><b id="sc-short" class="score"></b></div></div>
+<div class="card sub" id="sub-order" hidden><h3 style="margin-top:0">Mengurutkan</h3><p class="small">Susun langkah dengan tombol ▲ ▼, lalu tekan Periksa.</p><div id="qb-order"></div><div class="btnrow"><button class="btn small" type="button" data-chk="order">Periksa</button><button class="btn ghost small" type="button" data-rst="order">Acak ulang</button><b id="sc-order" class="score"></b></div></div>
+<div class="card sub" id="sub-uraian" hidden><h3 style="margin-top:0">Soal uraian (termasuk HOTS)</h3><p class="small">Tulis jawabanmu dulu, baru buka kunci dan rubrik. Centang butir rubrik yang sudah kamu penuhi untuk menilai dirimu.</p><div id="qb-uraian"></div></div>
+<div class="card sub" id="sub-tantang" hidden><h3 style="margin-top:0">Tantangan 90 detik</h3><p class="small">Jawab sebanyak mungkin dari soal acak (pilihan ganda dan benar-salah) sebelum waktu habis.</p><div id="qb-tantang"></div></div>
+</section>
+
+<!-- ===================== REFLEKSI ===================== -->
+<section class="pane" id="p-refleksi" hidden>
+<div class="card rv"><div class="ttl"><span class="ibub p"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg></span><h2 style="margin:0">Refleksi</h2></div>
+<p class="small">Catatan ini tersimpan di perangkatmu saja dan tidak dikirim ke mana pun. Gunakan tombol Unduh bila ingin menyerahkannya kepada guru.</p>
+<h3>Pertanyaan refleksi</h3><div id="refBox"></div>
+<h3>Penilaian diri</h3><div class="rate" id="rateBox"></div>
+<h3>Rencana tindak lanjutku</h3><p class="small">Ketuk komitmen yang akan kamu lakukan.</p><div id="protBox"></div>
+<div class="btnrow"><button class="btn" type="button" id="refSave">Simpan refleksi</button><button class="btn ghost" type="button" id="refDl"><svg class="ic" aria-hidden="true"><use href="#i-dl"/></svg>Unduh catatan (.txt)</button></div></div>
+<div class="card rv"><h2>Ringkasan kemajuan</h2><div class="prog" id="progBox"></div>
+<div class="callout green" id="progMsg" style="margin-top:12px"><b class="h">Terus semangat</b><p>Kerjakan kegiatan yang belum selesai, lalu kembali ke sini.</p></div>
+<div class="btnrow"><button class="btn ghost" type="button" id="btnPrint"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Cetak</button><button class="btn ghost" type="button" id="btnReset"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Ulang dari awal</button></div></div>
+</section>
+
+<!-- ===================== SUMBER ===================== -->
+<section class="pane" id="p-sumber" hidden>
+<div class="card rv"><div class="ttl"><span class="ibub"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h2 style="margin:0">Sumber belajar</h2></div>
+<p class="small">Tautan ditemukan melalui pencarian pada 4–13 Desember 2026 dan dapat berubah. Beberapa halaman tidak dapat dibuka langsung oleh penyusun sehingga hanya dijelaskan fungsinya; mohon periksa sebelum dibagikan kepada murid.</p>
+<h3>Buku dan portal resmi Kemendikdasmen</h3>
+<div class="src">
+<div class="it"><a href="https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Informatika_BS_KLS_X_Rev.pdf" target="_blank" rel="noopener">Buku Siswa Informatika Kelas X (revisi)</a><small>Bab 3 subbab E “Budaya Karier dan Beragam Sertifikasi di Bidang Informatika”: karier, sertifikasi, dan Informatika untuk masa depan Indonesia (nomor halaman mohon dicek pada buku Anda).</small></div>
+<div class="it"><a href="https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Informatika_BG_KLS_X_Rev.pdf" target="_blank" rel="noopener">Buku Guru Informatika Kelas X (revisi)</a><small>Panduan khusus Bab 3, alur aktivitas plugged dan unplugged.</small></div>
+<div class="it"><a href="https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Informatika-BS-KLS-X.pdf" target="_blank" rel="noopener">Informatika BS KLS X (Pusat Perbukuan)</a><small>Tautan alternatif Buku Siswa pada situs Pusat Perbukuan.</small></div>
+<div class="it"><a href="https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Informatika-BG-KLS-X.pdf" target="_blank" rel="noopener">Informatika BG KLS X (Pusat Perbukuan)</a><small>Tautan alternatif Buku Guru.</small></div>
+<div class="it"><a href="https://rumah.pendidikan.go.id/ruang/murid" target="_blank" rel="noopener">Rumah Pendidikan · Ruang Murid</a><small>Pintu masuk layanan belajar untuk murid: sumber belajar, latihan soal, buku, dan Belajar.id.</small></div>
+<div class="it"><a href="https://murid.kemendikdasmen.go.id/sumber-belajar" target="_blank" rel="noopener">Sumber Belajar Kemendikdasmen</a><small>Portal pembelajaran digital interaktif untuk semua jenjang.</small></div>
+<div class="it"><a href="https://buku.kemendikdasmen.go.id/katalog" target="_blank" rel="noopener">Katalog Buku Kemendikdasmen</a><small>Buku teks dan nonteks resmi dari Pusat Perbukuan.</small></div>
+<div class="it"><a href="https://belajar.id" target="_blank" rel="noopener">Belajar.id</a><small>Akun belajar terpadu untuk layanan pendidikan digital.</small></div>
+</div>
+<h3>Profesi dan peluang karier Informatika</h3>
+<div class="src">
+<div class="it"><a href="https://lmsspada.kemdiktisaintek.go.id/mod/page/view.php?id=149760&amp;lang=id" target="_blank" rel="noopener">Jenis-jenis Profesi di Bidang Komputer · LMS SPADA Indonesia</a><small>Daftar sepuluh profesi di bidang komputer beserta uraian singkat tugasnya.</small></div>
+<div class="it"><a href="https://teknologi.bisnis.com/read/20260810/84/1995059/komdigi-gaet-sektor-swasta-tutup-defisit-6-juta-talenta-digital-pada-2030" target="_blank" rel="noopener">Komdigi gaet sektor swasta tutup defisit 6 juta talenta digital pada 2030 · Bisnis.com</a><small>Berita 10 Agustus 2026: kebutuhan sekitar 9 juta talenta digital, pasokan sekitar 3 juta, selisih sekitar 6 juta.</small></div>
+<div class="it"><a href="https://katadata.co.id/digital/teknologi/6a7a8143689d0/ri-masih-kekurangan-6-juta-talenta-digital-di-tengah-maraknya-ancaman-siber" target="_blank" rel="noopener">RI masih kekurangan 6 juta talenta digital di tengah maraknya ancaman siber · Katadata</a><small>Berita 11 Agustus 2026 tentang pernyataan yang sama dan kaitannya dengan keamanan siber.</small></div>
+<div class="it"><a href="https://investortrust.id/business/70129/kebutuhan-talenta-digital-indonesia-melonjak-jadi-12-juta-hingga-2030" target="_blank" rel="noopener">Kebutuhan talenta digital Indonesia melonjak jadi 12 juta hingga 2030 · InvestorTrust</a><small>Berita 20 Juni 2025 dengan angka berbeda; contoh bahwa proyeksi berubah menurut sumber dan tahun.</small></div>
+<div class="it"><a href="https://katadata.co.id/digital/teknologi/6b0fc18cbb800/komdigi-buka-peluang-lulusan-smk-dan-pencari-kerja-belajar-ai-gratis" target="_blank" rel="noopener">Komdigi buka peluang lulusan SMK dan pencari kerja belajar AI gratis · Katadata</a><small>Berita 2 Desember 2026 tentang Digital Talent Scholarship; periksa syarat resmi bagi lulusan SMA.</small></div>
+</div>
+<h3>Sertifikasi kompetensi dan sertifikasi industri</h3>
+<div class="src">
+<div class="it"><a href="https://peraturan.go.id/files/pp23-2004.pdf" target="_blank" rel="noopener">PP No. 23 Tahun 2004 tentang Badan Nasional Sertifikasi Profesi · peraturan.go.id</a><small>Dasar hukum BNSP: pengertian sertifikasi kompetensi kerja, SKKNI, dan peran LSP.</small></div>
+<div class="it"><a href="https://bnsp.go.id" target="_blank" rel="noopener">Badan Nasional Sertifikasi Profesi (BNSP)</a><small>Situs resmi BNSP, termasuk informasi skema sertifikasi dan LSP.</small></div>
+<div class="it"><a href="https://www.idntimes.com/business/economy/lsp-adalah-c1c2-01-tg1j7-lmpydn" target="_blank" rel="noopener">LSP adalah… · IDN Times</a><small>Penjelasan singkat tentang Lembaga Sertifikasi Profesi berlisensi BNSP.</small></div>
+<div class="it"><a href="https://www.comptia.org/en-eu/blog/best-it-certifications-for-beginners/" target="_blank" rel="noopener">Best IT certifications for beginners · CompTIA</a><small>Gambaran sertifikasi pemula seperti Tech+, A+, Network+, dan Security+ (bahasa Inggris).</small></div>
+<div class="it"><a href="https://www.coursera.org/ca/articles/essential-it-certifications-entry-level-and-beginner" target="_blank" rel="noopener">Essential IT certifications for entry level and beginners · Coursera</a><small>Ringkasan sertifikasi pemula dari CompTIA, Cisco, Microsoft, AWS, dan Google (bahasa Inggris).</small></div>
+</div>
+<h3>Pencarian cepat</h3>
+<div class="search"><input type="search" id="srcQ" placeholder="Cari sumber, misalnya: profesi, sertifikasi, BNSP, talenta digital" aria-label="Cari sumber"><span class="small" id="srcN"></span></div>
+</div>
+</section>
+</main>
+
+<footer class="rv">
+<p>Disusun oleh <b>Parida Indrawati, S.Pd.</b><br>Mata pelajaran Informatika<br>SMA Negeri 2 Tanjung Raja</p>
+</footer>
+</div>
+
+<button id="top" type="button" aria-label="Kembali ke atas"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){"use strict";
+/* ===== util ===== */
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var KEY="ld8tm28.";
+function sget(k,d){try{var v=localStorage.getItem(KEY+k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+function sset(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function mk(html){var d=document.createElement("div");d.innerHTML=html.trim();return d.firstChild}
+var toastT;
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove("on")},2200)}
+function debounce(f,ms){var t;return function(){var a=arguments,s=this;clearTimeout(t);t=setTimeout(function(){f.apply(s,a)},ms)}}
+
+/* ===== tema ===== */
+function curDark(){var a=document.documentElement.getAttribute("data-theme");if(a)return a==="dark";return window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches}
+function paintThemeIcon(){var u=$("#thm use");if(u)u.setAttribute("href",curDark()?"#i-sun":"#i-moon")}
+$("#thm").addEventListener("click",function(){var t=curDark()?"light":"dark";document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("ld8tm28.theme",t)}catch(e){}paintThemeIcon()});
+paintThemeIcon();
+
+/* ===== kemajuan ===== */
+var PROG=[
+ {k:"diag",l:"Diagnostik",g:0},{k:"p1",l:"Paham ITP-1",g:0},{k:"p2",l:"Paham ITP-2",g:0},{k:"p3",l:"Paham ITP-3",g:0},{k:"kartu",l:"Kartu istilah",g:0},
+ {k:"lab1",l:"Praktik 1 · Studio Karier Informatika",g:1},{k:"lab2",l:"Praktik 2 · Cocokkan profesi",g:1},{k:"lab3",l:"Praktik 3 · Jenis sertifikat",g:1},{k:"lab4",l:"Praktik 4 · Pilih sertifikasi",g:1},{k:"lab5",l:"Praktik 5 · Peta jalan karier",g:1},
+ {k:"mcq",l:"Pilihan ganda",g:2},{k:"multi",l:"Ganda kompleks",g:2},{k:"tf",l:"Benar-salah",g:2},{k:"match",l:"Menjodohkan",g:2},{k:"short",l:"Isian singkat",g:2},{k:"order",l:"Mengurutkan",g:2},{k:"uraian",l:"Uraian",g:2},{k:"tantang",l:"Tantangan 90 detik",g:2},
+ {k:"refleksi",l:"Refleksi",g:3}];
+var GROUPS=["Memahami","Mengaplikasi (praktik)","Latihan","Merefleksi"];
+var done=sget("done",{});
+function updProg(){
+  var n=PROG.filter(function(p){return done[p.k]}).length;
+  $("#hpTxt").textContent=n+" / "+PROG.length;$("#hpBar").style.width=(n/PROG.length*100)+"%";
+  $$("[data-paham]").forEach(function(b){b.setAttribute("aria-pressed",done["p"+b.dataset.paham]?"true":"false");b.textContent=done["p"+b.dataset.paham]?"Sudah paham ✓":"Saya paham"});
+  ["lab1","lab2","lab3","lab4","lab5"].forEach(function(k){var c=$("#"+k);if(c)c.classList.toggle("isdone",!!done[k])});
+  renderProgress();
+}
+function mark(k,msg){if(done[k])return;done[k]=1;sset("done",done);updProg();toast(msg||"Kemajuan tersimpan ✓")}
+function renderProgress(){
+  var box=$("#progBox");if(!box)return;
+  var h="";
+  GROUPS.forEach(function(g,gi){var items=PROG.filter(function(p){return p.g===gi});var c=items.filter(function(p){return done[p.k]}).length;var pc=Math.round(c/items.length*100);
+    h+='<div class="r"><b>'+g+'</b><div class="bar"><i style="width:'+pc+'%"></i></div><span>'+c+'/'+items.length+'</span></div>'});
+  box.innerHTML=h;
+  var n=PROG.filter(function(p){return done[p.k]}).length;var m=$("#progMsg");
+  if(m){var left=PROG.filter(function(p){return !done[p.k]}).map(function(p){return p.l});
+    m.innerHTML=n===PROG.length?'<b class="h">Semua kegiatan selesai</b><p>Hebat! Kamu telah menyelesaikan TM28 dan siap melanjutkan ke modul berikutnya pada ATP.</p>':'<b class="h">Terus semangat ('+n+' dari '+PROG.length+')</b><p>Belum selesai: '+esc(left.slice(0,6).join(", "))+(left.length>6?", dan lainnya":"")+'.</p>'}
+}
+$$("[data-paham]").forEach(function(b){b.addEventListener("click",function(){var k="p"+b.dataset.paham;if(done[k]){delete done[k];sset("done",done);updProg()}else mark(k,"Bagus! ITP-"+b.dataset.paham+" ditandai paham")})});
+
+/* ===== tab dan navigasi ===== */
+var TABS=["diagnostik","materi","praktik","latihan","refleksi","sumber"];
+function showTab(t,noscroll){
+  if(TABS.indexOf(t)<0)t="diagnostik";
+  TABS.forEach(function(n){var p=$("#p-"+n);if(p)p.hidden=(n!==t)});
+  $$("#tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===t?"true":"false")});
+  try{history.replaceState(null,"","#"+t)}catch(e){}
+  if(!noscroll){var y=$("nav.tabs").offsetTop;window.scrollTo({top:Math.max(0,y-0),behavior:"smooth"})}
+  if(t==="refleksi")renderProgress();
+  revealAll();
+}
+$$("#tabs button").forEach(function(b){b.addEventListener("click",function(){showTab(b.dataset.t)})});
+$$("[data-tab]").forEach(function(b){b.addEventListener("click",function(){showTab(b.dataset.tab)})});
+function goTo(id){
+  var e=document.getElementById(id);if(!e)return;
+  var p=e.closest("section.pane");if(p&&p.hidden)showTab(p.id.replace("p-",""),true);
+  setTimeout(function(){e.scrollIntoView({behavior:"smooth",block:"start"})},60);
+}
+document.addEventListener("click",function(ev){var a=ev.target.closest("[data-go]");if(a){ev.preventDefault();goTo(a.dataset.go)}});
+document.addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&ev.target.matches&&ev.target.matches("a[data-go]")){ev.preventDefault();goTo(ev.target.dataset.go)}});
+$$("a[data-go]").forEach(function(a){a.setAttribute("role","button");a.tabIndex=0});
+
+/* ===== progres baca, kembali ke atas, reveal ===== */
+var topBtn=$("#top");
+window.addEventListener("scroll",function(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;$("#rbar").style.width=(m>0?h.scrollTop/m*100:0)+"%";topBtn.classList.toggle("on",h.scrollTop>600)},{passive:true});
+topBtn.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+var io=null;
+function revealAll(){
+  var els=$$(".rv:not(.in)");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
+  if(!io)io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.06,rootMargin:"0px 0px -4% 0px"});
+  els.forEach(function(e){io.observe(e)});
+}
+window.addEventListener("beforeprint",function(){$$(".rv").forEach(function(e){e.classList.add("in")})});
+$("#btnPrint").addEventListener("click",function(){window.print()});
+$("#btnReset").addEventListener("click",function(){
+  if(!window.confirm("Hapus semua kemajuan dan catatan di halaman ini?"))return;
+  try{Object.keys(localStorage).forEach(function(k){if(k.indexOf(KEY)===0&&k!==KEY+"theme")localStorage.removeItem(k)})}catch(e){}
+  location.reload();
+});
+$("#accOpen").addEventListener("click",function(){$$("#p-materi details.acc").forEach(function(d){d.open=true})});
+$("#accClose").addEventListener("click",function(){$$("#p-materi details.acc").forEach(function(d){d.open=false})});
+
+/* ===== pembangun soal pilihan ganda (dipakai diagnostik, latihan, tantangan) ===== */
+var LETTERS=["A","B","C","D","E"];
+function mcEl(q,i,onAns,opts){
+  opts=opts||{};
+  var d=mk('<div class="q"><div class="qt">'+(opts.noNum?'':(i+1)+'. ')+q.q+(q.lv?'<span class="lv">'+q.lv+'</span>':'')+'</div><div class="ops"></div><div class="fb" aria-live="polite"></div></div>');
+  var ops=$(".ops",d),btns=[];
+  function finish(j){
+    if(d.dataset.ans)return;d.dataset.ans="1";
+    var ok=(j===q.a);d.classList.add(ok?"ok":"no");
+    btns.forEach(function(x,k){x.disabled=true;if(k===q.a)x.classList.add("right");else if(k===j)x.classList.add("wrong")});
+    var fb=$(".fb",d);fb.innerHTML=(opts.survey?'':(ok?'<b>Tepat.</b> ':'<b>Belum tepat.</b> '))+(q.w||"");if(q.w||!opts.survey)fb.classList.add("show");
+    onAns&&onAns(i,j,ok);
+    return ok;
+  }
+  q.o.forEach(function(t,j){
+    var b=mk('<button class="op" type="button"'+(opts.defer?' aria-pressed="false"':'')+'><span class="l">'+LETTERS[j]+'</span><span>'+t+'</span></button>');
+    b.addEventListener("click",function(){
+      if(opts.defer){
+        if(d.dataset.ans)return;
+        btns.forEach(function(x){x.setAttribute("aria-pressed","false")});
+        b.setAttribute("aria-pressed","true");d.dataset.sel=String(j);return;
+      }
+      finish(j);
+    });
+    btns.push(b);ops.appendChild(b);
+  });
+  if(opts.defer)d.reveal=function(){return !!finish(+d.dataset.sel)};
+  return d;
+}
+
+
+
+/* ===== diagnostik ===== */
+function rot(q,k){var n=q.o.length,o=new Array(n);q.o.forEach(function(t,j){o[(j+k)%n]=t});var a=Array.isArray(q.a)?q.a.map(function(x){return (x+k)%n}):(q.a<0?q.a:(q.a+k)%n);var r={};for(var p in q)r[p]=q[p];r.o=o;r.a=a;return r}
+var DIAG=[
+ {q:"Profesi di bidang Informatika yang menganalisis data dalam jumlah besar untuk menjadi wawasan keputusan disebut …",o:["Analis atau ilmuwan data","Spesialis jaringan","Penguji perangkat lunak","Teknisi instalasi listrik"],a:0,w:"Analis atau ilmuwan data mengolah data menjadi wawasan. Lihat Materi A.",sec:"itp1"},
+ {q:"Menurut PP No. 23 Tahun 2004, sertifikasi kompetensi kerja dilakukan melalui …",o:["Uji kompetensi","Mengikuti pelatihan saja","Membayar iuran keanggotaan","Mengumpulkan sertifikat kehadiran"],a:0,w:"Sertifikat kompetensi diberikan melalui uji kompetensi. Lihat Materi B.",sec:"itp2"},
+ {q:"Lembaga berlisensi BNSP yang melaksanakan sertifikasi kompetensi disebut …",o:["Lembaga Sertifikasi Profesi (LSP)","Lembaga Studi Pendidikan","Lembaga Sandi Pemerintah","Lembaga Survei Pasar"],a:0,w:"LSP adalah lembaga berlisensi BNSP. Lihat Materi B.",sec:"itp2"},
+ {q:"Pernyataan yang paling tepat tentang sertifikat pelatihan dan sertifikat kompetensi adalah …",o:["Sertifikat kompetensi diberikan setelah lolos uji kompetensi, sedangkan sertifikat pelatihan menunjukkan keikutsertaan dalam pelatihan","Keduanya selalu sama","Sertifikat pelatihan selalu lebih tinggi nilainya","Sertifikat kompetensi hanya untuk dosen"],a:0,w:"Perbedaannya ada pada ujian kompetensi. Lihat Materi B.",sec:"itp2"},
+ {q:"Langkah awal paling tepat untuk merencanakan karier Informatika adalah …",o:["Mengenali minat dan kekuatan lalu mencari tahu profesi yang sesuai","Membeli sertifikat sebanyak mungkin","Mengikuti pilihan teman tanpa mencari tahu","Menunggu lulus baru mulai memikirkannya"],a:0,w:"Perencanaan dimulai dari mengenal diri dan profesi. Lihat Materi C.",sec:"itp3"}].map(function(q,i){return rot(q,(i*3+1)%4)});
+var SURV=[
+ {q:"Profesi di bidang Informatika apa yang paling kamu kenal?",o:["Pemrogram","Teknisi komputer dan jaringan","Analis data","Belum mengenal satu pun"]},
+ {q:"Seberapa jelas cita-cita kariermu saat ini?",o:["Sangat jelas","Mulai terbayang","Masih bingung","Belum memikirkan"]},
+ {q:"Pernahkah kamu mengikuti pelatihan atau lomba di bidang teknologi?",o:["Sering","Pernah","Belum, tetapi ingin","Belum dan belum tertarik"]}];
+var diagState=sget("diag",{a:{},s:{}});
+
+function buildDiag(){
+  var box=$("#diagBox");box.innerHTML="";
+  var SECN={itp1:"Materi A (ragam profesi)",itp2:"Materi B (sertifikasi)",itp3:"Materi C (peluang karier)"};
+  function recheck(){
+    var n=Object.keys(diagState.a).length;
+    if(n===DIAG.length){
+      var c=0,miss=[];DIAG.forEach(function(q,i){if(diagState.a[i]===q.a)c++;else if(miss.indexOf(q.sec)<0)miss.push(q.sec)});
+      var r=$("#diagRes");r.className="msg show okk";
+      r.innerHTML="<b>Kamu menjawab benar "+c+" dari "+DIAG.length+".</b> "+(miss.length?'Perkuat bagian: '+miss.map(function(s){return '<a data-go="'+s+'" href="#">'+SECN[s]+'</a>'}).join(", ")+".":"Bekalmu sudah baik. Lanjutkan ke Materi untuk memperdalam.");
+      mark("diag","Diagnostik selesai ✓");
+    }
+  }
+  DIAG.forEach(function(q,i){
+    var e=mcEl(q,i,function(i2,j){diagState.a[i2]=j;sset("diag",diagState);recheck()});
+    box.appendChild(e);
+    if(diagState.a[i]!==undefined){var bs=$$(".op",e);if(bs[diagState.a[i]])bs[diagState.a[i]].click()}
+  });
+  box.appendChild(mk('<h3>Survei awal <small>(tidak dinilai)</small></h3>'));
+  SURV.forEach(function(q,i){
+    var qq={q:q.q,o:q.o,a:-1,lv:"survei"};
+    var e=mcEl(qq,DIAG.length+i,function(i2,j){diagState.s[i]=j;sset("diag",diagState)},{survey:true});
+    box.appendChild(e);
+    var o=$$(".op",e);
+    o.forEach(function(b,j){b.addEventListener("click",function(){b.classList.remove("wrong");b.classList.add("sel");e.classList.remove("no");e.classList.add("ok")})});
+    if(diagState.s[i]!==undefined&&o[diagState.s[i]])o[diagState.s[i]].click();
+  });
+}
+buildDiag();
+$("#diagRst").addEventListener("click",function(){diagState={a:{},s:{}};sset("diag",diagState);$("#diagRes").className="msg";buildDiag();toast("Diagnostik diulang")});
+
+
+/* ===== peta pikiran (SVG) ===== */
+var MM=[
+ {id:"pro",label:"Profesi",c:"var(--doc)",ang:-145,span:[-170,-125],d:"Ragam peran di bidang Informatika.",
+  leaf:[["Pengembang","Membangun perangkat lunak, situs web, dan aplikasi seluler."],["Data dan AI","Menganalisis data dan mengembangkan model yang belajar dari data."],["Jaringan dan keamanan","Merencanakan dan memelihara jaringan serta melindungi sistem dari ancaman siber."],["Uji dan dukungan","Menguji mutu perangkat lunak dan membantu pengguna menyelesaikan masalah teknis."]]},
+ {id:"ser",label:"Sertifikasi",c:"var(--sheet)",ang:-35,span:[-55,-10],d:"Pengakuan kompetensi lewat uji.",
+  leaf:[["Tiga jenis dokumen","Ijazah (lulus pendidikan), sertifikat pelatihan (mengikuti pelatihan), dan sertifikat kompetensi (lolos uji kompetensi)."],["BNSP, LSP, SKKNI","BNSP lembaga sertifikasi profesi nasional; LSP berlisensi BNSP melaksanakan uji; SKKNI standar kemampuan kerja nasional."],["Sertifikasi industri","Diterbitkan lembaga atau perusahaan teknologi, ada yang vendor-netral dan ada yang terkait produk."],["Memilih dengan cermat","Sesuaikan dengan tujuan, pilih penyelenggara resmi, pastikan ada ujian nyata, dan hindari sertifikat instan."]]},
+ {id:"pel",label:"Peluang",c:"var(--slide)",ang:35,span:[10,55],d:"Ruang untuk berkarier dan berkontribusi.",
+  leaf:[["Kebutuhan talenta","Pemerintah memproyeksikan kebutuhan talenta digital yang besar hingga 2030; angkanya berubah menurut sumber dan tahun."],["Bidang pemakai TIK","Pertanian, kesehatan, pendidikan, keuangan, budaya, dan lingkungan membutuhkan keterampilan Informatika."],["Jalur belajar","Pendidikan formal, pelatihan, proyek dan komunitas, sertifikasi, serta magang atau wirausaha."],["Peta jalan karier","Rencana bertahap dari minat, profesi sasaran, bekal belajar, hingga bukti kemampuan."]]},
+ {id:"bek",label:"Bekal",c:"var(--purple)",ang:145,span:[125,170],d:"Hal yang membuat kariermu kuat dan jujur.",
+  leaf:[["Portofolio","Kumpulan karya nyata sebagai bukti kemampuan, dengan sumber dan peran yang jelas."],["Etika profesi","Jujur, menjaga data, dan menghargai hak cipta serta lisensi."],["Keterampilan lunak","Komunikasi, kolaborasi, dan berpikir kritis dibutuhkan di semua profesi."],["Belajar sepanjang hayat","Teknologi berubah cepat; pengetahuan harus terus diperbarui."]]}];
+
+function polar(a,rx,ry){var r=a*Math.PI/180;return [400+rx*Math.cos(r),280+ry*Math.sin(r)]}
+function buildMM(){
+  var svg=$("#mmSvg"),h="",nodes={};
+  var rootInfo="Bidang Informatika menyediakan banyak profesi, dari pengembangan, data, dan AI sampai jaringan, keamanan, pengujian, dan dukungan teknis. Kompetensi dibuktikan lewat uji (sertifikasi) dan karya nyata (portofolio). Kebutuhan talenta digital Indonesia besar, sehingga kariermu dapat bermanfaat bagi diri dan bangsa.";
+  nodes.root={t:"Karier di bidang Informatika",d:rootInfo};
+  var lines="",nds="";
+  MM.forEach(function(b){
+    var mp=polar(b.ang,175,125);
+    var steps=b.leaf.length,a0=b.span[0],a1=b.span[1];
+    b.leaf.forEach(function(lf,i){
+      var a=a0+(a1-a0)*i/(steps-1);var p=polar(a,330,240);
+      var w=lf[0].length*6.4+22;var x=Math.max(w/2+6,Math.min(800-w/2-6,p[0])),y=p[1];
+      var id=b.id+i;nodes[id]={t:lf[0],d:lf[1],br:b.id};
+      lines+='<path class="ln" data-br="'+b.id+'" d="M'+mp[0].toFixed(1)+' '+mp[1].toFixed(1)+' Q'+((mp[0]+x)/2).toFixed(1)+' '+((mp[1]+y)/2-8).toFixed(1)+' '+x.toFixed(1)+' '+y.toFixed(1)+'" style="stroke:'+b.c+'"/>';
+      nds+='<g class="nd leaf" data-id="'+id+'" data-br="'+b.id+'" tabindex="0" role="button" aria-label="'+esc(lf[0])+'"><rect x="'+(x-w/2).toFixed(1)+'" y="'+(y-13)+'" width="'+w.toFixed(1)+'" height="26" rx="13" style="stroke:'+b.c+'"/><text x="'+x.toFixed(1)+'" y="'+(y+4.5)+'">'+esc(lf[0])+'</text></g>';
+    });
+    nodes[b.id]={t:b.label,d:b.d,br:b.id};
+    lines='<path class="ln" data-br="'+b.id+'" d="M400 280 Q'+((400+mp[0])/2).toFixed(1)+' '+((280+mp[1])/2).toFixed(1)+' '+mp[0].toFixed(1)+' '+mp[1].toFixed(1)+'" style="stroke:'+b.c+';stroke-width:4"/>'+lines;
+    nds+='<g class="nd main" data-id="'+b.id+'" data-br="'+b.id+'" tabindex="0" role="button" aria-label="'+esc(b.label)+'" style="--c:'+b.c+'"><rect x="'+(mp[0]-78).toFixed(1)+'" y="'+(mp[1]-19).toFixed(1)+'" width="156" height="38" rx="19"/><text x="'+mp[0].toFixed(1)+'" y="'+(mp[1]+5).toFixed(1)+'">'+esc(b.label)+'</text></g>';
+  });
+  h=lines+'<g class="nd root" data-id="root" tabindex="0" role="button" aria-label="Karier di bidang Informatika"><circle cx="400" cy="280" r="60"/><text x="400" y="274">Karier</text><text x="400" y="292">Informatika</text></g>'+nds;
+  svg.innerHTML=h;
+  function sel(id){
+    var n=nodes[id];
+    $$(".nd",svg).forEach(function(g){g.classList.toggle("on",g.dataset.id===id);});
+    var br=n.br;
+    $$(".ln",svg).forEach(function(l){l.classList.toggle("dim",!!br&&l.dataset.br!==br)});
+    $$(".nd.leaf,.nd.main",svg).forEach(function(g){g.classList.toggle("dim",!!br&&g.dataset.br!==br)});
+    if(!br){$$(".ln,.nd",svg).forEach(function(g){g.classList.remove("dim")})}
+    $("#mmInfo").innerHTML='<b class="t">'+esc(n.t)+'</b><br>'+esc(n.d);
+  }
+  $$(".nd",svg).forEach(function(g){
+    g.addEventListener("click",function(){sel(g.dataset.id)});
+    g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();sel(g.dataset.id)}});
+  });
+}
+buildMM();
+
+/* ===== anatomi kotak dialog ===== */
+function R(x,y,w,h,c,st){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" class="'+(c||"")+'"'+(st?' style="'+st+'"':"")+'/>'}
+function T(x,y,t,c){return '<text x="'+x+'" y="'+y+'" class="wtx '+(c||"")+'">'+esc(t)+'</text>'}
+function L(x1,y1,x2,y2,c){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" class="'+(c||"wln")+'"/>'}
+function frame(color,title,tabs){
+  var s=R(8,6,584,318,"wbg","rx:12")+'<path d="M8 34V18a12 12 0 0 1 12-12h560a12 12 0 0 1 12 12v16z" style="fill:'+color+'"/>'+T(22,25,title,"w");
+  s+='<circle cx="540" cy="20" r="5" fill="#fff" opacity=".5"/><circle cx="558" cy="20" r="5" fill="#fff" opacity=".5"/><circle cx="576" cy="20" r="5" fill="#fff" opacity=".5"/>';
+  s+=R(8,34,584,24,"wtab");
+  var x=16;tabs.forEach(function(t,i){var w=t.length*6.4+18;if(i===0)s+=R(x-4,36,w,22,"wrib","rx:5");s+=T(x+4,50,t,i===0?"":"g");x+=w+4});
+  return s;
+}
+function HS(id,n,x,y,w,h,label,bx,by){
+  var cx=(bx!==undefined)?bx:x+w-10,cy=(by!==undefined)?by:(h>26?y+h-10:y+h/2);
+  return '<g class="hs" data-id="'+id+'" tabindex="0" role="button" aria-label="'+n+'. '+esc(label)+'"><rect class="hit" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/><circle class="bdg" cx="'+cx+'" cy="'+cy+'" r="8"/><text class="bdgt" x="'+cx+'" y="'+(cy+4)+'">'+n+'</text></g>';
+}
+function dlgFrame(color,title){
+  var s=R(8,6,584,318,"wgray","rx:12")+R(56,14,488,304,"wbg","rx:8");
+  s+='<path d="M56 42V22a8 8 0 0 1 8-8h472a8 8 0 0 1 8 8v20z" style="fill:'+color+'"/>'+T(70,33,title,"w")+T(522,33,"✕","w");
+  return s;
+}
+function radio(x,y,on){return '<circle cx="'+x+'" cy="'+y+'" r="7" class="cell"/>'+(on?'<circle cx="'+x+'" cy="'+y+'" r="3.5" style="fill:var(--accent)"/>':"")}
+function chk(x,y,on){return R(x-7,y-7,14,14,"cell","rx:2")+(on?'<path d="M'+(x-4)+' '+y+'l3 3 5-6" fill="none" stroke="var(--good)" stroke-width="2.5"/>':"")}
+
+
+/* ===== kartu istilah ===== */
+var CARDS=[["Profesi", "Pekerjaan yang menuntut keahlian tertentu dan tanggung jawab etis.", "Contoh: analis data dan spesialis keamanan siber."],
+["Kompetensi", "Kemampuan menerapkan pengetahuan, keterampilan, dan sikap kerja.", "Contoh: mampu mengonfigurasi jaringan sekolah dengan aman."],
+["Ijazah", "Dokumen yang menyatakan seseorang lulus suatu jenjang pendidikan.", "Contoh: ijazah SMA."],
+["Sertifikat pelatihan", "Dokumen yang menunjukkan seseorang mengikuti atau menyelesaikan pelatihan; belum tentu ada uji kemampuan.", "Contoh: sertifikat kehadiran workshop."],
+["Sertifikat kompetensi", "Dokumen yang diberikan setelah lolos uji kompetensi.", "Contoh: sertifikat dari LSP berlisensi BNSP."],
+["Sertifikasi kompetensi kerja", "Proses pemberian sertifikat kompetensi secara sistematis dan objektif melalui uji kompetensi (PP No. 23 Tahun 2004).", "Contoh: peserta diuji asesor berdasarkan standar."],
+["Uji kompetensi", "Penilaian kemampuan kerja seseorang terhadap suatu standar.", "Contoh: peserta mempraktikkan tugas kerja di depan asesor."],
+["SKKNI", "Standar Kompetensi Kerja Nasional Indonesia: rumusan kemampuan kerja yang mencakup pengetahuan, keterampilan, dan sikap kerja.", "Contoh: standar untuk suatu jabatan di bidang TIK."],
+["BNSP", "Badan Nasional Sertifikasi Profesi, lembaga independen yang bertanggung jawab kepada Presiden.", "Contoh: memberi lisensi kepada LSP."],
+["LSP", "Lembaga Sertifikasi Profesi berlisensi BNSP yang melaksanakan sertifikasi kompetensi.", "Contoh: LSP di sekolah vokasi atau organisasi profesi."],
+["Asesor", "Penilai terlatih yang menilai kompetensi peserta uji.", "Contoh: asesor LSP menilai unjuk kerja peserta."],
+["Sertifikasi industri", "Sertifikasi yang diterbitkan lembaga atau perusahaan teknologi dan diakui di industri.", "Contoh: CompTIA A+, CCNA, AWS Cloud Practitioner."],
+["Vendor-netral", "Sertifikasi yang membahas konsep umum, bukan hanya satu merek produk.", "Contoh: CompTIA A+ dan Network+."],
+["Portofolio", "Kumpulan karya nyata sebagai bukti kemampuan.", "Contoh: aplikasi bank sampah sekolah dan laporan analisis datanya."],
+["Pengembang perangkat lunak", "Profesi yang merancang, membangun, dan memelihara perangkat lunak.", "Contoh: membuat aplikasi absensi."],
+["Analis data", "Profesi yang mengolah dan menganalisis data menjadi wawasan keputusan.", "Contoh: menganalisis data sampah sekolah."],
+["Spesialis keamanan siber", "Profesi yang melindungi sistem dan jaringan dari ancaman.", "Contoh: memantau jaringan dan menanggapi insiden."],
+["Spesialis jaringan", "Profesi yang merencanakan, memasang, dan memelihara jaringan komputer.", "Contoh: mengelola Wi-Fi laboratorium."],
+["Penguji perangkat lunak (QA)", "Profesi yang menguji perangkat lunak agar memenuhi standar mutu sebelum dirilis.", "Contoh: menemukan galat pada aplikasi baru."],
+["Dukungan teknis TI", "Profesi yang membantu pengguna dan mengatasi masalah perangkat serta sistem.", "Contoh: memperbaiki laptop yang tidak terhubung ke proyektor."],
+["Talenta digital", "Tenaga yang memiliki keterampilan digital untuk bekerja di bidang teknologi.", "Contoh: pemrogram, analis data, dan spesialis keamanan."],
+["Belajar sepanjang hayat", "Kebiasaan terus belajar karena pengetahuan dan teknologi terus berubah.", "Contoh: mengikuti kursus baru setiap tahun."]];
+
+var fcOrder=CARDS.map(function(c,i){return i}),fcI=0,fcSeen={};
+function paintCard(){
+  var c=CARDS[fcOrder[fcI]];
+  $("#fcard").classList.remove("flip");
+  $("#fcNo").textContent="Kartu "+(fcI+1)+" dari "+CARDS.length;
+  $("#fcTerm").textContent=c[0];$("#fcDef").textContent=c[1];$("#fcEx").textContent=c[2];
+  fcSeen[fcOrder[fcI]]=1;if(Object.keys(fcSeen).length>=CARDS.length)mark("kartu","Semua kartu istilah sudah dibuka ✓");
+}
+$("#fcard").addEventListener("click",function(){this.classList.toggle("flip")});
+$("#fcNext").addEventListener("click",function(){fcI=(fcI+1)%CARDS.length;paintCard()});
+$("#fcPrev").addEventListener("click",function(){fcI=(fcI-1+CARDS.length)%CARDS.length;paintCard()});
+$("#fcShuf").addEventListener("click",function(){fcOrder=shuffle(fcOrder);fcI=0;paintCard();toast("Kartu diacak")});
+paintCard();
+
+/* ===== penjelajah tahap produk digital dan sertifikasi ===== */
+var RSINFO=[
+["1 Rencana: kebutuhan dan data","Tim memahami masalah pengguna dan mengumpulkan data. Peran yang terlibat: konsultan TI (menjembatani kebutuhan klien dan tim teknis), analis data (mengolah data menjadi wawasan), dan spesialis AI bila solusi memakai model yang belajar dari data."],
+["2 Bangun: kode dan tampilan","Produk dibuat. Peran yang terlibat: pengembang perangkat lunak, pengembang web, dan pengembang aplikasi seluler. Mereka menulis kode, membuat tampilan, dan memelihara produk."],
+["3 Uji: mutu dan galat","Produk diperiksa sebelum dirilis. Peran yang terlibat: penguji perangkat lunak (QA) yang menjalankan skenario uji, mencari galat, dan memastikan mutu sesuai standar."],
+["4 Jalankan: jaringan dan dukungan","Produk dipakai dan harus tetap berjalan. Peran yang terlibat: spesialis jaringan (merencanakan, memasang, dan memelihara jaringan) serta dukungan teknis TI (membantu pengguna mengatasi masalah)."],
+["5 Lindungi: keamanan siber","Sistem dan data harus aman dari ancaman. Peran yang terlibat: spesialis keamanan siber yang merancang strategi pengamanan, memantau, dan menanggapi insiden. Tahap ini berlangsung sepanjang hidup produk."]];
+(function(){
+  function sel(i){$$(".stn").forEach(function(g){g.classList.toggle("on",+g.dataset.s===i)});$("#rsInfo").innerHTML='<b class="t">'+esc(RSINFO[i][0])+'</b><br>'+esc(RSINFO[i][1])}
+  $$(".stn").forEach(function(g){g.addEventListener("click",function(){sel(+g.dataset.s)});g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();sel(+g.dataset.s)}})});
+})();
+var CHAN=[
+ {n:"Semua",c:"*"},
+ {n:"Nasional (BNSP)",c:"a"},
+ {n:"Vendor-netral",c:"b"},
+ {n:"Platform dan vendor",c:"c"}];
+var ICH=[
+ ["Sertifikasi kompetensi skema SKKNI","a","LSP berlisensi BNSP","Kompetensi kerja sesuai standar nasional, dinilai asesor lewat uji","Bukti kompetensi diakui secara nasional untuk bidang kerja tertentu"],
+ ["CompTIA Tech+ (dulu ITF+)","b","CompTIA","Pengantar dasar IT untuk pemula","Yang benar-benar baru dan ingin tahu dasar IT"],
+ ["CompTIA A+","b","CompTIA","Dasar IT: jaringan, sistem operasi, keamanan, perangkat seluler","Dukungan teknis dan awal karier IT"],
+ ["CompTIA Network+","b","CompTIA","Konektivitas jaringan, routing dan switching, konfigurasi aman","Calon spesialis jaringan"],
+ ["CompTIA Security+","b","CompTIA","Keamanan siber tingkat dasar: mengenali dan memperbaiki kerentanan, manajemen risiko","Calon spesialis keamanan"],
+ ["Google IT Support Professional Certificate","c","Google","Jaringan dan pemecahan masalah umum","Pemula untuk peran dukungan teknis (help desk)"],
+ ["Microsoft Certified Fundamentals","c","Microsoft","Dasar teknologi Microsoft: keamanan, Azure, AI, data, Microsoft 365","Yang akan bekerja dengan teknologi Microsoft"],
+ ["Cisco CCNA","c","Cisco","Jaringan, diuji pada produk Cisco","Calon spesialis jaringan di lingkungan Cisco"],
+ ["AWS Cloud Practitioner","c","Amazon Web Services","Dasar komputasi awan","Pemula di bidang komputasi awan"],
+ ["Google Cloud Digital Leader","c","Google","Dasar prinsip Google Cloud","Pemula di bidang komputasi awan Google"]];
+(function(){
+  var seg=$("#chSeg");
+  function show(k){var c=CHAN[k].c,rows=ICH.filter(function(r){return c==="*"||r[1]===c});
+    $("#chTab").innerHTML='<tr><th>Sertifikasi</th><th>Penerbit</th><th>Fokus</th><th>Cocok untuk</th></tr>'+rows.map(function(r){return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+esc(r[2])+'</td><td>'+esc(r[3])+'</td><td>'+esc(r[4])+'</td></tr>'}).join("");
+    $("#chInfo").innerHTML='<b class="t">Ditampilkan:</b> '+rows.length+' contoh. Daftar ini contoh terpilih. Syarat, biaya, dan masa berlaku berbeda-beda dan dapat berubah; periksa situs penyelenggara.';
+    $$("#chSeg button").forEach(function(b,j){b.setAttribute("aria-pressed",j===k?"true":"false")})}
+  CHAN.forEach(function(s,k){var b=mk('<button type="button" aria-pressed="'+(k===0)+'">'+esc(s.n)+'</button>');b.addEventListener("click",function(){show(k)});seg.appendChild(b)});
+  show(0);
+})();
+
+
+/* ===== util praktik ===== */
+function clone(o){return JSON.parse(JSON.stringify(o))}
+function chalRender(ul,items){ul.innerHTML=items.map(function(i){return '<li'+(i.b?' class="bonus"':'')+'><span class="ck"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span class="tx">'+i.t+'</span></li>'}).join("")}
+function chalSet(ul,flags){var seen=ul._seen||(ul._seen=[]);$$("li",ul).forEach(function(li,k){var f=!!flags[k];li.classList.toggle("done",f);if(f&&!seen[k]){seen[k]=1;if(ul._ready)toast("Misi tercapai ✓")}if(!f)seen[k]=0});ul._ready=true}
+
+var LAY=["Kompetensi","Sertifikasi","SKKNI","BNSP","LSP","Portofolio"];
+function setMsg(el,t,ok){el.className="msg show"+(ok?" okk":"");el.innerHTML=t}
+
+/* ===== Praktik 1: Studio Karier Informatika ===== */
+/* meter: [pemahaman diri, kompetensi nyata, bukti dan sertifikasi sah, cepat dan praktis] */
+var STG=[
+ {n:"Tahap 1 · Menentukan arah",o:[
+  ["Memilih profesi yang sedang viral karena gajinya dikabarkan besar, tanpa mencari tahu tugasnya",[4,6,6,18],1],
+  ["Mencoba beberapa hal (pemrograman dasar, jaringan, data), lalu menimbang minat dan kekuatan",[19,16,14,16],0],
+  ["Menunggu sampai lulus SMA baru memikirkan karier",[8,8,8,10],0]]},
+ {n:"Tahap 2 · Membangun kemampuan",o:[
+  ["Hanya menonton video ringkasan dan menghafal istilah tanpa berlatih",[8,6,8,18],1],
+  ["Menunggu disuruh guru baru belajar",[6,8,6,8],0],
+  ["Belajar bertahap lewat praktik: tugas Informatika, proyek kecil, dan kursus daring bereputasi",[17,19,15,16],0]]},
+ {n:"Tahap 3 · Bukti kemampuan",o:[
+  ["Membuat proyek kecil sendiri, menyimpannya sebagai portofolio, dan mencatat peran serta sumber bahannya",[17,19,18,15],0],
+  ["Memasang karya orang lain pada profil seolah-olah buatan sendiri",[3,3,2,19],1],
+  ["Tidak mencatat apa pun yang pernah dikerjakan",[10,10,6,12],0]]},
+ {n:"Tahap 4 · Sertifikasi",o:[
+  ["Mengikuti semua sertifikasi sekaligus tanpa rencana",[8,10,12,8],0],
+  ["Membeli sertifikat instan tanpa ujian dari penyedia yang tidak jelas",[3,2,2,19],1],
+  ["Memilih sertifikasi sesuai tujuan dari penyelenggara resmi (misalnya uji kompetensi BNSP atau sertifikasi industri), lalu belajar untuk ujiannya",[16,18,20,14],0]]},
+ {n:"Tahap 5 · Peluang dan kontribusi",o:[
+  ["Mengambil pekerjaan apa saja yang bayarannya terbesar, termasuk yang melanggar etika atau hukum",[3,4,4,19],1],
+  ["Menunggu ditawari pekerjaan",[8,6,8,8],0],
+  ["Mencari magang, komunitas, atau proyek nyata yang menyelesaikan masalah di lingkungan sendiri",[17,18,17,15],0]]}];
+var STM=["Pemahaman diri","Kompetensi nyata","Bukti dan sertifikasi sah","Cepat dan praktis"],STC=["#9CC8F2","#9EDDB4","#F2DA8C","#D2B5EE"];
+var stPick=[-1,-1,-1,-1,-1],f1=[false,false,false],m1Ul=$("#l1Chal");
+chalRender(m1Ul,[{t:"Pilih tindakan pada kelima tahap."},{t:"Capai pemahaman diri, kompetensi nyata, bukti sah, dan cepat dan praktis sekaligus minimal 70%."},{t:"Bonus: ambil jalur “pintas” (minimal 3 pilihan berisiko), lalu bandingkan hasilnya dengan jalur seimbang.",b:1}]);
+function stCalc(){var m=[0,0,0,0],risk=0,n=0;stPick.forEach(function(p,i){if(p>=0){n++;var o=STG[i].o[p];for(var k=0;k<4;k++)m[k]+=o[1][k];risk+=o[2]}});return{m:m,risk:risk,n:n}}
+function stPaint(){
+  var r=stCalc();
+  $("#stMeter").innerHTML=STM.map(function(nm,k){var p=r.m[k];return '<div class="rmbar"><span class="nm">'+nm+'</span><span class="bar"><i style="width:'+p+'%;background:'+STC[k]+'"></i></span><b>'+p+'%</b></div>'}).join("");
+  var all=r.n===STG.length,bal=all&&r.m.every(function(v){return v>=70}),v;
+  if(!all)v='<p class="small">Tahap terisi: <b>'+r.n+' / '+STG.length+'</b>. Pilih tindakan pada setiap tahap.</p>';
+  else if(bal)v='<p><b>Rencana seimbang.</b> Rina mengenal dirinya, membangun kemampuan nyata, memiliki bukti yang sah, dan tetap bergerak dengan praktis. Inilah fondasi karier yang kuat dan jujur.</p>';
+  else if(r.risk>=3)v='<p><b>Jalur pintas.</b> Terasa cepat dan praktis'+(r.m[3]>=70?" ("+r.m[3]+"%)":"")+', tetapi pemahaman diri, kompetensi nyata, dan bukti yang sah tertinggal. Karier yang dibangun dengan jalan pintas mudah runtuh dan dapat merugikan diri sendiri.</p>';
+  else v='<p><b>Hampir seimbang.</b> Ada meter di bawah 70%. Coba ganti tindakan yang masih berisiko atau kurang tepat sasaran.</p>';
+  $("#stVerdict").innerHTML=v;
+  f1[0]=all;f1[1]=bal;f1[2]=all&&r.risk>=3;
+  chalSet(m1Ul,f1);if(f1[0]&&f1[1])mark("lab1","Praktik 1 selesai ✓");
+}
+(function(){var box=$("#stBox");
+  STG.forEach(function(s,i){
+    var sc=mk('<div class="sc"><div class="tx">'+esc(s.n)+'</div><div class="bt" style="flex-direction:column"></div><div class="why"></div></div>');
+    s.o.forEach(function(o,k){var b=mk('<button type="button" aria-pressed="false" style="justify-content:flex-start;text-align:left;flex:none;width:100%;padding:6px 10px">'+esc(o[0])+'</button>');
+      b.addEventListener("click",function(){stPick[i]=k;$$(".bt button",sc).forEach(function(x,j){var on=j===k;x.setAttribute("aria-pressed",on?"true":"false");x.style.borderColor=on?"var(--blue)":"";x.style.background=on?"var(--t-blue)":""});stPaint()});
+      $(".bt",sc).appendChild(b)});
+    box.appendChild(sc)});
+})();
+$("#stRst").addEventListener("click",function(){stPick=[-1,-1,-1,-1,-1];$$("#stBox .bt button").forEach(function(x){x.setAttribute("aria-pressed","false");x.style.borderColor="";x.style.background=""});stPaint()});
+stPaint();
+
+/* ===== pembuat latihan pilihan (praktik 2-5) ===== */
+function qlab(c){
+  var box=$(c.box),ok={},err=0;
+  function paint(){var n=Object.keys(ok).length;$(c.score).textContent="Benar: "+n+" / "+c.items.length+" · salah: "+err}
+  function build(){
+    box.innerHTML="";ok={};err=0;
+    c.items.forEach(function(t,i){
+      var sc=mk('<div class="sc"><div class="tx">'+(i+1)+". "+esc(t.t)+'</div>'+(t.x||"")+'<div class="bt"></div><div class="why"></div></div>');
+      (t.o||c.o).forEach(function(nm,k){
+        var b=mk('<button type="button">'+esc(nm)+'</button>');
+        b.addEventListener("click",function(){
+          if(ok[i])return;var why=$(".why",sc);
+          if(k===t.a){ok[i]=1;sc.classList.remove("no");sc.classList.add("ok");b.classList.add("right");$$(".bt button",sc).forEach(function(x){x.disabled=true});why.innerHTML="<b>Tepat.</b> "+esc(t.w)}
+          else{err++;sc.classList.add("no");b.classList.add("wrong");b.disabled=true;why.innerHTML="<b>Belum tepat.</b> "+esc(c.hint)}
+          paint();
+          if(Object.keys(ok).length===c.items.length){if(c.key)mark(c.key,c.done);if(c.cb)c.cb();toast(err===0?"Sempurna, tanpa salah ✓":"Selesai ✓")}
+        });
+        $(".bt",sc).appendChild(b);
+      });
+      box.appendChild(sc);
+    });
+    paint();
+  }
+  $(c.rst).addEventListener("click",build);build();
+}
+
+
+
+/* ===== Praktik 2: cocokkan tugas dengan profesi ===== */
+var Q2O=["Pengembang perangkat lunak atau web","Analis atau ilmuwan data","Spesialis keamanan siber","Spesialis jaringan","Penguji perangkat lunak (QA)","Dukungan teknis TI"];
+var Q2I=[
+  {t:"Menulis, menguji, dan memelihara kode untuk aplikasi absensi sekolah.",a:0,w:"Merancang, membangun, dan memelihara perangkat lunak adalah tugas pengembang."},
+  {t:"Menganalisis data nilai dan kehadiran untuk menemukan pola lalu membuat laporan.",a:1,w:"Mengolah data menjadi wawasan keputusan adalah tugas analis data."},
+  {t:"Memantau jaringan sekolah, menanggapi percobaan peretasan, dan menyusun strategi pengamanan.",a:2,w:"Melindungi sistem dan jaringan dari ancaman adalah tugas spesialis keamanan siber."},
+  {t:"Merencanakan, memasang, dan memelihara kabel serta Wi-Fi laboratorium komputer.",a:3,w:"Merencanakan dan memelihara jaringan adalah tugas spesialis jaringan."},
+  {t:"Menjalankan skenario uji sebelum aplikasi dirilis untuk menemukan galat.",a:4,w:"Menguji mutu perangkat lunak adalah tugas penguji (QA)."},
+  {t:"Membantu guru yang laptopnya tidak dapat terhubung ke proyektor atau internet.",a:5,w:"Membantu pengguna mengatasi masalah teknis adalah tugas dukungan teknis TI."},
+  {t:"Membuat tampilan dan fungsi situs web sekolah agar nyaman dipakai.",a:0,w:"Membangun dan memelihara situs web adalah tugas pengembang web."},
+  {t:"Mengolah data dalam jumlah besar dengan pembelajaran mesin untuk membantu pengambilan keputusan.",a:1,w:"Analisis data besar dengan pembelajaran mesin adalah tugas ilmuwan data."}];
+qlab({box:"#q2Box",score:"#q2Score",rst:"#q2Rst",key:"lab2",done:"Praktik 2 selesai ✓",o:Q2O,
+ hint:"Tanyakan: apakah tugasnya membangun produk, mengolah data, melindungi sistem, mengelola jaringan, menguji mutu, atau membantu pengguna?",
+ items:Q2I});
+
+/* ===== Praktik 3: jenis sertifikat ===== */
+var Q3O=["Ijazah","Sertifikat pelatihan","Sertifikat kompetensi"];
+var Q3I=[
+  {t:"Diberikan setelah peserta lolos uji kompetensi yang menilai kemampuan kerja berdasarkan standar.",a:2,w:"Lolos uji kompetensi menghasilkan sertifikat kompetensi."},
+  {t:"Diberikan sekolah kepada murid yang dinyatakan lulus satuan pendidikan.",a:0,w:"Menyatakan lulus jenjang pendidikan adalah ijazah."},
+  {t:"Menyatakan peserta telah mengikuti workshop tiga hari tanpa ada ujian.",a:1,w:"Keikutsertaan tanpa uji kompetensi adalah sertifikat pelatihan."},
+  {t:"Dikeluarkan oleh LSP berlisensi BNSP setelah asesmen oleh asesor.",a:2,w:"Sertifikat hasil asesmen LSP adalah sertifikat kompetensi."},
+  {t:"Bukti bahwa seseorang telah menamatkan jenjang SMA.",a:0,w:"Itulah ijazah."},
+  {t:"Sertifikat kehadiran webinar pengantar pemrograman.",a:1,w:"Kehadiran webinar bukan uji kompetensi, jadi sertifikat pelatihan."},
+  {t:"Sertifikasi industri yang diperoleh setelah lulus ujian dari penerbitnya.",a:2,w:"Diperoleh lewat ujian, jadi termasuk sertifikasi kompetensi."},
+  {t:"Sertifikat penyelesaian kursus daring yang hanya menilai kehadiran dan menonton video.",a:1,w:"Tanpa penilaian kemampuan nyata, ini sertifikat pelatihan."}];
+qlab({box:"#q3Box",score:"#q3Score",rst:"#q3Rst",key:"lab3",done:"Praktik 3 selesai ✓",o:Q3O,
+ hint:"Tanyakan: apakah diberikan karena lulus pendidikan, karena mengikuti pelatihan, atau karena lolos uji kompetensi?",
+ items:Q3I});
+
+/* ===== Praktik 4: pilih sertifikasi ===== */
+var Q4O=["Sertifikasi kompetensi BNSP (skema SKKNI)","CompTIA A+ atau Tech+","CompTIA Network+ atau CCNA","CompTIA Security+","AWS Cloud Practitioner atau Google Cloud Digital Leader"];
+var Q4I=[
+  {t:"Ingin bekerja sebagai teknisi dukungan TI dan membutuhkan dasar perangkat, sistem operasi, dan keamanan umum.",a:1,w:"CompTIA A+ mencakup dasar IT seperti jaringan, sistem operasi, dan keamanan untuk peran awal."},
+  {t:"Ingin bukti kompetensi kerja yang diakui nasional dan dinilai oleh asesor LSP.",a:0,w:"Sertifikasi kompetensi BNSP mengacu SKKNI dan dilaksanakan LSP berlisensi."},
+  {t:"Ingin fokus mengelola jaringan komputer kantor dan memahami routing dan switching.",a:2,w:"Network+ dan CCNA berfokus pada jaringan."},
+  {t:"Ingin memulai karier keamanan siber dengan dasar mengenali dan memperbaiki kerentanan.",a:3,w:"Security+ adalah sertifikasi keamanan siber tingkat dasar."},
+  {t:"Ingin memahami dasar layanan komputasi awan untuk bekerja dengan platform awan.",a:4,w:"Kedua sertifikasi itu mencakup dasar komputasi awan."},
+  {t:"Murid yang benar-benar baru mengenal komputer dan ingin tahu dasar IT sebelum memilih arah.",a:1,w:"Tech+ dirancang bagi pemula dan A+ untuk awal karier IT."},
+  {t:"Sebuah perusahaan lokal meminta bukti kompetensi yang dinilai berdasarkan SKKNI untuk posisi teknisi pemula.",a:0,w:"Permintaan berdasar SKKNI sejalan dengan sertifikasi kompetensi BNSP."},
+  {t:"Ingin menguasai jaringan pada perangkat Cisco secara khusus.",a:2,w:"CCNA menguji jaringan dengan produk Cisco."}];
+qlab({box:"#q4Box",score:"#q4Score",rst:"#q4Rst",key:"lab4",done:"Praktik 4 selesai ✓",o:Q4O,
+ hint:"Cocokkan fokus sertifikasi dengan tujuan: dukungan teknis, kompetensi nasional, jaringan, keamanan, atau komputasi awan.",
+ items:Q4I});
+
+/* ===== Praktik 5: peta jalan karierku ===== */
+var AUD=[
+ {n:"Rani, perakit dan penolong laptop",p:"Rani suka membongkar komputer, memasang Wi-Fi, dan membantu teman memperbaiki laptop.",f:[0,0,1,2,0],c:[2,0,1,0]},
+ {n:"Bima, penyuka data",p:"Bima suka mengolah data kehadiran dan sampah sekolah lalu membuat grafiknya.",f:[1,2,0,0,0],c:[1,2,0,0]},
+ {n:"Citra, penguji celah",p:"Citra senang menguji apakah sebuah aplikasi bisa dibobol, lalu membantu menutup celahnya.",f:[0,0,2,1,1],c:[1,0,2,0]}];
+var FMT=["Pengembang aplikasi","Analis data","Spesialis keamanan siber","Spesialis jaringan dan dukungan TI","Penguji perangkat lunak"],
+ CHS=["Latihan perangkat dan jaringan, lalu sertifikasi dasar","Proyek data nyata, kursus, lalu portofolio","Dasar keamanan, latihan etis, lalu sertifikasi pemula","Ikut pilihan teman tanpa rencana"];
+var AWHY={
+ f:["Profesi ini kurang sesuai dengan minat dan kekuatan murid ini.","Profesi ini berkaitan, tetapi ada yang lebih dekat dengan minatnya.","Profesi ini paling sesuai dengan minat dan kekuatannya."],
+ c:["Langkah ini kurang membangun kemampuan nyata atau tidak sesuai profesinya.","Langkah ini membantu, tetapi bukan langkah pertama yang paling tepat.","Langkah ini paling tepat: membangun kemampuan nyata dan bukti yang sah."]};
+var adI=0,adOk=[false,false,false],m5Ul=$("#l5Chal"),partB=false;
+chalRender(m5Ul,AUD.map(function(a){return {t:"Temukan profesi dan langkah pertama yang tepat untuk <b>"+esc(a.n)+"</b>."}}));
+function chk5(){if(adOk.every(Boolean)&&partB)mark("lab5","Praktik 5 selesai ✓")}
+function adPaint(){
+  var a=AUD[adI],fi=+$("#adFmt").value,ci=+$("#adCh").value,fs=a.f[fi],cs=a.c[ci];
+  var tepat=fs===2&&cs===2;
+  $("#adProfile").textContent=a.p;
+  $("#adInfo").innerHTML='<b class="t">'+(tepat?"Tepat sasaran ✓":"Belum tepat")+'</b><br><b>Profesi:</b> '+esc(AWHY.f[fs])+'<br><b>Langkah:</b> '+esc(AWHY.c[cs])+(tepat?"":"<br><small>Coba ubah salah satunya.</small>");
+  if(tepat){adOk[adI]=true}
+  chalSet(m5Ul,adOk);chk5();
+}
+(function(){
+  var seg=$("#adSeg");
+  $("#adFmt").innerHTML=FMT.map(function(f,i){return '<option value="'+i+'">'+esc(f)+'</option>'}).join("");
+  $("#adCh").innerHTML=CHS.map(function(f,i){return '<option value="'+i+'">'+esc(f)+'</option>'}).join("");
+  AUD.forEach(function(a,k){var b=mk('<button type="button" aria-pressed="'+(k===0)+'">'+esc(a.n)+'</button>');b.addEventListener("click",function(){adI=k;$$("#adSeg button").forEach(function(x,j){x.setAttribute("aria-pressed",j===k?"true":"false")});adPaint()});seg.appendChild(b)});
+  $("#adFmt").addEventListener("change",adPaint);$("#adCh").addEventListener("change",adPaint);
+  adPaint();
+})();
+var Q5I=[
+  {t:"Rina mencoba pemrograman dasar dan jaringan sebelum menentukan pilihan.",o:["Aman dipakai","Perlu diperbaiki"],a:0,w:"Mencoba beberapa bidang membantu mengenali minat dan kekuatan."},
+  {t:"Rina membeli sertifikat tanpa ujian dari penyedia yang tidak jelas agar cepat punya CV bagus.",o:["Perlu diperbaiki","Aman dipakai"],a:0,w:"Sertifikat tanpa ujian dan dari penyedia tidak jelas tidak membuktikan kompetensi."},
+  {t:"Portofolio Rina memuat proyek buatannya sendiri dan mencantumkan sumber bahan yang dipakai.",o:["Aman dipakai","Perlu diperbaiki"],a:0,w:"Karya nyata dengan sumber yang jelas adalah bukti yang jujur."},
+  {t:"Rina memasang karya orang lain pada portofolionya tanpa menyebut pembuatnya.",o:["Aman dipakai","Perlu diperbaiki"],a:1,w:"Itu tidak jujur dan melanggar hak cipta."},
+  {t:"Rina memilih sertifikasi setelah memeriksa penyelenggara resmi, syarat, dan manfaatnya.",o:["Perlu diperbaiki","Aman dipakai"],a:1,w:"Memilih sesuai tujuan dari penyelenggara resmi adalah langkah cermat."},
+  {t:"Rina berencana berhenti belajar setelah mendapat satu sertifikat.",o:["Aman dipakai","Perlu diperbaiki"],a:1,w:"Teknologi berubah cepat; belajar harus berlanjut sepanjang hayat."}];
+qlab({box:"#q5Box",score:"#q5Score",rst:"#q5Rst",cb:function(){partB=true;chk5()},
+ hint:"Tanyakan: apakah rencana ini jujur, berbasis kemampuan nyata, dan memakai penyelenggara yang jelas?",
+ items:Q5I});
+
+/* ===== latihan ===== */
+var MCQ=[
+ {lv:"L1",q:"Profesi yang tugas utamanya mengolah data menjadi wawasan untuk membantu keputusan adalah …",o:["Analis data","Spesialis jaringan","Penguji perangkat lunak","Dukungan teknis TI"],a:0,w:"Analis atau ilmuwan data mengolah data menjadi wawasan keputusan."},
+ {lv:"L1",q:"Sertifikat yang diperoleh setelah lolos uji kompetensi disebut sertifikat …",o:["Kompetensi","Kehadiran","Keikutsertaan","Penghargaan"],a:0,w:"Sertifikasi kompetensi kerja menghasilkan sertifikat kompetensi lewat uji kompetensi."},
+ {lv:"L1",q:"Bukti berupa kumpulan karya nyata beserta keterangan peran dan sumbernya disebut …",o:["Portofolio","Ijazah","Lisensi","Surat izin"],a:0,w:"Portofolio memperlihatkan apa yang benar-benar dapat kamu kerjakan."},
+ {lv:"L2",q:"Pekerjaan merencanakan, memasang, dan memelihara jaringan komputer paling dekat dengan profesi …",o:["Spesialis jaringan","Pengembang web","Analis data","Penguji perangkat lunak"],a:0,w:"Merencanakan dan memelihara jaringan adalah tugas spesialis jaringan."},
+ {lv:"L2",q:"Menurut PP Nomor 23 Tahun 2004, sertifikasi kompetensi kerja mengacu pada …",o:["SKKNI dan/atau standar internasional","Jumlah pengikut media sosial","Harga sertifikat","Lamanya mengikuti kursus"],a:0,w:"Uji kompetensi mengacu pada SKKNI dan/atau standar internasional."},
+ {lv:"L2",q:"Lembaga yang dapat dilisensi BNSP untuk melaksanakan sertifikasi kompetensi adalah …",o:["Lembaga Sertifikasi Profesi (LSP)","Penyedia sertifikat instan","Toko perangkat komputer","Penyelenggara lomba"],a:0,w:"LSP adalah kepanjangan tangan BNSP yang berlisensi."},
+ {lv:"L3",q:"Rina melihat iklan “Sertifikat Ahli Siber, tanpa ujian, langsung jadi.” Tanggapan paling tepat adalah …",o:["Waspada: sertifikat tanpa uji tidak membuktikan kompetensi; periksa penyelenggara resmi","Langsung membeli agar CV cepat bagus","Membeli, lalu memasangnya tanpa menyebut asalnya","Mengabaikan semua sertifikasi karena pasti palsu"],a:0,w:"Sertifikasi kompetensi memerlukan uji; periksa penyelenggara resmi, jangan menolak semuanya."},
+ {lv:"L3",q:"Bima suka mengolah data lalu membuat grafik. Langkah pertama yang paling tepat adalah …",o:["Mengerjakan proyek data nyata, lalu menyusun portofolio","Memilih profesi yang gajinya terdengar paling besar","Menunggu ditawari pekerjaan","Mengikuti semua kursus tanpa tujuan"],a:0,w:"Proyek data nyata membangun kemampuan dan bukti yang sesuai minatnya."},
+ {lv:"L3",q:"Mengapa belajar tidak berhenti setelah satu sertifikat diperoleh?",o:["Teknologi dan kebutuhan kerja terus berubah sehingga kemampuan harus diperbarui","Karena sertifikat tidak pernah ada gunanya","Karena satu sertifikat sudah cukup seumur hidup","Karena belajar hanya dilakukan di sekolah"],a:0,w:"Belajar sepanjang hayat menjaga kompetensi tetap relevan."}].map(function(q,i){return rot(q,(i*3+2)%4)});
+var MULTI=[
+ {lv:"L1",q:"Pilih <b>semua</b> yang termasuk profesi di bidang Informatika.",o:["Pengembang perangkat lunak","Analis data","Spesialis keamanan siber","Penguji perangkat lunak","Peretas ilegal sebagai profesi sah"],a:[0,1,2,3],w:"Empat yang pertama adalah profesi Informatika; peretasan ilegal bukan profesi yang sah."},
+ {lv:"L2",q:"Pilih <b>semua</b> ciri sertifikat kompetensi.",o:["Diperoleh lewat uji kompetensi","Mengacu pada standar kompetensi","Dinilai oleh asesor atau penyelenggara ujian","Cukup dengan membayar tanpa ujian","Hanya menyatakan peserta hadir"],a:[0,1,2],w:"Sertifikat kompetensi bergantung pada uji; membayar atau hadir saja bukan bukti kompetensi."},
+ {lv:"L3",q:"Pilih <b>semua</b> langkah yang menunjukkan perencanaan karier yang jujur dan cermat.",o:["Mencoba beberapa bidang untuk mengenali minat","Menyusun portofolio dari karya sendiri dengan sumber jelas","Memeriksa penyelenggara dan syarat sebelum ikut sertifikasi","Memasang karya orang lain sebagai milik sendiri","Berhenti belajar setelah satu sertifikat"],a:[0,1,2],w:"Tiga yang pertama jujur dan berkelanjutan; dua lainnya merugikan."}].map(function(q,i){return rot(q,(i+2)%5)});
+var TFQ=[
+ {lv:"L1",q:"Analis data dan penguji perangkat lunak adalah dua contoh profesi di bidang Informatika.",o:["Benar","Salah"],a:0,w:"Keduanya termasuk profesi di bidang Informatika."},
+ {lv:"L1",q:"Ijazah dan sertifikat kompetensi adalah hal yang sama.",o:["Benar","Salah"],a:1,w:"Ijazah menyatakan lulus pendidikan; sertifikat kompetensi diperoleh lewat uji kompetensi."},
+ {lv:"L1",q:"Portofolio dapat menjadi bukti kemampuan selain sertifikat.",o:["Benar","Salah"],a:0,w:"Karya nyata yang jelas sumbernya menunjukkan kemampuan."},
+ {lv:"L2",q:"Sertifikat yang hanya menyatakan kehadiran sudah membuktikan kompetensi kerja.",o:["Benar","Salah"],a:1,w:"Tanpa uji kompetensi, itu sertifikat pelatihan atau kehadiran."},
+ {lv:"L2",q:"BNSP dapat melisensi LSP untuk melaksanakan sertifikasi kompetensi.",o:["Benar","Salah"],a:0,w:"LSP adalah kepanjangan tangan BNSP yang berlisensi."},
+ {lv:"L2",q:"Sertifikasi industri seperti CompTIA diterbitkan oleh penyelenggara masing-masing.",o:["Benar","Salah"],a:0,w:"CompTIA, Cisco, Microsoft, dan lainnya menerbitkan sertifikasinya sendiri."},
+ {lv:"L2",q:"Memilih sertifikasi sebaiknya mengikuti pilihan teman tanpa mempertimbangkan tujuan.",o:["Benar","Salah"],a:1,w:"Pilihlah sesuai tujuan, minat, dan penyelenggara yang jelas."},
+ {lv:"L3",q:"Angka kebutuhan talenta digital adalah proyeksi sehingga periode dan sumbernya perlu dicek.",o:["Benar","Salah"],a:0,w:"Angka berbeda antarsumber dapat berasal dari periode dan dasar hitung yang berbeda."},
+ {lv:"L3",q:"Karena banyak orang membeli sertifikat instan, sertifikat itu menjadi bukti kompetensi yang sah.",o:["Benar","Salah"],a:1,w:"Banyaknya pembeli tidak membuat sertifikat tanpa uji menjadi sah."}].map(function(q,i){return rot(q,(i%2))});
+var MATCH=[["Lembaga yang berwenang melisensi LSP dan bertanggung jawab kepada Presiden","3"],["Kemampuan kerja yang mencakup pengetahuan, keterampilan, dan sikap kerja","0"],["Kumpulan karya nyata yang menunjukkan apa yang dapat kamu kerjakan","5"],["Rumusan kemampuan kerja yang menjadi acuan uji kompetensi di Indonesia","2"],["Lembaga berlisensi BNSP yang melaksanakan sertifikasi dan menyediakan asesor","4"],["Proses pemberian sertifikat kompetensi secara sistematis dan objektif lewat uji kompetensi","1"]];
+var SHORT=[["Orang yang bekerja membangun dan memelihara aplikasi atau situs web disebut …",["pengembang","pengembang perangkat lunak","pengembang web","programmer","developer"],"Pengembang (perangkat lunak atau web)."],["Singkatan dari standar kemampuan kerja nasional yang menjadi acuan uji kompetensi adalah …",["skkni"],"SKKNI (Standar Kompetensi Kerja Nasional Indonesia)."],["Kumpulan karya nyata sebagai bukti kemampuan disebut …",["portofolio"],"Portofolio."],["Profesi yang melindungi sistem dan data dari ancaman disebut spesialis keamanan …",["siber"],"Siber."],["Kemampuan kerja yang terdiri dari pengetahuan, keterampilan, dan sikap kerja disebut …",["kompetensi"],"Kompetensi."]];
+var ORDER=[
+ {q:"Urutkan tahap siklus produk digital beserta peran utamanya.",s:["Merencanakan kebutuhan dan mengolah data","Membangun kode dan tampilan","Menguji mutu dan mencari galat","Menjalankan dan mendukung jaringan serta pengguna","Melindungi sistem dan data dari ancaman"]},
+ {q:"Urutkan langkah menyiapkan sertifikasi.",s:["Menentukan tujuan karier","Mencari penyelenggara resmi dan membaca syarat","Memilih sertifikasi yang sesuai tujuan","Belajar dan berlatih untuk ujian","Mengikuti uji kompetensi"]},
+ {q:"Urutkan langkah menyusun peta jalan karier.",s:["Mengenali minat dan kekuatan","Memilih profesi sasaran","Menentukan kemampuan yang perlu dipelajari","Menyusun proyek dan portofolio","Memilih sertifikasi dan peluang magang atau komunitas"]}];
+var URAIAN=[
+ {lv:"L2",q:"Jelaskan perbedaan ijazah, sertifikat pelatihan, dan sertifikat kompetensi. Berikan satu contoh untuk masing-masing.",key:"Ijazah menyatakan seseorang lulus satuan pendidikan (contoh: ijazah SMA). Sertifikat pelatihan menyatakan seseorang mengikuti pelatihan atau kegiatan, umumnya tanpa uji kemampuan (contoh: sertifikat kehadiran webinar). Sertifikat kompetensi diperoleh setelah lolos uji kompetensi yang menilai kemampuan kerja berdasarkan standar (contoh: sertifikat dari LSP berlisensi BNSP atau sertifikasi industri seperti CompTIA).",rub:["Menjelaskan ijazah dengan tepat dan memberi contoh","Menjelaskan sertifikat pelatihan dengan tepat dan memberi contoh","Menjelaskan sertifikat kompetensi dengan tepat dan memberi contoh","Menunjukkan perbedaan ketiganya dengan runtut"]},
+ {lv:"L2",q:"Pilih tiga profesi di bidang Informatika. Jelaskan tugas utamanya dan kemampuan yang perlu dipelajari untuk masing-masing.",key:"Contoh: (1) Pengembang aplikasi: merancang, menulis, dan memelihara kode; belajar pemrograman dan logika. (2) Analis data: mengolah data menjadi wawasan; belajar statistik dasar dan spreadsheet atau bahasa pemrograman data. (3) Spesialis keamanan siber: melindungi sistem dan data; belajar dasar jaringan dan keamanan serta etika. Jawaban lain yang sesuai diterima.",rub:["Tiga profesi Informatika yang benar","Tugas utama tiap profesi dijelaskan","Kemampuan yang perlu dipelajari disebutkan","Bahasa runtut dan jelas"]},
+ {lv:"L3",q:"Rani suka membongkar komputer dan membantu teman memperbaiki laptop. Susunlah peta jalan karier singkat untuknya (profesi sasaran, kemampuan, bukti, sertifikasi, dan peluang).",key:"Contoh: Profesi sasaran: spesialis jaringan atau dukungan teknis TI. Kemampuan: dasar perangkat keras, sistem operasi, dan jaringan lewat latihan. Bukti: dokumentasi perbaikan atau pemasangan jaringan sekolah sebagai portofolio dengan keterangan peran. Sertifikasi: sertifikasi dasar yang sesuai tujuan dari penyelenggara resmi (misalnya sertifikasi kompetensi BNSP atau sertifikasi industri seperti CompTIA A+ atau Network+). Peluang: membantu laboratorium sekolah, komunitas, atau magang. Terus belajar karena teknologi berubah.",rub:["Profesi sasaran sesuai minat","Kemampuan dan latihan yang relevan","Bukti atau portofolio dan sertifikasi yang tepat","Peluang dan sikap belajar sepanjang hayat"]},
+ {lv:"L3",q:"Seorang teman berkata, “Beli sertifikat instan saja, tidak perlu ujian, yang penting CV-ku bagus.” Tanggapi dengan argumen dan tawarkan solusi.",key:"Argumen: sertifikasi kompetensi kerja dilakukan lewat uji kompetensi yang objektif; sertifikat tanpa uji tidak membuktikan kemampuan. Pemberi kerja dapat memeriksa kemampuan nyata sehingga kekurangan akan terlihat, dan memasang sertifikat yang tidak sah merugikan nama baik. Dari sisi etika, kejujuran penting. Solusi: bangun kemampuan lewat proyek dan portofolio, pilih sertifikasi dari penyelenggara resmi (BNSP atau vendor) sesuai tujuan, dan ikut komunitas atau magang.",rub:["Argumen tentang pentingnya uji kompetensi","Risiko bagi nama baik dan kepercayaan","Argumen etika dan kejujuran","Solusi sah yang konkret"]}];
+var REFQ=["Dari lima praktik, mana yang paling mengubah caramu memandang karier di bidang Informatika? Jelaskan alasanmu.","Bagian mana yang masih membingungkan (misalnya jenis sertifikat, peran BNSP dan LSP, atau memilih profesi)? Apa rencanamu?","Sebutkan satu langkah pertama yang akan kamu mulai sejak kelas X untuk mewujudkan peta jalan kariermu."];
+var RATE=["Saya dapat menyebutkan dan menjelaskan ragam profesi di bidang Informatika.","Saya dapat menghubungkan tugas dengan profesi yang sesuai.","Saya dapat membedakan ijazah, sertifikat pelatihan, dan sertifikat kompetensi.","Saya dapat menjelaskan peran SKKNI, BNSP, dan LSP dalam sertifikasi kompetensi.","Saya dapat memilih sertifikasi yang sesuai tujuan dan mewaspadai sertifikat instan.","Saya dapat menyusun peta jalan karier Informatika dan merefleksikan peluangnya bagi Indonesia."];
+var LEVELS=["Belum","Mulai paham","Paham","Bisa mengajarkan"];
+var PLEDGE=["Saya akan mencoba dan mengenali minat saya di bidang Informatika.","Saya akan membangun kemampuan lewat praktik dan proyek, bukan hanya menghafal.","Saya akan menyimpan karya saya sebagai portofolio dan mencatat sumbernya dengan jujur.","Saya akan memilih sertifikasi dari penyelenggara resmi dan menghindari sertifikat instan.","Saya akan terus belajar dan memakai kemampuan saya untuk masalah di lingkungan sekitar (Adiwiyata)."];
+
+function setScore(id,t){var e=$("#sc-"+id);if(e)e.textContent=t}
+/* pilihan ganda */
+function buildMCQ(){var box=$("#qb-mcq");box.innerHTML="";setScore("mcq","");
+  MCQ.forEach(function(q,i){box.appendChild(mcEl(q,i,null,{defer:true}))})}
+/* benar-salah */
+function buildTF(){var box=$("#qb-tf");box.innerHTML="";setScore("tf","");
+  TFQ.forEach(function(q,i){box.appendChild(mcEl(q,i,null,{defer:true}))})}
+/* periksa per bagian (pilihan ganda dan benar-salah) */
+function chkSection(id,total,msg){
+  var qs=$$("#qb-"+id+" .q");
+  if(qs.some(function(d){return d.dataset.sel===undefined&&!d.dataset.ans})){toast("Jawab semua soal pada bagian ini dulu");return}
+  var c=0;qs.forEach(function(d){if(d.dataset.ans){if(d.classList.contains("ok"))c++}else if(d.reveal())c++});
+  setScore(id,"Skor: "+c+" / "+total);mark(id,msg)}
+function chkMCQ(){chkSection("mcq",MCQ.length,"Pilihan ganda selesai ✓")}
+function chkTF(){chkSection("tf",TFQ.length,"Benar-salah selesai ✓")}
+/* kompleks */
+function buildMulti(){var box=$("#qb-multi");box.innerHTML="";setScore("multi","");
+  MULTI.forEach(function(q,i){var d=mk('<div class="q" data-i="'+i+'"><div class="qt">'+(i+1)+". "+q.q+'<span class="lv">'+q.lv+'</span></div><div class="ops"></div><div class="fb"></div></div>');
+    q.o.forEach(function(t,j){var b=mk('<button class="op" type="button" aria-pressed="false" data-j="'+j+'"><span class="l">'+LETTERS[j]+"</span><span>"+t+"</span></button>");b.addEventListener("click",function(){if(d.dataset.chk)return;b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true")});$(".ops",d).appendChild(b)});box.appendChild(d)})}
+function chkMulti(){var c=0;
+  $$("#qb-multi .q").forEach(function(d){var q=MULTI[+d.dataset.i],sel=[];d.dataset.chk="1";
+    $$(".op",d).forEach(function(b,j){var on=b.getAttribute("aria-pressed")==="true";if(on)sel.push(j);b.disabled=true;if(q.a.indexOf(j)>=0)b.classList.add("right");else if(on)b.classList.add("wrong")});
+    var ok=sel.length===q.a.length&&sel.every(function(x){return q.a.indexOf(x)>=0});if(ok)c++;d.classList.add(ok?"ok":"no");
+    var fb=$(".fb",d);fb.innerHTML=(ok?"<b>Tepat.</b> ":"<b>Belum tepat.</b> Jawaban benar: "+q.a.map(function(x){return LETTERS[x]}).join(", ")+". ")+q.w;fb.classList.add("show")});
+  setScore("multi","Skor: "+c+" / "+MULTI.length);mark("multi","Ganda kompleks selesai ✓")}
+/* menjodohkan */
+function buildMatch(){var box=$("#qb-match");box.innerHTML="";setScore("match","");
+  MATCH.forEach(function(m,i){var r=mk('<div class="mrow"><span>'+(i+1)+". "+m[0]+'</span><select class="msel" data-i="'+i+'" aria-label="Pasangan butir '+(i+1)+'"><option value="">— pilih —</option>'+LAY.map(function(l,k){return '<option value="'+k+'">'+esc(l)+'</option>'}).join("")+'</select></div>');box.appendChild(r)})}
+function chkMatch(){var sels=$$("#qb-match select"),c=0;
+  if(sels.some(function(s){return !s.value})){toast("Lengkapi semua pasangan dulu");return}
+  sels.forEach(function(s){var ok=s.value===MATCH[+s.dataset.i][1];s.classList.remove("okf","nof");s.classList.add(ok?"okf":"nof");if(ok)c++});
+  setScore("match","Skor: "+c+" / "+MATCH.length);mark("match","Menjodohkan selesai ✓")}
+/* isian */
+function norm(s){return String(s).toLowerCase().replace(/[\s.…]+/g,"").replace(/^\./,"")}
+function buildShort(){var box=$("#qb-short");box.innerHTML="";setScore("short","");
+  SHORT.forEach(function(q,i){var d=mk('<div class="q"><div class="qt">'+(i+1)+". "+esc(q[0])+'</div><input class="in-t" type="text" data-i="'+i+'" autocomplete="off" aria-label="Jawaban nomor '+(i+1)+'" style="max-width:340px;width:100%"><div class="fb"></div></div>');box.appendChild(d)});
+  $$("#qb-short input").forEach(function(ip){ip.addEventListener("keydown",function(e){if(e.key==="Enter")chkShort()})})}
+function chkShort(){var c=0;
+  $$("#qb-short .q").forEach(function(d){var ip=$("input",d),q=SHORT[+ip.dataset.i],v=norm(ip.value);var ok=q[1].some(function(a){return norm(a)===v})&&v!=="";if(ok)c++;d.classList.remove("ok","no");d.classList.add(ok?"ok":"no");var fb=$(".fb",d);fb.innerHTML=ok?"<b>Tepat.</b>":"<b>Belum tepat.</b> Jawaban: "+esc(q[2]);fb.classList.add("show")});
+  setScore("short","Skor: "+c+" / "+SHORT.length);mark("short","Isian singkat selesai ✓")}
+/* mengurutkan */
+var ordState=[];
+function buildOrder(){var box=$("#qb-order");box.innerHTML="";setScore("order","");ordState=[];
+  ORDER.forEach(function(o,si){var idx=o.s.map(function(x,i){return i}),sh2=shuffle(idx),tries=0;while(sh2.every(function(v,i){return v===i})&&tries++<10)sh2=shuffle(idx);ordState[si]=sh2;
+    var d=mk('<div class="q" data-s="'+si+'"><div class="qt">'+(si+1)+". "+esc(o.q)+'</div><div class="list"></div></div>');box.appendChild(d);paintOrder(si)})}
+function paintOrder(si){var d=$('#qb-order .q[data-s="'+si+'"] .list'),o=ORDER[si];d.innerHTML="";
+  ordState[si].forEach(function(v,pos){var r=mk('<div class="ar"><span class="no">'+(pos+1)+'</span><span class="nm">'+esc(o.s[v])+'</span><button type="button" aria-label="Naik">▲</button><button type="button" aria-label="Turun">▼</button></div>');
+    var bs=$$("button",r);bs[0].addEventListener("click",function(){mv(si,pos,-1)});bs[1].addEventListener("click",function(){mv(si,pos,1)});d.appendChild(r)})}
+function mv(si,pos,dir){var a=ordState[si],n=pos+dir;if(n<0||n>=a.length)return;var t=a[pos];a[pos]=a[n];a[n]=t;paintOrder(si)}
+function chkOrder(){var c=0,tot=0;
+  ORDER.forEach(function(o,si){var rows=$$('#qb-order .q[data-s="'+si+'"] .ar');ordState[si].forEach(function(v,pos){tot++;var ok=v===pos;if(ok)c++;rows[pos].classList.remove("ok","bad");rows[pos].classList.add(ok?"ok":"bad")})});
+  setScore("order","Skor: "+c+" / "+tot+" langkah di tempat yang benar");mark("order","Mengurutkan selesai ✓")}
+/* uraian */
+var urState={};
+function buildUraian(){var box=$("#qb-uraian");box.innerHTML="";
+  URAIAN.forEach(function(u,i){var d=mk('<div class="q"><div class="qt">'+(i+1)+". "+esc(u.q)+'<span class="lv">'+u.lv+'</span></div><textarea class="in-t" rows="4" placeholder="Tulis jawabanmu di sini…" aria-label="Jawaban uraian '+(i+1)+'"></textarea><div class="btnrow"><button class="btn small" type="button">Lihat kunci dan rubrik</button></div><div class="rv2" hidden><div class="callout green"><b class="h">Kunci (contoh jawaban)</b><p>'+esc(u.key)+'</p></div><b>Rubrik penilaian diri</b> <small>(ketuk butir yang sudah kamu penuhi)</small><ul class="chal rub"></ul><b class="uscore"></b></div></div>');
+    var ta=$("textarea",d),btn=$("button",d),rv=$(".rv2",d),ul=$(".rub",d);chalRender(ul,u.rub.map(function(t){return {t:esc(t)}}));
+    function upd(){var n=$$("li.done",ul).length;$(".uscore",d).textContent="Butir terpenuhi: "+n+" / "+u.rub.length}
+    $$("li",ul).forEach(function(li){li.tabIndex=0;li.setAttribute("role","checkbox");li.setAttribute("aria-checked","false");function tg(){li.classList.toggle("done");li.setAttribute("aria-checked",li.classList.contains("done")?"true":"false");upd()}li.addEventListener("click",tg);li.addEventListener("keydown",function(e){if(e.key===" "||e.key==="Enter"){e.preventDefault();tg()}})});
+    upd();
+    btn.addEventListener("click",function(){if(ta.value.trim().length<20){toast("Tulis jawabanmu dulu (minimal beberapa kalimat)");return}rv.hidden=false;btn.disabled=true;urState[i]=1;if(Object.keys(urState).length===URAIAN.length)mark("uraian","Soal uraian selesai ✓")});
+    box.appendChild(d)})}
+/* tantangan 90 detik */
+var pool=MCQ.concat(TFQ),tt=null,tgm={};
+function buildTantang(){
+  var box=$("#qb-tantang"),best=sget("best",0);
+  box.innerHTML='<div class="row"><div>Waktu <span class="timer" id="tmr">90</span> detik</div><div>Benar: <b id="tgOk">0</b> · Terjawab: <b id="tgN">0</b> · Terbaik: <b id="tgBest">'+best+'</b></div></div><div id="tgQ"></div><div class="btnrow"><button class="btn warn" type="button" id="tgGo">Mulai tantangan</button></div><div class="msg" id="tgRes"></div>';
+  $("#tgGo").addEventListener("click",startTG);
+}
+function startTG(){
+  clearInterval(tt);tgm={t:90,ok:0,n:0,q:shuffle(pool),i:0};$("#tgRes").className="msg";$("#tgGo").disabled=true;$("#tmr").textContent="90";$("#tgOk").textContent="0";$("#tgN").textContent="0";
+  nextTG();
+  tt=setInterval(function(){tgm.t--;$("#tmr").textContent=tgm.t;if(tgm.t<=0)endTG()},1000);
+}
+function nextTG(){
+  var host=$("#tgQ");host.innerHTML="";
+  if(tgm.i>=tgm.q.length){endTG();return}
+  var q=tgm.q[tgm.i];
+  var e=mcEl(q,tgm.i,function(i2,j,ok){tgm.n++;if(ok)tgm.ok++;$("#tgOk").textContent=tgm.ok;$("#tgN").textContent=tgm.n;setTimeout(function(){if(tgm.t>0){tgm.i++;nextTG()}},850)},{noNum:true});
+  host.appendChild(e);
+}
+function endTG(){
+  clearInterval(tt);$("#tmr").textContent="0";$("#tgQ").innerHTML="";$("#tgGo").disabled=false;$("#tgGo").textContent="Main lagi";
+  var best=sget("best",0);if(tgm.ok>best){best=tgm.ok;sset("best",best)}$("#tgBest").textContent=best;
+  var r=$("#tgRes");r.className="msg show okk";r.innerHTML="<b>Waktu habis.</b> Kamu menjawab benar "+tgm.ok+" dari "+tgm.n+" soal."+(tgm.ok>=5?" Target tercapai ✓":" Target: 5 jawaban benar. Coba lagi!");
+  if(tgm.ok>=5)mark("tantang","Tantangan 90 detik tercapai ✓");
+}
+var BUILD={mcq:buildMCQ,multi:buildMulti,tf:buildTF,match:buildMatch,short:buildShort,order:buildOrder};
+var CHECK={mcq:chkMCQ,tf:chkTF,multi:chkMulti,match:chkMatch,short:chkShort,order:chkOrder};
+Object.keys(BUILD).forEach(function(k){BUILD[k]()});buildUraian();buildTantang();
+$$("[data-rst]").forEach(function(b){b.addEventListener("click",function(){BUILD[b.dataset.rst]();toast("Soal diulang")})});
+$$("[data-chk]").forEach(function(b){b.addEventListener("click",function(){CHECK[b.dataset.chk]()})});
+var SUBS=[["mcq","Pilihan ganda"],["multi","Ganda kompleks"],["tf","Benar-salah"],["match","Menjodohkan"],["short","Isian singkat"],["order","Mengurutkan"],["uraian","Uraian"],["tantang","Tantangan 90 detik"]];
+(function(){var seg=$("#subSeg");SUBS.forEach(function(s,i){var b=mk('<button type="button" aria-pressed="'+(i===0)+'">'+s[1]+"</button>");b.addEventListener("click",function(){$$("#subSeg button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});SUBS.forEach(function(t){$("#sub-"+t[0]).hidden=(t[0]!==s[0])})});seg.appendChild(b)})})();
+
+/* ===== refleksi ===== */
+
+var REF=sget("ref",{who:"",kls:"",t:{},r:{},p:{}});
+(function(){
+  var rb=$("#refBox");
+  rb.innerHTML='<div class="fld"><label>Nama<input type="text" id="rfName" maxlength="60" autocomplete="off"></label><label>Kelas<input type="text" id="rfKls" maxlength="20" autocomplete="off" style="width:110px"></label></div>';
+  REFQ.forEach(function(q,i){rb.appendChild(mk('<div style="margin:8px 0"><b>'+(i+1)+". "+esc(q)+'</b><textarea class="in-t" rows="3" data-i="'+i+'" aria-label="Refleksi '+(i+1)+'"></textarea></div>'))});
+  $("#rfName").value=REF.who||"";$("#rfKls").value=REF.kls||"";
+  $$("#refBox textarea").forEach(function(t){t.value=REF.t[t.dataset.i]||"";t.addEventListener("input",function(){REF.t[t.dataset.i]=t.value;sset("ref",REF)})});
+  $("#rfName").addEventListener("input",function(){REF.who=this.value;sset("ref",REF)});$("#rfKls").addEventListener("input",function(){REF.kls=this.value;sset("ref",REF)});
+  var rt=$("#rateBox");
+  RATE.forEach(function(r,i){var h='<div class="rw"><div>'+esc(r)+'</div><div class="ch" role="radiogroup" aria-label="'+esc(r)+'">';LEVELS.forEach(function(l,j){h+='<label><input type="radio" name="rt'+i+'" value="'+j+'"'+(REF.r[i]===j?" checked":"")+">"+l+"</label>"});h+="</div></div>";var e=mk(h);$$("input",e).forEach(function(x){x.addEventListener("change",function(){REF.r[i]=+x.value;sset("ref",REF)})});rt.appendChild(e)});
+  var pb=$("#protBox"),seg=mk('<div class="seg" style="flex-direction:column;align-items:stretch"></div>');
+  PLEDGE.forEach(function(p,i){var b=mk('<button type="button" aria-pressed="'+(REF.p[i]?"true":"false")+'" style="border-radius:12px;text-align:left;justify-content:flex-start">'+esc(p)+"</button>");b.addEventListener("click",function(){var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on?"true":"false");REF.p[i]=on;sset("ref",REF)});seg.appendChild(b)});pb.appendChild(seg);
+})();
+$("#refSave").addEventListener("click",function(){
+  var tn=Object.keys(REF.t).filter(function(k){return (REF.t[k]||"").trim().length>=10}).length,rn=Object.keys(REF.r).length;
+  if(tn>=2&&rn>=3){sset("ref",REF);mark("refleksi","Refleksi tersimpan ✓")}else toast("Isi minimal 2 pertanyaan refleksi dan 3 penilaian diri")
+});
+$("#refDl").addEventListener("click",function(){
+  var n=PROG.filter(function(p){return done[p.k]}).length;
+  var t="REFLEKSI LD8-TM28 · PROFESI DAN SERTIFIKASI INFORMATIKA\nInformatika Fase E · Kelas X\n\nNama : "+(REF.who||"-")+"\nKelas: "+(REF.kls||"-")+"\nKemajuan: "+n+" / "+PROG.length+"\n\n";
+  REFQ.forEach(function(q,i){t+=(i+1)+". "+q+"\n   "+((REF.t[i]||"-").replace(/\n/g,"\n   "))+"\n\n"});
+  t+="PENILAIAN DIRI\n";RATE.forEach(function(r,i){t+="- "+r+": "+(REF.r[i]!==undefined?LEVELS[REF.r[i]]:"-")+"\n"});
+  t+="\nRENCANA TINDAK LANJUT\n";var any=false;PLEDGE.forEach(function(p,i){if(REF.p[i]){t+="- "+p+"\n";any=true}});if(!any)t+="-\n";
+  t+="\nDisusun oleh Parida Indrawati, S.Pd., mata pelajaran Informatika, SMA Negeri 2 Tanjung Raja.\n";
+  try{var blob=new Blob([t],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="Refleksi LD8-TM28.txt";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);toast("Catatan diunduh")}catch(e){toast("Peramban tidak mendukung unduhan")}
+});
+
+/* ===== pencarian sumber ===== */
+var srcItems=$$("#p-sumber .src .it");
+function srcFilter(){var q=$("#srcQ").value.trim().toLowerCase(),n=0;srcItems.forEach(function(it){var m=!q||it.textContent.toLowerCase().indexOf(q)>=0;it.style.display=m?"":"none";if(m)n++});$("#srcN").textContent=q?n+" sumber cocok":""}
+$("#srcQ").addEventListener("input",srcFilter);
+
+/* ===== mulai ===== */
+updProg();
+(function(){var h=(location.hash||"").replace("#","");showTab(TABS.indexOf(h)>=0?h:"diagnostik",true);window.scrollTo(0,0)})();
+window.addEventListener("hashchange",function(){var h=(location.hash||"").replace("#","");if(TABS.indexOf(h)>=0)showTab(h,true)});
+
+
+})();
+</script>
+</body>
+</html>
